@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELOCITY WASH CO. — Pressure Cleaning, Miami</title>
+<meta name="description" content="Velocity Wash Co. Driveways, roofs, houses and pavers cleaned in Miami. Flat prices, before and after proof.">
+<meta name="theme-color" content="#101214">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101214'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%2339c2d7' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#101214;--ink2:#181b1e;--paper:#f5f7f8;--aqua:#39c2d7;--aqua2:#1e8fa8;--muted:#9aa3a8;--line:rgba(57,194,215,.30)}
+body{background:var(--ink);color:var(--paper);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.banner{background:var(--aqua);color:#0b1113;text-align:center;font-size:12px;letter-spacing:.13em;text-transform:uppercase;padding:8px 12px;font-weight:700}
+header{position:sticky;top:0;z-index:20;background:rgba(16,18,20,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-family:Georgia,serif;font-size:20px;letter-spacing:.18em;color:var(--paper);text-decoration:none}
+.logo b{color:var(--aqua);font-weight:400}
+.navlinks{display:none;gap:24px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.navlinks a{color:inherit;text-decoration:none}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:transparent;border:0;color:var(--muted);padding:7px 13px;font:inherit;font-size:12px;cursor:pointer}
+.lang button.on{background:var(--aqua);color:#0b1113;font-weight:700}
+.hero{padding:64px 0 54px;background:radial-gradient(900px 460px at 80% 0%,rgba(57,194,215,.18),transparent 60%),var(--ink);overflow:hidden}
+.hero-in{display:grid;gap:36px;align-items:center}
+.eyebrow{color:var(--aqua);font-size:12px;letter-spacing:.27em;text-transform:uppercase;margin-bottom:14px}
+h1{font-size:50px;line-height:.98}
+h1 .w{display:inline-block;animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+h1 .w:nth-child(2){animation-delay:.12s}h1 .w:nth-child(3){animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.sub{color:#ccd3d6;max-width:48ch;margin-top:16px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:13px 22px;font-size:14px;font-weight:700;border:1px solid var(--aqua);cursor:pointer;font:inherit}
+.btn.main{background:var(--aqua);color:#0b1113}
+.btn.ghost{background:transparent;color:var(--paper)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12px;color:#dbe4e7}
+/* Wash wipe stage: CSS-only driveway, dirty layer clipped by --wipe */
+.wipe-stage{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:#222}
+.wipe-clean,.wipe-dirty{position:absolute;inset:0}
+.wipe-clean{background:linear-gradient(160deg,#6d7a80,#46525a 45%,#39444b)}
+.wipe-dirty{background:linear-gradient(160deg,#4a4438,#35352c 50%,#2b2b26);clip-path:inset(0 0 0 var(--wipe,55%))}
+.wipe-clean:before,.wipe-dirty:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(0,0,0,.22) 46px 49px),repeating-linear-gradient(0deg,transparent 0 60px,rgba(0,0,0,.16) 60px 63px)}
+.wipe-dirty:after{content:"";position:absolute;inset:0;background:radial-gradient(220px 120px at 30% 65%,rgba(20,18,8,.65),transparent 70%),radial-gradient(260px 140px at 75% 30%,rgba(15,20,10,.55),transparent 70%)}
+.wipe-seam{position:absolute;top:0;bottom:0;left:var(--wipe,55%);width:3px;background:var(--aqua);box-shadow:0 0 18px var(--aqua);z-index:3}
+.wipe-tag{position:absolute;z-index:4;font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:rgba(10,12,13,.78);color:#fff}
+.tag-l{left:12px;bottom:12px}.tag-r{right:12px;bottom:12px}
+.wipe-ui{position:absolute;z-index:5;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:center}
+.cleanpct{font-family:Georgia,serif;font-size:26px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.wipe-range{width:100%;margin-top:14px;accent-color:var(--aqua);touch-action:pan-y}
+.ticker{background:#0b0d0e;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:11px 0}
+.ticker-track{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:tick 26s linear infinite;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#d7e3e6}
+@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:60px 0}
+.kicker{color:var(--aqua);font-size:12px;letter-spacing:.26em;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:36px;line-height:1.05}
+.lead{color:#ccd3d6;max-width:58ch;margin-top:10px}
+.cards{display:grid;gap:14px;margin-top:26px}
+.card{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{font-size:21px}
+.card p{color:#c3cbce;font-size:14px;margin-top:6px}
+.card .pr{font-family:Georgia,serif;color:var(--aqua);font-size:26px;margin-top:12px}
+.card .pr small{font-size:13px;color:var(--muted);font-family:Inter,system-ui,sans-serif}
+.panel{background:linear-gradient(160deg,#1b1f22,#121415);border:1px solid var(--line);border-radius:22px;padding:26px;margin-top:26px}
+.pick{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.pick button{cursor:pointer;font:inherit;background:#22262a;color:var(--paper);border:1px solid var(--line);border-radius:13px;padding:12px 15px}
+.pick button.on{border-color:var(--aqua);background:#17323a}
+.est-price{font-family:Georgia,serif;font-size:44px;color:var(--aqua)}
+.est-note{color:#c3cbce;font-size:14px}
+.band{background:var(--paper);color:#17191b}
+.band h2{color:#101214}.band .lead{color:#4b5154}.band .kicker{color:var(--aqua2)}
+.order{background:#fff;border:1px solid #d9dee0;border-radius:22px;padding:26px;margin-top:24px}
+.order label{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#666c6f;margin:14px 0 6px}
+.order input,.order select{width:100%;padding:13px 14px;border:1px solid #ccd3d6;border-radius:12px;font:inherit;background:#fff;color:#17191b}
+.order .btn{margin-top:18px;width:100%;text-align:center;background:var(--aqua);color:#0b1113}
+.done{display:none;margin-top:16px;background:#e6f4f7;border:1px solid #9fd3de;color:#123a42;border-radius:12px;padding:14px;font-size:14px}
+.done.show{display:block}
+footer{border-top:1px solid var(--line);padding:34px 0 92px;color:var(--muted);font-size:13px}
+footer .cols{display:grid;gap:18px}
+.credit a{color:var(--aqua);text-decoration:none}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;background:rgba(11,13,14,.97);border-top:1px solid var(--line)}
+.callbar a{flex:1;text-align:center;padding:15px 8px;text-decoration:none;font-weight:700;font-size:14px;color:var(--paper)}
+.callbar a:first-child{background:var(--aqua);color:#0b1113}
+:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+@media(min-width:860px){.navlinks{display:flex}.hero{padding:92px 0 78px}h1{font-size:82px}.hero-in{grid-template-columns:1.05fr .95fr}.cards{grid-template-columns:repeat(3,1fr)}footer .cols{grid-template-columns:1.4fr 1fr 1fr}.callbar{display:none}footer{padding-bottom:34px}h2{font-size:44px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="banner" data-en="Sample design by Seba Sites · Flat prices · Free estimates in Miami" data-es="Diseño de muestra de Seba Sites · Precios fijos · Estimados gratis en Miami">Sample design by Seba Sites · Flat prices · Free estimates in Miami</div>
+<header><div class="wrap nav">
+<a class="logo" href="#">VELOCITY <b>WASH CO.</b></a>
+<nav class="navlinks"><a href="#services" data-en="Services" data-es="Servicios">Services</a><a href="#pricing" data-en="Pricing" data-es="Precios">Pricing</a><a href="#book" data-en="Book" data-es="Reservar">Book</a></nav>
+<div class="lang"><button id="btnEN" class="on" type="button">EN</button><button id="btnES" type="button">ES</button></div>
+</div></header>
+
+<div class="hero"><div class="wrap hero-in">
+<div>
+<p class="eyebrow" data-en="Miami pressure cleaning" data-es="Lavado a presión en Miami">Miami pressure cleaning</p>
+<h1><span class="w" data-en="Dirty" data-es="Sucio">Dirty</span> <span class="w" data-en="in." data-es="entra.">in.</span> <span class="w" data-en="Gone." data-es="Fuera.">Gone.</span></h1>
+<p class="sub" data-en="Driveways, roofs, houses, and pavers brought back in one visit. Drag the wipe on the driveway and watch the clean come through." data-es="Entradas, techos, casas y adoquines renovados en una sola visita. Arrastra la línea sobre la entrada y mira cómo sale lo limpio.">Driveways, roofs, houses, and pavers brought back in one visit. Drag the wipe on the driveway and watch the clean come through.</p>
+<div class="cta-row"><a class="btn main" href="#pricing" data-en="Price my wash" data-es="Cotizar mi lavado">Price my wash</a><a class="btn ghost" href="tel:+13055550148" data-en="Call (305) 555-0148" data-es="Llamar (305) 555-0148">Call (305) 555-0148</a></div>
+<div class="chips"><span class="chip" data-en="Licensed and insured" data-es="Licencia y seguro">Licensed and insured</span><span class="chip" data-en="Soft wash roofs" data-es="Lavado suave de techos">Soft wash roofs</span><span class="chip" data-en="Photos before and after" data-es="Fotos de antes y después">Photos before and after</span></div>
+</div>
+<div>
+<div class="wipe-stage" id="stage">
+<div class="wipe-clean"></div><div class="wipe-dirty" id="dirty"></div><div class="wipe-seam" id="seam"></div>
+<div class="wipe-ui"><span class="chip" data-en="Wash wipe · drag it" data-es="Wipe de lavado · arrastra">Wash wipe · drag it</span><span class="cleanpct"><span id="pct">45</span>%</span></div>
+<span class="wipe-tag tag-l" data-en="Clean" data-es="Limpio">Clean</span><span class="wipe-tag tag-r" data-en="Dirty" data-es="Sucio">Dirty</span>
+</div>
+<input class="wipe-range" id="wipe" type="range" min="0" max="100" value="45" aria-label="Before and after wipe">
+</div>
+</div></div>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tick"></div></div>
+
+<section id="services"><div class="wrap">
+<p class="kicker" data-en="Services and flat prices" data-es="Servicios y precios fijos">Services and flat prices</p>
+<h2 data-en="One visit. The whole property." data-es="Una visita. Toda la propiedad.">One visit. The whole property.</h2>
+<div class="cards">
+<div class="card"><h3 data-en="Driveway and sidewalk" data-es="Entrada y acera">Driveway and sidewalk</h3><p data-en="Oil spots, tire marks, and years of grime lifted, edges detailed by hand." data-es="Manchas de aceite, marcas de llantas y años de sucio levantados, bordes detallados a mano.">Oil spots, tire marks, and years of grime lifted, edges detailed by hand.</p><div class="pr">$149 <small data-en="from" data-es="desde">from</small></div></div>
+<div class="card"><h3 data-en="House wash" data-es="Lavado de casa">House wash</h3><p data-en="Low pressure soft wash for stucco, siding, and screens. No damage, no streaks." data-es="Lavado suave de baja presión para estuco, siding y mallas. Sin daños, sin rayas.">Low pressure soft wash for stucco, siding, and screens. No damage, no streaks.</p><div class="pr">$249 <small data-en="from" data-es="desde">from</small></div></div>
+<div class="card"><h3 data-en="Roof soft wash" data-es="Lavado suave de techo">Roof soft wash</h3><p data-en="Black algae treated and rinsed soft, never blasted. Shingle and tile safe." data-es="Algas negras tratadas y enjuagadas suave, nunca a chorro fuerte. Seguro para teja y shingle.">Black algae treated and rinsed soft, never blasted. Shingle and tile safe.</p><div class="pr">$349 <small data-en="from" data-es="desde">from</small></div></div>
+<div class="card"><h3 data-en="Pool deck and patio" data-es="Piscina y patio">Pool deck and patio</h3><p data-en="Slippery algae gone from decks, patios, and walkways around the pool." data-es="Algas resbalosas fuera de terrazas, patios y caminos alrededor de la piscina.">Slippery algae gone from decks, patios, and walkways around the pool.</p><div class="pr">$199 <small data-en="from" data-es="desde">from</small></div></div>
+<div class="card"><h3 data-en="Garage floor" data-es="Piso de garaje">Garage floor</h3><p data-en="Degreased, washed, and rinsed. The garage stops smelling like the car." data-es="Desengrasado, lavado y enjuagado. El garaje deja de oler al carro.">Degreased, washed, and rinsed. The garage stops smelling like the car.</p><div class="pr">$229 <small data-en="from" data-es="desde">from</small></div></div>
+<div class="card"><h3 data-en="Paver sealing" data-es="Sellado de adoquines">Paver sealing</h3><p data-en="Wash, re-sand, and seal. Color comes back and weeds stay out longer." data-es="Lavado, arena nueva y sellado. El color vuelve y la maleza tarda más en salir.">Wash, re-sand, and seal. Color comes back and weeds stay out longer.</p><div class="pr">$499 <small data-en="from" data-es="desde">from</small></div></div>
+</div>
+
+<div class="panel" id="pricing">
+<p class="kicker" data-en="Instant estimate" data-es="Estimado al instante">Instant estimate</p>
+<h2 data-en="Price it in 10 seconds." data-es="Cotízalo en 10 segundos.">Price it in 10 seconds.</h2>
+<p class="lead" data-en="Pick a service and a size. The estimate updates live." data-es="Elige un servicio y un tamaño. El estimado se actualiza al momento.">Pick a service and a size. The estimate updates live.</p>
+<div class="pick" id="svcPick">
+<button type="button" class="on" data-base="149" data-name="Driveway">Driveway · $149</button>
+<button type="button" data-base="249" data-name="House wash">House wash · $249</button>
+<button type="button" data-base="349" data-name="Roof soft wash">Roof · $349</button>
+<button type="button" data-base="499" data-name="Paver sealing">Paver sealing · $499</button>
+</div>
+<div class="pick" id="sizePick">
+<button type="button" class="on" data-mult="1" data-label="Standard">Standard home</button>
+<button type="button" data-mult="1.4" data-label="Large">Large home</button>
+<button type="button" data-mult="1.9" data-label="Estate">Estate</button>
+</div>
+<div class="est-price" id="estPrice">$149</div>
+<p class="est-note" id="estNote">Driveway, standard home. Final price confirmed on site, never higher without your yes.</p>
+</div>
+</div></section>
+
+<section id="book" class="band"><div class="wrap">
+<p class="kicker" data-en="Book a wash" data-es="Reserva un lavado">Book a wash</p>
+<h2 data-en="Pick a day. We bring the water." data-es="Elige un día. Nosotros traemos el agua.">Pick a day. We bring the water.</h2>
+<p class="lead" data-en="Miami, Doral, Kendall, and Broward. Most jobs booked inside 48 hours, with before and after photos sent to your phone." data-es="Miami, Doral, Kendall y Broward. La mayoría de los trabajos se reservan en 48 horas, con fotos de antes y después a tu teléfono.">Miami, Doral, Kendall, and Broward. Most jobs booked inside 48 hours, with before and after photos sent to your phone.</p>
+<form class="order" id="bookForm">
+<label for="bName" data-en="Your name" data-es="Tu nombre">Your name</label><input id="bName" required autocomplete="name">
+<label for="bPhone" data-en="Phone" data-es="Teléfono">Phone</label><input id="bPhone" required type="tel" autocomplete="tel">
+<label for="bSvc" data-en="Service" data-es="Servicio">Service</label>
+<select id="bSvc"><option>Driveway and sidewalk</option><option>House wash</option><option>Roof soft wash</option><option>Pool deck and patio</option><option>Garage floor</option><option>Paver sealing</option></select>
+<button class="btn" type="submit" data-en="Book my wash" data-es="Reservar mi lavado">Book my wash</button>
+<div class="done" id="done" role="status"></div>
+</form>
+</div></section>
+
+<footer><div class="wrap cols">
+<div><div class="logo" style="font-size:17px">VELOCITY <b>WASH CO.</b></div><p style="margin-top:10px" data-en="Fictional demo company. Pressure cleaning, Miami." data-es="Empresa ficticia de demostración. Lavado a presión, Miami.">Fictional demo company. Pressure cleaning, Miami.</p></div>
+<div><p data-en="Miami and Broward · Mon to Sat, 8 AM to 6 PM" data-es="Miami y Broward · Lun a Sáb, 8 AM a 6 PM">Miami and Broward · Mon to Sat, 8 AM to 6 PM</p><p style="margin-top:8px">(305) 555-0148</p></div>
+<div><p data-en="Terms · Billing · Privacy · Policies updated Dec 16, 2026" data-es="Términos · Pagos · Privacidad · Políticas actualizadas el 16 de dic de 2026">Terms · Billing · Privacy · Policies updated Dec 16, 2026</p><p class="credit" style="margin-top:8px"><span data-en="Website by" data-es="Página web por">Website by</span> <a href="https://sebasites.com">Seba Sites</a></p></div>
+</div></footer>
+
+<div class="callbar"><a href="tel:+13055550148" data-en="Call now" data-es="Llamar ahora">Call now</a><a href="#book" data-en="Book" data-es="Reservar">Book</a></div>
+
+<script>
+(function(){
+"use strict";
+var lang="en", base=149, mult=1, svcEn="Driveway", svcEs="Entrada";
+var SVC_ES={"Driveway":"Entrada","House wash":"Lavado de casa","Roof soft wash":"Techo suave","Paver sealing":"Sellado de adoquines"};
+var $=function(id){return document.getElementById(id)};
+/* Wash wipe */
+var wipe=$("wipe");
+function setWipe(v){$("dirty").style.setProperty("--wipe",v+"%");$("seam").style.left=v+"%";$("pct").textContent=Math.round(v);}
+wipe.addEventListener("input",function(){setWipe(+wipe.value);});
+setWipe(45);
+/* Auto sweep once when hero enters, proves motion in first seconds */
+var swept=false;
+if("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+ new IntersectionObserver(function(en,ob){if(en[0].isIntersecting&&!swept){swept=true;ob.disconnect();
+  var t=0;var iv=setInterval(function(){t+=2;var v=45+Math.sin(t/14)*38;wipe.value=v;setWipe(v);if(t>180)clearInterval(iv);},30);
+ }}).observe($("stage"));
+}
+/* Estimator */
+function est(){
+ var total=Math.round(base*mult/1)*1;
+ $("estPrice").textContent="$"+total;
+ var svc=lang==="es"?svcEs:svcEn;
+ $("estNote").textContent=lang==="es"?(svc+". Precio final confirmado en el sitio, nunca más alto sin tu sí."):(svc+". Final price confirmed on site, never higher without your yes.");
+}
+function wirePick(id,fn){var box=$(id);box.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){box.querySelectorAll("button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");fn(b);est();});});}
+wirePick("svcPick",function(b){base=+b.getAttribute("data-base");svcEn=b.getAttribute("data-name");svcEs=SVC_ES[svcEn]||svcEn;});
+wirePick("sizePick",function(b){mult=+b.getAttribute("data-mult");});
+est();
+/* Language */
+function setLang(l){lang=l;document.querySelectorAll("[data-en]").forEach(function(el){el.textContent=el.getAttribute("data-"+l);});
+ $("btnEN").classList.toggle("on",l==="en");$("btnES").classList.toggle("on",l==="es");document.documentElement.lang=l;est();}
+$("btnEN").addEventListener("click",function(){setLang("en")});
+$("btnES").addEventListener("click",function(){setLang("es")});
+/* Ticker */
+$("tick").textContent="DRIVEWAYS ✦ ROOFS ✦ HOUSE WASH ✦ PAVER SEALING ✦ POOL DECKS ✦ GARAGE FLOORS ✦ ".repeat(4);
+/* Form */
+$("bookForm").addEventListener("submit",function(e){e.preventDefault();var n=$("bName").value.trim()||"friend";
+ var d=$("done");d.textContent=lang==="es"?("Listo, "+n+". Tu lavado queda reservado. Te llamamos para confirmar el día."):("Done, "+n+". Your wash is booked. We will call to confirm the day.");
+ d.classList.add("show");d.scrollIntoView({behavior:"smooth",block:"center"});});
+})();
+</script>
+</body>
+</html>
