@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Verde Vivo — Landscaping and Lawn Care, Miami | Example Design</title>
+<meta name="description" content="Verde Vivo Lawn and Garden, Miami. Weekly lawn care, cleanups, palms, sod, and irrigation. Your Saturdays back. Example design by Seba Sites.">
+<meta name="theme-color" content="#14260f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314260f'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23a8d45a' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--deep:#14260f;--deep2:#1c3316;--panel:#213a1a;--paper:#f7f9ec;--cream:#e9efdb;--lime:#a8d45a;--lime-d:#6d9c2f;--muted:#9aa78c;--line:rgba(168,212,90,.32)}
+html{scroll-behavior:smooth}
+body{background:var(--deep);color:var(--paper);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.banner{background:var(--lime);color:#16240d;text-align:center;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:9px 12px;font-weight:700}
+.banner a{margin-left:6px}
+header{position:sticky;top:0;z-index:40;background:rgba(20,38,15,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0}
+.logo{font-family:Georgia,serif;font-size:19px;letter-spacing:.14em;text-decoration:none;white-space:nowrap}
+.logo b{color:var(--lime);font-weight:400}
+.navlinks{display:none;gap:24px;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.navlinks a{text-decoration:none}
+.nav-right{display:flex;gap:10px;align-items:center}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:transparent;border:0;color:var(--muted);padding:7px 12px;font:inherit;font-size:12px;cursor:pointer}
+.lang button.on{background:var(--lime);color:#16240d;font-weight:800}
+.nav-call{display:inline-flex;align-items:center;gap:7px;background:var(--paper);color:#14260f;text-decoration:none;font-weight:800;font-size:13px;border-radius:999px;padding:9px 15px}
+.nav-call svg{width:15px;height:15px;fill:#14260f}
+.hero{position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;filter:brightness(.48)}
+.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,38,15,.25),rgba(20,38,15,.9))}
+.hero-in{position:relative;z-index:2;padding:72px 0 58px;max-width:720px}
+.eyebrow{color:var(--lime);margin-bottom:14px}
+h1{font-size:clamp(46px,10.5vw,80px);line-height:.99}
+h1 .w{display:inline-block;animation:rise .85s cubic-bezier(.2,.8,.2,1) both}
+h1 .w:nth-child(2){animation-delay:.13s}h1 .w:nth-child(3){animation-delay:.26s}
+h1 em{font-style:normal;color:var(--lime)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.sub{color:#dde7c6;max-width:48ch;margin-top:16px;font-size:16px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:14px 24px;font-size:14px;font-weight:800;border:1px solid var(--lime);cursor:pointer;font:inherit;text-align:center}
+.btn.main{background:var(--lime);color:#16240d}
+.btn.ghost{background:rgba(20,38,15,.4);color:var(--paper)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12px;color:var(--cream);background:rgba(20,38,15,.45)}
+.ticker{background:#0d1a09;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:11px 0}
+.ticker-track{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:tick 26s linear infinite;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--cream)}
+@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:62px 0}
+.kicker{color:var(--lime);margin-bottom:10px}
+h2{font-size:clamp(32px,6vw,46px);line-height:1.04}
+.lead{color:#c3cfab;max-width:58ch;margin-top:10px}
+/* Mow line, signature */
+.mow{margin-top:26px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#000}
+.mow-stage{position:relative;aspect-ratio:4/3;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.mow-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.mow-dry{filter:saturate(.35) brightness(.72) sepia(.35)}
+.mow-clean{clip-path:inset(0 55% 0 0)}
+.mow-seam{position:absolute;top:0;bottom:0;left:45%;width:3px;background:var(--lime);box-shadow:0 0 18px rgba(168,212,90,.8);transform:translateX(-50%)}
+.mow-seam:after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--lime);box-shadow:0 4px 16px rgba(0,0,0,.4)}
+.mow-seam:before{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:22px;height:4px;border-radius:2px;background:#16240d;z-index:2}
+.mow-tag{position:absolute;top:12px;padding:6px 12px;border-radius:999px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:rgba(10,16,6,.82);color:#fff;z-index:3}
+.mow-tag.l{left:12px}.mow-tag.r{right:12px;color:var(--lime)}
+.mow-foot{display:flex;justify-content:space-between;align-items:center;gap:14px;background:var(--panel);padding:16px 20px;flex-wrap:wrap}
+.mow-foot .pct{font-family:Georgia,serif;font-size:26px;color:var(--lime)}
+.mow-foot p{font-size:13px;color:#c3cfab;max-width:52ch}
+/* Services */
+.cards{display:grid;gap:14px;margin-top:26px}
+.card{background:var(--deep2);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.card img{width:100%;height:180px;object-fit:cover}
+.card .cb{padding:20px}
+.card h3{font-size:21px}
+.card p{color:#bcc9a4;font-size:14px;margin-top:5px}
+/* Filmstrip */
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 2px 8px;cursor:grab;-webkit-overflow-scrolling:touch}
+.strip figure{flex:0 0 76%;scroll-snap-align:start;border-radius:20px;overflow:hidden;position:relative}
+.strip img{width:100%;height:280px;object-fit:cover}
+.strip figcaption{position:absolute;left:12px;bottom:12px;background:rgba(10,16,6,.88);color:#fff;border-radius:999px;padding:7px 13px;font-size:12px}
+.strip figcaption b{color:var(--lime);font-family:"JetBrains Mono",monospace;font-weight:400;margin-right:7px}
+.stripbar{height:4px;background:#2a4420;border-radius:99px;margin-top:12px;overflow:hidden}
+.stripbar i{display:block;height:100%;width:18%;background:var(--lime);border-radius:99px}
+/* Quote */
+.quote{background:var(--paper);color:#1c2a12}
+.quote h2{color:#14260f}.quote .lead{color:#5c6a4c}.quote .kicker{color:var(--lime-d)}
+form.order{background:#fff;border:1px solid #dde5c6;border-radius:24px;padding:24px;margin-top:24px;box-shadow:0 18px 44px rgba(20,30,5,.09)}
+form.order label{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#77875f;margin:14px 0 6px;font-weight:700}
+form.order input,form.order select,form.order textarea{width:100%;padding:13px 14px;border:1px solid #cfdcb2;border-radius:12px;font:inherit;background:#fff;color:#1c2a12}
+form.order .btn{margin-top:20px;width:100%;background:var(--lime-d);color:#fff;border-color:var(--lime-d)}
+.msgprev{background:#f1f5e0;border:1px solid #dbe4c0;border-radius:16px;padding:16px;margin-top:20px}
+.msgprev .mono{color:#8b9a70}
+.bubble{background:#fff;border:1px solid #dbe4c0;border-radius:14px;padding:13px 15px;margin-top:9px;font-size:14px}
+.done{display:none;margin-top:16px;background:#e9f2df;border:1px solid #b3cc9a;color:#2c4a1e;border-radius:12px;padding:14px;font-size:14px}
+.done.show{display:block}
+/* Prices at the bottom */
+.prices{padding:64px 0 70px}
+.price-list{list-style:none;margin-top:26px;border-top:1px solid var(--line)}
+.prow{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 4px;border-bottom:1px solid var(--line)}
+.prow h3{font-size:20px;font-family:Inter,system-ui,sans-serif;font-weight:700}
+.prow p{color:#a7b48f;font-size:13px;margin-top:2px;max-width:48ch}
+.prow .pr{font-family:Georgia,serif;color:var(--lime);font-size:23px;white-space:nowrap;text-align:right}
+.prow .pr small{display:block;font-family:Inter,system-ui,sans-serif;font-size:11px;color:#8fa07a;letter-spacing:.06em}
+footer{border-top:1px solid var(--line);padding:38px 0 96px;color:var(--muted);font-size:13px;background:#0d1a09}
+footer .cols{display:grid;gap:20px}
+footer .flogo{font-family:Georgia,serif;font-size:20px;letter-spacing:.14em;color:var(--paper)}
+footer .flogo b{color:var(--lime);font-weight:400}
+.credit a{color:var(--lime);text-decoration:none}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;background:rgba(10,16,6,.97);border-top:1px solid var(--line)}
+.callbar a{flex:1;text-align:center;padding:15px 8px;text-decoration:none;font-weight:800;font-size:14px;color:var(--paper)}
+.callbar a:first-child{background:var(--lime);color:#16240d}
+:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+@media(min-width:860px){
+ .navlinks{display:flex}
+ .hero-in{padding:104px 0 84px}
+ .mow-stage{aspect-ratio:16/8}
+ .cards{grid-template-columns:repeat(3,1fr)}
+ .strip figure{flex-basis:42%}
+ .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+ footer .cols{grid-template-columns:1.3fr 1fr 1fr}
+ .callbar{display:none}
+ footer{padding-bottom:38px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<p class="banner"><span data-en="Example design by Seba Sites. This is a fictional business. Want a website like this?" data-es="Diseño de ejemplo de Seba Sites. Este es un negocio ficticio. ¿Quieres una página como esta?">Example design by Seba Sites. This is a fictional business. Want a website like this?</span><a href="https://sebasites.com/#contact" data-en="Get your own" data-es="Pide la tuya">Get your own</a></p>
+
+<header><div class="wrap nav">
+<a class="logo" href="#top">VERDE <b>VIVO</b></a>
+<nav class="navlinks"><a href="#mow" data-en="The difference" data-es="La diferencia">The difference</a><a href="#services" data-en="Services" data-es="Servicios">Services</a><a href="#quote" data-en="Free quote" data-es="Cotización gratis">Free quote</a><a href="#prices" data-en="Prices" data-es="Precios">Prices</a></nav>
+<div class="nav-right">
+<div class="lang"><button id="btnEN" class="on" type="button">EN</button><button id="btnES" type="button">ES</button></div>
+<a class="nav-call" href="tel:+13055550164"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l2.6 3.2-1.6 2.4c1 2.2 3 4.2 5.3 5.3l2.4-1.6 3.2 2.6-1.3 3.1C11.4 18.8 5.2 12.6 3.5 6.8z"/></svg><span data-en="Call" data-es="Llamar">Call</span></a>
+</div></div></header>
+
+<main id="top">
+<section class="hero">
+<div class="hero-bg"><img src="https://images.pexels.com/photos/5997996/pexels-photo-5997996.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="A suburban home with a lush green lawn" data-es-alt="Una casa suburbana con un césped verde y frondoso" fetchpriority="high"></div>
+<div class="wrap hero-in">
+<p class="eyebrow mono" data-en="Miami · Lawn care and landscaping" data-es="Miami · Césped y jardinería">Miami · Lawn care and landscaping</p>
+<h1><span class="w" data-en="Your" data-es="Tus">Your</span> <span class="w" data-en="Saturdays," data-es="sábados,">Saturdays,</span> <span class="w"><em data-en="back." data-es="de vuelta.">back.</em></span></h1>
+<p class="sub" data-en="Weekly mowing, edging, palms, and cleanups on a route you can set your watch by. Photo proof after every visit, sent to your phone before we leave the driveway." data-es="Corte semanal, bordes, palmas y limpiezas en una ruta puntual como un reloj. Prueba en foto después de cada visita, enviada a tu teléfono antes de salir de tu entrada.">Weekly mowing, edging, palms, and cleanups on a route you can set your watch by. Photo proof after every visit, sent to your phone before we leave the driveway.</p>
+<div class="cta-row"><a class="btn main" href="#quote" data-en="Get a free quote" data-es="Cotización gratis">Get a free quote</a><a class="btn ghost" href="#prices" data-en="See prices" data-es="Ver precios">See prices</a></div>
+<div class="chips"><span class="chip" data-en="Same crew every visit" data-es="El mismo equipo en cada visita">Same crew every visit</span><span class="chip" data-en="Photo proof, every time" data-es="Prueba en foto, siempre">Photo proof, every time</span><span class="chip" data-en="No contracts" data-es="Sin contratos">No contracts</span></div>
+</div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tick"></div></div>
+
+<!-- SIGNATURE: mow line -->
+<section id="mow"><div class="wrap">
+<p class="kicker mono" data-en="The difference" data-es="La diferencia">The difference</p>
+<h2 data-en="Scroll. We mow." data-es="Desliza. Nosotros cortamos.">Scroll. We mow.</h2>
+<p class="lead" data-en="Keep scrolling and the mow line crosses the lawn, or drag the handle and cut it yourself. That striped, edged, photo-verified finish is what shows up at your house every week." data-es="Sigue deslizando y la línea de corte cruza el césped, o arrastra la manija y córtalo tú mismo. Ese acabado rayado, con bordes y verificado en foto es lo que llega a tu casa cada semana.">Keep scrolling and the mow line crosses the lawn, or drag the handle and cut it yourself. That striped, edged, photo-verified finish is what shows up at your house every week.</p>
+
+<div class="mow">
+<div class="mow-stage" id="mowStage">
+<img class="mow-dry" src="https://images.pexels.com/photos/6728933/pexels-photo-6728933.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="A lawn before the Verde Vivo visit" data-es-alt="Un césped antes de la visita de Verde Vivo">
+<img class="mow-clean" id="mowClean" src="https://images.pexels.com/photos/6728933/pexels-photo-6728933.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="The same lawn, freshly mowed and edged" data-es-alt="El mismo césped, recién cortado y con bordes">
+<span class="mow-tag l" data-en="Before" data-es="Antes">Before</span>
+<span class="mow-tag r" data-en="After Verde Vivo" data-es="Después de Verde Vivo">After Verde Vivo</span>
+<div class="mow-seam" id="mowSeam"></div>
+</div>
+<div class="mow-foot"><span class="pct" id="mowPct">45% cut</span><p data-en="Mowed, edged, blown clean, and photographed. The gate is closed and the photo is in your texts before the truck moves." data-es="Cortado, bordeado, soplado, y fotografiado. La puerta queda cerrada y la foto en tus mensajes antes de que el camión se mueva.">Mowed, edged, blown clean, and photographed. The gate is closed and the photo is in your texts before the truck moves.</p></div>
+</div>
+</div></section>
+
+<!-- SERVICES -->
+<section id="services" style="padding-top:0"><div class="wrap">
+<p class="kicker mono" data-en="Services" data-es="Servicios">Services</p>
+<h2 data-en="One crew for the whole yard." data-es="Un equipo para todo el patio.">One crew for the whole yard.</h2>
+<div class="cards">
+<div class="card"><img src="https://images.pexels.com/photos/6728925/pexels-photo-6728925.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A mower cutting a lawn up close" data-es-alt="Una cortadora cortando el césped de cerca" loading="lazy"><div class="cb"><h3 data-en="Weekly lawn care" data-es="Cuidado semanal del césped">Weekly lawn care</h3><p data-en="Mow, edge, trim, and blow, on the same weekday, by the same two people, all year. Miami grass never sleeps, and neither does the route." data-es="Corte, bordes, recorte y soplado, el mismo día de la semana, por las mismas dos personas, todo el año. El césped de Miami nunca duerme, y la ruta tampoco.">Mow, edge, trim, and blow, on the same weekday, by the same two people, all year. Miami grass never sleeps, and neither does the route.</p></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/11400234/pexels-photo-11400234.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A trimmer cutting grass, clippings flying" data-es-alt="Una desbrozadora cortando, con recortes volando" loading="lazy"><div class="cb"><h3 data-en="Cleanups and hedges" data-es="Limpiezas y setos">Cleanups and hedges</h3><p data-en="The yard that got away from you, back in one visit: overgrowth cut back, hedges squared, palms trimmed, debris hauled." data-es="El patio que se te fue de las manos, de vuelta en una visita: maleza recortada, setos cuadrados, palmas podadas, escombros retirados.">The yard that got away from you, back in one visit: overgrowth cut back, hedges squared, palms trimmed, debris hauled.</p></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/4530593/pexels-photo-4530593.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A landscaper working in a backyard garden" data-es-alt="Un jardinero trabajando en un patio trasero" loading="lazy"><div class="cb"><h3 data-en="Sod, mulch, and planting" data-es="Grama, mulch y siembra">Sod, mulch, and planting</h3><p data-en="Dead patches replaced with fresh sod, beds re-mulched, and seasonal color planted where the house actually gets seen." data-es="Zonas muertas reemplazadas con grama fresca, canteros con mulch nuevo, y color de temporada sembrado donde la casa de verdad se ve.">Dead patches replaced with fresh sod, beds re-mulched, and seasonal color planted where the house actually gets seen.</p></div></div>
+</div>
+
+<div class="strip" id="strip">
+<figure><img src="https://images.pexels.com/photos/13630739/pexels-photo-13630739.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A riding mower cutting a big green lawn" data-es-alt="Un tractor cortacésped cortando un césped grande" loading="lazy"><figcaption><b>01</b><span data-en="Big lawns, handled" data-es="Céspedes grandes, resueltos">Big lawns, handled</span></figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/1453499/pexels-photo-1453499.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A gardener holding an electric cutter on a lawn" data-es-alt="Un jardinero con una cortadora eléctrica en el césped" loading="lazy"><figcaption><b>02</b><span data-en="Edges by hand" data-es="Bordes a mano">Edges by hand</span></figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/5178034/pexels-photo-5178034.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A house from above with lush landscaping" data-es-alt="Una casa desde arriba con jardinería frondosa" loading="lazy"><figcaption><b>03</b><span data-en="The finished street view" data-es="La vista terminada desde la calle">The finished street view</span></figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/6728919/pexels-photo-6728919.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A mower working a sunlit lawn up close" data-es-alt="Una cortadora trabajando un césped soleado de cerca" loading="lazy"><figcaption><b>04</b><span data-en="Stripes, not tracks" data-es="Rayas, no huellas">Stripes, not tracks</span></figcaption></figure>
+</div>
+<div class="stripbar"><i id="stripFill"></i></div>
+</div></section>
+
+<!-- QUOTE -->
+<section class="quote" id="quote"><div class="wrap">
+<p class="kicker mono" data-en="Free quote" data-es="Cotización gratis">Free quote</p>
+<h2 data-en="Priced from your address." data-es="Precio desde tu dirección.">Priced from your address.</h2>
+<p class="lead" data-en="Tell us the job and the yard size. We measure the lot from satellite, confirm on the first visit, and the quote never changes after that." data-es="Dinos el trabajo y el tamaño del patio. Medimos el lote por satélite, confirmamos en la primera visita, y la cotización no cambia después.">Tell us the job and the yard size. We measure the lot from satellite, confirm on the first visit, and the quote never changes after that.</p>
+<form class="order" id="quoteForm">
+<div class="form-grid">
+<div><label for="fName" data-en="Your name" data-es="Tu nombre">Your name</label><input id="fName" required autocomplete="name" placeholder="Carlos"></div>
+<div><label for="fPhone" data-en="Phone" data-es="Teléfono">Phone</label><input id="fPhone" required type="tel" autocomplete="tel" placeholder="(305) 555-0000"></div>
+</div>
+<div class="form-grid">
+<div><label for="fSvc" data-en="What do you need" data-es="Qué necesitas">What do you need</label>
+<select id="fSvc"><option data-en="Weekly lawn care" data-es="Cuidado semanal del césped">Weekly lawn care</option><option data-en="One-time cleanup" data-es="Limpieza única">One-time cleanup</option><option data-en="Hedges and palms" data-es="Setos y palmas">Hedges and palms</option><option data-en="Sod install" data-es="Instalación de grama">Sod install</option><option data-en="Irrigation check" data-es="Revisión de riego">Irrigation check</option><option data-en="Full yard makeover" data-es="Renovación completa del patio">Full yard makeover</option></select></div>
+<div><label for="fSize" data-en="Yard size" data-es="Tamaño del patio">Yard size</label>
+<select id="fSize"><option data-en="Small, under 3,000 sq ft" data-es="Pequeño, menos de 3,000 pies²">Small, under 3,000 sq ft</option><option data-en="Standard lot" data-es="Lote estándar">Standard lot</option><option data-en="Large, half acre plus" data-es="Grande, media acre o más">Large, half acre plus</option><option data-en="Not sure" data-es="No estoy seguro">Not sure</option></select></div>
+</div>
+<label for="fAddr" data-en="Property address" data-es="Dirección de la propiedad">Property address</label>
+<input id="fAddr" placeholder="123 Palm Ave, Miami">
+<div class="msgprev"><span class="mono" data-en="Your quote request" data-es="Tu solicitud">Your quote request</span><p class="bubble" id="msgBubble">Weekly lawn care, standard lot.</p></div>
+<button class="btn" type="submit" data-en="Send my quote request" data-es="Enviar mi solicitud">Send my quote request</button>
+<div class="done" id="done" role="status"></div>
+<p style="font-size:12px;color:#8b9a70;margin-top:12px" data-en="Example design: the number is fictional and this demo form sends nothing." data-es="Diseño de ejemplo: el número es ficticio y este formulario de muestra no envía nada.">Example design: the number is fictional and this demo form sends nothing.</p>
+</form>
+</div></section>
+
+<!-- PRICES at the bottom -->
+<section class="prices" id="prices"><div class="wrap">
+<p class="kicker mono" data-en="Prices" data-es="Precios">Prices</p>
+<h2 data-en="Straight numbers. No contracts." data-es="Números claros. Sin contratos.">Straight numbers. No contracts.</h2>
+<ul class="price-list">
+<li class="prow"><div><h3 data-en="Weekly lawn care plan" data-es="Plan semanal de césped">Weekly lawn care plan</h3><p data-en="Mow, edge, trim, blow, photo proof. Billed monthly, cancel anytime." data-es="Corte, bordes, recorte, soplado, prueba en foto. Facturado mensual, cancela cuando quieras.">Mow, edge, trim, blow, photo proof. Billed monthly, cancel anytime.</p></div><span class="pr">$189<small data-en="per month" data-es="al mes">per month</small></span></li>
+<li class="prow"><div><h3 data-en="One-time cleanup" data-es="Limpieza única">One-time cleanup</h3><p data-en="Overgrowth, hedges, debris haul. One visit, whole yard." data-es="Maleza, setos, retiro de escombros. Una visita, todo el patio.">Overgrowth, hedges, debris haul. One visit, whole yard.</p></div><span class="pr">$249</span></li>
+<li class="prow"><div><h3 data-en="Hedge and palm trim" data-es="Poda de setos y palmas">Hedge and palm trim</h3><p data-en="Squared hedges, palms cleaned to the 9-to-3 line, fronds hauled." data-es="Setos cuadrados, palmas limpias a la línea 9-a-3, hojas retiradas.">Squared hedges, palms cleaned to the 9-to-3 line, fronds hauled.</p></div><span class="pr">$129</span></li>
+<li class="prow"><div><h3 data-en="Mulch refresh" data-es="Mulch nuevo">Mulch refresh</h3><p data-en="Old mulch raked, fresh layer down, beds edged sharp." data-es="Mulch viejo rastrillado, capa fresca puesta, canteros con bordes definidos.">Old mulch raked, fresh layer down, beds edged sharp.</p></div><span class="pr">$179</span></li>
+<li class="prow"><div><h3 data-en="Seasonal flowers" data-es="Flores de temporada">Seasonal flowers</h3><p data-en="Color planted at the entry and beds, rotated each season." data-es="Color sembrado en la entrada y los canteros, rotado cada temporada.">Color planted at the entry and beds, rotated each season.</p></div><span class="pr">$149</span></li>
+<li class="prow"><div><h3 data-en="Irrigation check and repair" data-es="Revisión y reparación de riego">Irrigation check and repair</h3><p data-en="Every head tested, leaks found, timer set to the season." data-es="Cada aspersor probado, fugas encontradas, temporizador según la temporada.">Every head tested, leaks found, timer set to the season.</p></div><span class="pr">$95</span></li>
+<li class="prow"><div><h3 data-en="Sod install" data-es="Instalación de grama">Sod install</h3><p data-en="Old turf out, soil leveled, fresh St. Augustine down and watered in." data-es="Grama vieja fuera, suelo nivelado, St. Augustine fresca puesta y regada.">Old turf out, soil leveled, fresh St. Augustine down and watered in.</p></div><span class="pr">$899<small data-en="from" data-es="desde">from</small></span></li>
+<li class="prow"><div><h3 data-en="Full yard makeover" data-es="Renovación completa del patio">Full yard makeover</h3><p data-en="Design, planting, sod, mulch, and lighting plan in one project." data-es="Diseño, siembra, grama, mulch y plan de iluminación en un solo proyecto.">Design, planting, sod, mulch, and lighting plan in one project.</p></div><span class="pr">$1,499<small data-en="from" data-es="desde">from</small></span></li>
+</ul>
+<div class="cta-row" style="margin-top:26px"><a class="btn main" href="#quote" data-en="Get a free quote" data-es="Cotización gratis">Get a free quote</a><a class="btn ghost" href="tel:+13055550164" style="background:transparent;color:var(--paper)" data-en="Call (305) 555-0164" data-es="Llamar (305) 555-0164">Call (305) 555-0164</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap cols">
+<div><p class="flogo">VERDE <b>VIVO</b></p><p style="margin-top:10px" data-en="Lawn care and landscaping across Miami, from Pinecrest to Doral." data-es="Césped y jardinería en todo Miami, de Pinecrest a Doral.">Lawn care and landscaping across Miami, from Pinecrest to Doral.</p></div>
+<div><p data-en="Pinecrest · Coral Gables · Kendall · Doral · Cutler Bay" data-es="Pinecrest · Coral Gables · Kendall · Doral · Cutler Bay">Pinecrest · Coral Gables · Kendall · Doral · Cutler Bay</p><p style="margin-top:8px" data-en="Routes run Mon to Sat, 7 AM to 6 PM" data-es="Rutas de Lun a Sáb, 7 AM a 6 PM">Routes run Mon to Sat, 7 AM to 6 PM</p><p style="margin-top:8px"><a href="tel:+13055550164">(305) 555-0164</a></p></div>
+<div><p data-en="Example design by Seba Sites. Verde Vivo is a fictional business. Stock photos from Pexels." data-es="Diseño de ejemplo de Seba Sites. Verde Vivo es un negocio ficticio. Fotos de archivo de Pexels.">Example design by Seba Sites. Verde Vivo is a fictional business. Stock photos from Pexels.</p><p style="margin-top:8px" data-en="Terms · Billing · Privacy · Policies updated Dec 16, 2026" data-es="Términos · Pagos · Privacidad · Políticas actualizadas el 16 de dic de 2026">Terms · Billing · Privacy · Policies updated Dec 16, 2026</p><p class="credit" style="margin-top:8px"><span data-en="Website by" data-es="Página web por">Website by</span> <a href="https://sebasites.com">Seba Sites</a></p></div>
+</div></footer>
+
+<div class="callbar"><a href="tel:+13055550164" data-en="Call now" data-es="Llamar ahora">Call now</a><a href="#quote" data-en="Free quote" data-es="Cotización gratis">Free quote</a></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var lang="en";
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* Mow line: scroll drives it, drag overrides */
+var stage=$("mowStage"), clean=$("mowClean"), seam=$("mowSeam"), pct=$("mowPct");
+var mowP=45, dragging=false, autoT=0;
+function setMow(p){mowP=Math.max(2,Math.min(98,p));clean.style.clipPath="inset(0 "+(100-mowP)+"% 0 0)";seam.style.left=mowP+"%";pct.textContent=Math.round(mowP)+"% "+(lang==="es"?"cortado":"cut");}
+function stageX(cx){var r=stage.getBoundingClientRect();return (cx-r.left)/r.width*100;}
+stage.addEventListener("pointerdown",function(e){dragging=true;stage.setPointerCapture(e.pointerId);setMow(stageX(e.clientX));});
+stage.addEventListener("pointermove",function(e){if(dragging)setMow(stageX(e.clientX));});
+stage.addEventListener("pointerup",function(){dragging=false;});
+stage.addEventListener("pointercancel",function(){dragging=false;});
+function onScroll(){
+ if(dragging)return;
+ var r=stage.getBoundingClientRect();var vh=window.innerHeight;
+ var prog=(vh*0.85-r.top)/(vh*0.85+ r.height*0.4);
+ prog=Math.max(0,Math.min(1,prog));
+ if(r.top<vh&&r.bottom>0)setMow(8+prog*88);
+}
+window.addEventListener("scroll",onScroll,{passive:true});
+/* gentle auto sweep until the visitor scrolls or drags */
+function auto(){if(reduced||dragging)return;autoT+=0.016;var p=45+Math.sin(autoT*0.9)*30;if(window.scrollY<10)setMow(p);requestAnimationFrame(auto);}
+if(!reduced)requestAnimationFrame(auto);
+onScroll();setMow(45);
+/* Filmstrip */
+var strip=$("strip");
+function sp(){var m=strip.scrollWidth-strip.clientWidth;var p=m>0?strip.scrollLeft/m:0;$("stripFill").style.width=(18+p*82)+"%";}
+strip.addEventListener("scroll",sp,{passive:true});sp();
+/* Quote summary */
+function summary(){var s=$("fSvc").options[$("fSvc").selectedIndex].textContent;var z=$("fSize").options[$("fSize").selectedIndex].textContent.toLowerCase();$("msgBubble").textContent=s+", "+z+".";}
+$("fSvc").addEventListener("change",summary);$("fSize").addEventListener("change",summary);
+/* Ticker */
+function buildTick(){var t=lang==="es"?"CORTE SEMANAL ✦ PODA DE PALMAS ✦ LIMPIEZAS ✦ GRAMA NUEVA ✦ RIEGO ✦ SIN CONTRATOS ✦ ":"WEEKLY MOWING ✦ PALM TRIMMING ✦ CLEANUPS ✦ FRESH SOD ✦ IRRIGATION ✦ NO CONTRACTS ✦ ";$("tick").textContent=t.repeat(4);}
+buildTick();
+/* Language */
+function setLang(l){lang=l;
+ document.querySelectorAll("[data-en]").forEach(function(el){var v=el.getAttribute("data-"+l);if(v!==null&&el.children.length===0)el.textContent=v;});
+ document.querySelectorAll("#fSvc option,#fSize option").forEach(function(o){o.textContent=o.getAttribute("data-"+l);});
+ document.querySelectorAll(".prow .pr small").forEach(function(s){s.textContent=s.getAttribute("data-"+l);});
+ document.querySelectorAll("img[data-es-alt]").forEach(function(im){if(l==="es")im.alt=im.getAttribute("data-es-alt");});
+ $("btnEN").classList.toggle("on",l==="en");$("btnES").classList.toggle("on",l==="es");
+ document.documentElement.lang=l;buildTick();summary();setMow(mowP);
+}
+$("btnEN").addEventListener("click",function(){setLang("en");});
+$("btnES").addEventListener("click",function(){setLang("es");});
+/* Form */
+$("quoteForm").addEventListener("submit",function(e){e.preventDefault();var n=$("fName").value.trim()||"friend";var d=$("done");
+ d.textContent=lang==="es"?("Listo, "+n+". Tu solicitud va en camino. Te llamamos hoy con tu precio."):("Done, "+n+". Your quote request is in. We will call today with your price.");
+ d.classList.add("show");d.scrollIntoView({behavior:"smooth",block:"center"});});
+summary();
+})();
+</script>
+</body>
+</html>
