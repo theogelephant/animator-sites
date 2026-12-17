@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FILO Barber Club — Barbershop, Wynwood Miami | Example Design</title>
+<meta name="description" content="FILO Barber Club, Wynwood. Fades, classic cuts, beard work and hot towel shaves. Pick your barber, book your chair. Example design by Seba Sites.">
+<meta name="theme-color" content="#121110">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23121110'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23c8a24a' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#121110;--ink2:#1a1815;--panel:#201d19;--paper:#f5f1e8;--cream:#eae2d0;--brass:#c8a24a;--brass-d:#9a7a2e;--muted:#a49a87;--line:rgba(200,162,74,.30)}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.banner{background:var(--brass);color:#171307;text-align:center;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:9px 12px;font-weight:700}
+.banner a{margin-left:6px}
+header{position:sticky;top:0;z-index:40;background:rgba(18,17,16,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0}
+.logo{font-family:Georgia,serif;font-size:20px;letter-spacing:.2em;text-decoration:none;white-space:nowrap}
+.logo b{color:var(--brass);font-weight:400}
+.navlinks{display:none;gap:24px;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.navlinks a{text-decoration:none}
+.nav-right{display:flex;gap:10px;align-items:center}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:transparent;border:0;color:var(--muted);padding:7px 12px;font:inherit;font-size:12px;cursor:pointer}
+.lang button.on{background:var(--brass);color:#171307;font-weight:800}
+.nav-call{display:inline-flex;align-items:center;gap:7px;background:var(--paper);color:#121110;text-decoration:none;font-weight:800;font-size:13px;border-radius:999px;padding:9px 15px}
+.nav-call svg{width:15px;height:15px;fill:#121110}
+.hero{position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;filter:brightness(.42)}
+.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,17,16,.25),rgba(18,17,16,.88))}
+.hero-in{position:relative;z-index:2;padding:74px 0 60px;max-width:720px}
+.eyebrow{color:var(--brass);margin-bottom:14px}
+h1{font-size:clamp(48px,11vw,84px);line-height:.98}
+h1 .w{display:inline-block;animation:rise .85s cubic-bezier(.2,.8,.2,1) both}
+h1 .w:nth-child(2){animation-delay:.13s}h1 .w:nth-child(3){animation-delay:.26s}h1 .w:nth-child(4){animation-delay:.39s}
+h1 em{font-style:normal;color:var(--brass)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.sub{color:#ddd5c2;max-width:48ch;margin-top:16px;font-size:16px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:14px 24px;font-size:14px;font-weight:800;border:1px solid var(--brass);cursor:pointer;font:inherit;text-align:center}
+.btn.main{background:var(--brass);color:#171307}
+.btn.ghost{background:rgba(18,17,16,.4);color:var(--paper)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12px;color:var(--cream);background:rgba(18,17,16,.45)}
+.ticker{background:#0c0b0a;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:11px 0}
+.ticker-track{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:tick 26s linear infinite;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--cream)}
+@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:62px 0}
+.kicker{color:var(--brass);margin-bottom:10px}
+h2{font-size:clamp(32px,6vw,46px);line-height:1.04}
+.lead{color:#cfc7b4;max-width:58ch;margin-top:10px}
+/* Timed showcase, signature */
+.show{margin-top:26px;background:var(--panel);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.show-stage{position:relative;aspect-ratio:4/3;background:#000}
+.show-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .55s}
+.show-stage img.on{opacity:1}
+.show-bars{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:6px;z-index:3}
+.show-bars i{flex:1;height:4px;border-radius:99px;background:rgba(255,255,255,.28);overflow:hidden;position:relative}
+.show-bars i b{position:absolute;inset:0;width:0;background:var(--brass)}
+.show-bars i.done b{width:100%}
+.show-tag{position:absolute;left:12px;bottom:12px;z-index:3;background:rgba(10,9,8,.85);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:12px;color:var(--cream)}
+.show-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:rgba(10,9,8,.7);color:#fff;font-size:18px;cursor:pointer}
+.show-prev{left:10px}.show-next{right:10px}
+.show-body{padding:24px}
+.show-body h3{font-size:30px}
+.show-body .spec{color:var(--brass);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-top:2px}
+.show-body p{color:#cfc7b4;font-size:14px;margin-top:10px;max-width:56ch}
+.show-tabs{display:flex;gap:9px;flex-wrap:wrap;padding:0 24px 24px}
+.show-tabs button{cursor:pointer;font:inherit;background:#171410;color:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:14px}
+.show-tabs button.on{background:var(--brass);color:#171307;font-weight:800;border-color:var(--brass)}
+/* Craft steps */
+.steps{display:grid;gap:14px;margin-top:26px}
+.step{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:22px}
+.step .n{color:var(--brass);font-family:Georgia,serif;font-size:26px}
+.step h3{font-size:20px;margin:5px 0}
+.step p{color:#c9c0aa;font-size:14px}
+/* Filmstrip */
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 2px 8px;cursor:grab;-webkit-overflow-scrolling:touch}
+.strip figure{flex:0 0 76%;scroll-snap-align:start;border-radius:20px;overflow:hidden;position:relative}
+.strip img{width:100%;height:290px;object-fit:cover}
+.strip figcaption{position:absolute;left:12px;bottom:12px;background:rgba(10,9,8,.86);color:#fff;border-radius:999px;padding:7px 13px;font-size:12px}
+.strip figcaption b{color:var(--brass);font-family:"JetBrains Mono",monospace;font-weight:400;margin-right:7px}
+.stripbar{height:4px;background:#2a2721;border-radius:99px;margin-top:12px;overflow:hidden}
+.stripbar i{display:block;height:100%;width:18%;background:var(--brass);border-radius:99px}
+/* Booking */
+.book{background:var(--paper);color:#171512}
+.book h2{color:#121110}.book .lead{color:#57503f}.book .kicker{color:var(--brass-d)}
+form.order{background:#fff;border:1px solid #e3dcc8;border-radius:24px;padding:24px;margin-top:24px;box-shadow:0 18px 44px rgba(20,16,4,.08)}
+form.order label{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#6d6450;margin:14px 0 6px;font-weight:700}
+form.order input,form.order select{width:100%;padding:13px 14px;border:1px solid #d8d0b8;border-radius:12px;font:inherit;background:#fff;color:#171512}
+form.order .btn{margin-top:20px;width:100%;background:var(--brass);color:#171307}
+.msgprev{background:#f3efe2;border:1px solid #e0d8bf;border-radius:16px;padding:16px;margin-top:20px}
+.msgprev .mono{color:#8a8069}
+.bubble{background:#fff;border:1px solid #e3dcc8;border-radius:14px;padding:13px 15px;margin-top:9px;font-size:14px}
+.done{display:none;margin-top:16px;background:#e9f2df;border:1px solid #b3cc9a;color:#2c4a1e;border-radius:12px;padding:14px;font-size:14px}
+.done.show{display:block}
+/* Prices, at the bottom */
+.prices{padding:64px 0 70px}
+.price-list{list-style:none;margin-top:26px;border-top:1px solid var(--line)}
+.prow{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:17px 4px;border-bottom:1px solid var(--line)}
+.prow h3{font-size:21px}
+.prow p{color:#b7ad97;font-size:13px;margin-top:2px;max-width:48ch}
+.prow .pr{font-family:Georgia,serif;color:var(--brass);font-size:24px;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:38px 0 96px;color:var(--muted);font-size:13px;background:#0c0b0a}
+footer .cols{display:grid;gap:20px}
+footer .flogo{font-family:Georgia,serif;font-size:20px;letter-spacing:.2em;color:var(--paper)}
+footer .flogo b{color:var(--brass);font-weight:400}
+.credit a{color:var(--brass);text-decoration:none}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;background:rgba(10,9,8,.97);border-top:1px solid var(--line)}
+.callbar a{flex:1;text-align:center;padding:15px 8px;text-decoration:none;font-weight:800;font-size:14px;color:var(--paper)}
+.callbar a:first-child{background:var(--brass);color:#171307}
+:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+@media(min-width:860px){
+ .navlinks{display:flex}
+ .hero-in{padding:104px 0 84px}
+ .show{display:grid;grid-template-columns:1.15fr .85fr}
+ .show-stage{aspect-ratio:auto;min-height:430px}
+ .steps{grid-template-columns:repeat(3,1fr)}
+ .strip figure{flex-basis:42%}
+ .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+ footer .cols{grid-template-columns:1.3fr 1fr 1fr}
+ .callbar{display:none}
+ footer{padding-bottom:38px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<p class="banner"><span data-en="Example design by Seba Sites. This is a fictional business. Want a website like this?" data-es="Diseño de ejemplo de Seba Sites. Este es un negocio ficticio. ¿Quieres una página como esta?">Example design by Seba Sites. This is a fictional business. Want a website like this?</span><a href="https://sebasites.com/#contact" data-en="Get your own" data-es="Pide la tuya">Get your own</a></p>
+
+<header><div class="wrap nav">
+<a class="logo" href="#top">FILO <b>BARBER CLUB</b></a>
+<nav class="navlinks"><a href="#chairs" data-en="The chairs" data-es="Las sillas">The chairs</a><a href="#craft" data-en="The craft" data-es="El oficio">The craft</a><a href="#book" data-en="Book" data-es="Reservar">Book</a><a href="#prices" data-en="Prices" data-es="Precios">Prices</a></nav>
+<div class="nav-right">
+<div class="lang"><button id="btnEN" class="on" type="button">EN</button><button id="btnES" type="button">ES</button></div>
+<a class="nav-call" href="tel:+13055550193"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l2.6 3.2-1.6 2.4c1 2.2 3 4.2 5.3 5.3l2.4-1.6 3.2 2.6-1.3 3.1C11.4 18.8 5.2 12.6 3.5 6.8z"/></svg><span data-en="Call" data-es="Llamar">Call</span></a>
+</div></div></header>
+
+<main id="top">
+<section class="hero">
+<div class="hero-bg"><img src="https://images.pexels.com/photos/7518689/pexels-photo-7518689.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="A modern barbershop interior with chairs and mirrors" data-es-alt="El interior de una barbería moderna con sillas y espejos" fetchpriority="high"></div>
+<div class="wrap hero-in">
+<p class="eyebrow mono" data-en="Wynwood, Miami · Walk-ins and bookings" data-es="Wynwood, Miami · Sin cita y con reserva">Wynwood, Miami · Walk-ins and bookings</p>
+<h1><span class="w" data-en="Look" data-es="Luce">Look</span> <span class="w" data-en="like" data-es="como">like</span> <span class="w"><em data-en="money." data-es="dinero.">money.</em></span></h1>
+<p class="sub" data-en="Three chairs, three specialists, zero rushed cuts. Pick your barber below, watch him work, and the booking form follows your pick." data-es="Tres sillas, tres especialistas, cero cortes apurados. Elige tu barbero abajo, míralo trabajar, y el formulario de reserva sigue tu elección.">Three chairs, three specialists, zero rushed cuts. Pick your barber below, watch him work, and the booking form follows your pick.</p>
+<div class="cta-row"><a class="btn main" href="#book" data-en="Book a chair" data-es="Reservar una silla">Book a chair</a><a class="btn ghost" href="#prices" data-en="See prices" data-es="Ver precios">See prices</a></div>
+<div class="chips"><span class="chip" data-en="Open until 9 PM" data-es="Abierto hasta las 9 PM">Open until 9 PM</span><span class="chip" data-en="Hot towel finish" data-es="Acabado con toalla caliente">Hot towel finish</span><span class="chip" data-en="EN / ES in the chair" data-es="EN / ES en la silla">EN / ES in the chair</span></div>
+</div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tick"></div></div>
+
+<!-- SIGNATURE: timed showcase barber picker -->
+<section id="chairs"><div class="wrap">
+<p class="kicker mono" data-en="The chairs" data-es="Las sillas">The chairs</p>
+<h2 data-en="Your barber, on rotation." data-es="Tu barbero, en rotación.">Your barber, on rotation.</h2>
+<p class="lead" data-en="The stage rotates on its own, story style. Tap a name to jump to your barber, hold the photo to pause, and book straight from the stage." data-es="El escenario rota solo, estilo historia. Toca un nombre para saltar a tu barbero, mantén la foto para pausar, y reserva directo desde el escenario.">The stage rotates on its own, story style. Tap a name to jump to your barber, hold the photo to pause, and book straight from the stage.</p>
+
+<div class="show" id="showBox">
+<div class="show-stage" id="showStage">
+<img class="on" src="https://images.pexels.com/photos/17712921/pexels-photo-17712921.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Leo Vargas doing clipper work on a fade" data-es-alt="Leo Vargas trabajando un fade con máquina">
+<img src="https://images.pexels.com/photos/16997937/pexels-photo-16997937.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Sam Otero giving a classic cut in a vintage shop" data-es-alt="Sam Otero haciendo un corte clásico en una barbería vintage" loading="lazy">
+<img src="https://images.pexels.com/photos/3998407/pexels-photo-3998407.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Nico Reyes shaking out the cape before beard work" data-es-alt="Nico Reyes sacudiendo la capa antes de trabajar una barba" loading="lazy">
+<div class="show-bars"><i><b id="bar0"></b></i><i><b id="bar1"></b></i><i><b id="bar2"></b></i></div>
+<button class="show-nav show-prev" id="prevB" type="button" aria-label="Previous barber">&#8592;</button>
+<button class="show-nav show-next" id="nextB" type="button" aria-label="Next barber">&#8594;</button>
+<span class="show-tag" id="showTag">Chair 1 · Fades and modern cuts</span>
+</div>
+<div>
+<div class="show-body">
+<h3 id="bName">Leo Vargas</h3>
+<p class="spec" id="bSpec">Chair 1 · Fades and modern cuts · 9 years</p>
+<p id="bBio">The fade specialist. Skin fades, tapers, and designs that still look right two weeks later, because the blend is built to grow out clean.</p>
+<a class="btn main" href="#book" id="bCta" style="margin-top:16px">Book with Leo · Chair 1</a>
+</div>
+<div class="show-tabs" id="bTabs">
+<button type="button" class="on" data-i="0">Leo Vargas</button>
+<button type="button" data-i="1">Sam Otero</button>
+<button type="button" data-i="2">Nico Reyes</button>
+</div>
+</div>
+</div>
+</div></section>
+
+<!-- CRAFT -->
+<section id="craft" style="padding-top:0"><div class="wrap">
+<p class="kicker mono" data-en="The craft" data-es="El oficio">The craft</p>
+<h2 data-en="Forty minutes. Done right." data-es="Cuarenta minutos. Bien hechos.">Forty minutes. Done right.</h2>
+<div class="steps">
+<div class="step"><div class="n">01</div><h3 data-en="The consult is real" data-es="La consulta es de verdad">The consult is real</h3><p data-en="Two minutes before the clippers. We look at your head shape, your growth pattern, and the photo you brought, then we agree on the cut." data-es="Dos minutos antes de la máquina. Miramos la forma de tu cabeza, tu crecimiento, y la foto que trajiste, y acordamos el corte.">Two minutes before the clippers. We look at your head shape, your growth pattern, and the photo you brought, then we agree on the cut.</p></div>
+<div class="step"><div class="n">02</div><h3 data-en="One barber, start to finish" data-es="Un barbero, de inicio a fin">One barber, start to finish</h3><p data-en="The person who starts your cut finishes it, styles it, and checks it in the mirror with you. No handoffs, no assembly line." data-es="La persona que empieza tu corte lo termina, lo peina, y lo revisa en el espejo contigo. Sin traspasos, sin línea de montaje.">The person who starts your cut finishes it, styles it, and checks it in the mirror with you. No handoffs, no assembly line.</p></div>
+<div class="step"><div class="n">03</div><h3 data-en="The towel is the point" data-es="La toalla es el punto">The towel is the point</h3><p data-en="Every full service ends hot towel, razor-clean edges, and product matched to your hair, explained before it goes on." data-es="Todo servicio completo termina con toalla caliente, bordes limpios a navaja, y producto según tu pelo, explicado antes de aplicarlo.">Every full service ends hot towel, razor-clean edges, and product matched to your hair, explained before it goes on.</p></div>
+</div>
+
+<div class="strip" id="strip">
+<figure><img src="https://images.pexels.com/photos/33448216/pexels-photo-33448216.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A fade blended close up" data-es-alt="Un fade difuminado de cerca" loading="lazy"><figcaption><b>01</b><span data-en="The blend" data-es="El difuminado">The blend</span></figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/32329615/pexels-photo-32329615.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Scissor work on a classic cut" data-es-alt="Trabajo de tijera en un corte clásico" loading="lazy"><figcaption><b>02</b><span data-en="Scissor work" data-es="Trabajo de tijera">Scissor work</span></figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/1319459/pexels-photo-1319459.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A shave bowl, brushes, and straight razors laid out" data-es-alt="Un tazón de afeitar, brochas y navajas rectas preparadas" loading="lazy"><figcaption><b>03</b><span data-en="The shave kit" data-es="El kit de afeitado">The shave kit</span></figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/20785318/pexels-photo-20785318.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="The brick-walled interior of the shop" data-es-alt="El interior de paredes de ladrillo del local" loading="lazy"><figcaption><b>04</b><span data-en="The room" data-es="El local">The room</span></figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/12505400/pexels-photo-12505400.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A vintage red barber chair by the window" data-es-alt="Una silla de barbero roja vintage junto a la ventana" loading="lazy"><figcaption><b>05</b><span data-en="Chair three" data-es="La silla tres">Chair three</span></figcaption></figure>
+</div>
+<div class="stripbar"><i id="stripFill"></i></div>
+</div></section>
+
+<!-- BOOKING -->
+<section class="book" id="book"><div class="wrap">
+<p class="kicker mono" data-en="Book your chair" data-es="Reserva tu silla">Book your chair</p>
+<h2 data-en="The form follows your barber." data-es="El formulario sigue a tu barbero.">The form follows your barber.</h2>
+<p class="lead" data-en="Whoever is on the stage above is who this form books. Change your mind up there, and it changes down here." data-es="Quien esté en el escenario arriba es quien reserva este formulario. Cambias de idea arriba, y cambia aquí abajo.">Whoever is on the stage above is who this form books. Change your mind up there, and it changes down here.</p>
+<form class="order" id="bookForm">
+<div class="form-grid">
+<div><label for="fName" data-en="Your name" data-es="Tu nombre">Your name</label><input id="fName" required autocomplete="name" placeholder="Alex"></div>
+<div><label for="fPhone" data-en="Phone" data-es="Teléfono">Phone</label><input id="fPhone" required type="tel" autocomplete="tel" placeholder="(305) 555-0000"></div>
+</div>
+<div class="form-grid">
+<div><label for="fBarber" data-en="Barber" data-es="Barbero">Barber</label>
+<select id="fBarber"><option>Leo Vargas · Chair 1</option><option>Sam Otero · Chair 2</option><option>Nico Reyes · Chair 3</option></select></div>
+<div><label for="fSvc" data-en="Service" data-es="Servicio">Service</label>
+<select id="fSvc"><option data-en="Signature Cut" data-es="Corte Signature">Signature Cut</option><option data-en="Skin Fade" data-es="Fade a Piel">Skin Fade</option><option data-en="Cut and Beard" data-es="Corte y Barba">Cut and Beard</option><option data-en="Beard Sculpt" data-es="Diseño de Barba">Beard Sculpt</option><option data-en="Hot Towel Shave" data-es="Afeitado con Toalla Caliente">Hot Towel Shave</option><option data-en="Kids Cut, under 12" data-es="Corte de Niño, menor de 12">Kids Cut, under 12</option><option data-en="The Full Chair" data-es="La Silla Completa">The Full Chair</option><option data-en="Grey Blend" data-es="Difuminado de Canas">Grey Blend</option></select></div>
+</div>
+<label for="fWhen" data-en="Preferred day and time" data-es="Día y hora que prefieres">Preferred day and time</label>
+<input id="fWhen" placeholder="Saturday, after 2 PM">
+<div class="msgprev"><span class="mono" data-en="Your booking" data-es="Tu reserva">Your booking</span><p class="bubble" id="msgBubble">Signature Cut with Leo Vargas, Chair 1.</p></div>
+<button class="btn" type="submit" data-en="Book my chair" data-es="Reservar mi silla">Book my chair</button>
+<div class="done" id="done" role="status"></div>
+<p style="font-size:12px;color:#8a8069;margin-top:12px" data-en="Example design: the number is fictional and this demo form sends nothing." data-es="Diseño de ejemplo: el número es ficticio y este formulario de muestra no envía nada.">Example design: the number is fictional and this demo form sends nothing.</p>
+</form>
+</div></section>
+
+<!-- PRICES at the bottom -->
+<section class="prices" id="prices"><div class="wrap">
+<p class="kicker mono" data-en="Prices" data-es="Precios">Prices</p>
+<h2 data-en="The full list. Nothing hidden." data-es="La lista completa. Nada escondido.">The full list. Nothing hidden.</h2>
+<ul class="price-list">
+<li class="prow"><div><h3 data-en="Signature Cut" data-es="Corte Signature">Signature Cut</h3><p data-en="Consult, cut, wash, style, and the mirror check." data-es="Consulta, corte, lavado, peinado, y la revisión en el espejo.">Consult, cut, wash, style, and the mirror check.</p></div><span class="pr">$35</span></li>
+<li class="prow"><div><h3 data-en="Skin Fade" data-es="Fade a Piel">Skin Fade</h3><p data-en="Zero-blended fade, razor-finished edges." data-es="Fade difuminado a cero, bordes terminados a navaja.">Zero-blended fade, razor-finished edges.</p></div><span class="pr">$38</span></li>
+<li class="prow"><div><h3 data-en="Cut and Beard" data-es="Corte y Barba">Cut and Beard</h3><p data-en="The cut, plus beard shaped, lined, and oiled." data-es="El corte, más barba diseñada, delineada y con aceite.">The cut, plus beard shaped, lined, and oiled.</p></div><span class="pr">$55</span></li>
+<li class="prow"><div><h3 data-en="Beard Sculpt" data-es="Diseño de Barba">Beard Sculpt</h3><p data-en="Shape, hot towel, razor lines, and finish." data-es="Forma, toalla caliente, líneas a navaja, y acabado.">Shape, hot towel, razor lines, and finish.</p></div><span class="pr">$25</span></li>
+<li class="prow"><div><h3 data-en="Hot Towel Shave" data-es="Afeitado con Toalla Caliente">Hot Towel Shave</h3><p data-en="Two towels, straight razor, cold towel close." data-es="Dos toallas, navaja recta, cierre con toalla fría.">Two towels, straight razor, cold towel close.</p></div><span class="pr">$40</span></li>
+<li class="prow"><div><h3 data-en="Kids Cut, under 12" data-es="Corte de Niño, menor de 12">Kids Cut, under 12</h3><p data-en="Patient chairs, first-cut certificate for the little ones." data-es="Sillas con paciencia, certificado de primer corte para los pequeños.">Patient chairs, first-cut certificate for the little ones.</p></div><span class="pr">$28</span></li>
+<li class="prow"><div><h3 data-en="Grey Blend" data-es="Difuminado de Canas">Grey Blend</h3><p data-en="Takes the grey back five years, never looks dyed." data-es="Devuelve las canas cinco años atrás, nunca se ve teñido.">Takes the grey back five years, never looks dyed.</p></div><span class="pr">$30</span></li>
+<li class="prow"><div><h3 data-en="The Full Chair" data-es="La Silla Completa">The Full Chair</h3><p data-en="Cut, beard, hot towel shave, and finish. The whole hour." data-es="Corte, barba, afeitado con toalla caliente, y acabado. La hora completa.">Cut, beard, hot towel shave, and finish. The whole hour.</p></div><span class="pr">$75</span></li>
+</ul>
+<div class="cta-row" style="margin-top:26px"><a class="btn main" href="#book" data-en="Book a chair" data-es="Reservar una silla">Book a chair</a><a class="btn ghost" href="tel:+13055550193" style="background:transparent;color:var(--paper)" data-en="Call (305) 555-0193" data-es="Llamar (305) 555-0193">Call (305) 555-0193</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap cols">
+<div><p class="flogo">FILO <b>BARBER CLUB</b></p><p style="margin-top:10px" data-en="Fades, classic cuts, beard work, and hot towel shaves in Wynwood." data-es="Fades, cortes clásicos, trabajo de barba, y afeitados con toalla caliente en Wynwood.">Fades, classic cuts, beard work, and hot towel shaves in Wynwood.</p></div>
+<div><p data-en="2140 NW 2nd Ave, Wynwood, Miami" data-es="2140 NW 2nd Ave, Wynwood, Miami">2140 NW 2nd Ave, Wynwood, Miami</p><p style="margin-top:8px" data-en="Tue to Sat, 10 AM to 9 PM · Sun, 11 AM to 5 PM · Mon closed" data-es="Mar a Sáb, 10 AM a 9 PM · Dom, 11 AM a 5 PM · Lun cerrado">Tue to Sat, 10 AM to 9 PM · Sun, 11 AM to 5 PM · Mon closed</p><p style="margin-top:8px"><a href="tel:+13055550193">(305) 555-0193</a></p></div>
+<div><p data-en="Example design by Seba Sites. FILO is a fictional business. Stock photos from Pexels." data-es="Diseño de ejemplo de Seba Sites. FILO es un negocio ficticio. Fotos de archivo de Pexels.">Example design by Seba Sites. FILO is a fictional business. Stock photos from Pexels.</p><p style="margin-top:8px" data-en="Terms · Billing · Privacy · Policies updated Dec 16, 2026" data-es="Términos · Pagos · Privacidad · Políticas actualizadas el 16 de dic de 2026">Terms · Billing · Privacy · Policies updated Dec 16, 2026</p><p class="credit" style="margin-top:8px"><span data-en="Website by" data-es="Página web por">Website by</span> <a href="https://sebasites.com">Seba Sites</a></p></div>
+</div></footer>
+
+<div class="callbar"><a href="tel:+13055550193" data-en="Call now" data-es="Llamar ahora">Call now</a><a href="#book" data-en="Book a chair" data-es="Reservar una silla">Book a chair</a></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var lang="en";
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var BARBERS=[
+ {name:"Leo Vargas",chair:1,
+  spec:{en:"Chair 1 · Fades and modern cuts · 9 years",es:"Silla 1 · Fades y cortes modernos · 9 años"},
+  tag:{en:"Chair 1 · Fades and modern cuts",es:"Silla 1 · Fades y cortes modernos"},
+  bio:{en:"The fade specialist. Skin fades, tapers, and designs that still look right two weeks later, because the blend is built to grow out clean.",es:"El especialista en fades. Fades a piel, tapers y diseños que todavía se ven bien dos semanas después, porque el difuminado está hecho para crecer limpio."}},
+ {name:"Sam Otero",chair:2,
+  spec:{en:"Chair 2 · Classic cuts and scissor work · 17 years",es:"Silla 2 · Cortes clásicos y tijera · 17 años"},
+  tag:{en:"Chair 2 · Classic cuts and scissor work",es:"Silla 2 · Cortes clásicos y tijera"},
+  bio:{en:"The classic chair. Scissor cuts, side parts, and grown-out styles for men who keep the same barber for a decade. Sam is usually why.",es:"La silla clásica. Cortes a tijera, raya al lado, y estilos largos para hombres que mantienen el mismo barbero por una década. Sam suele ser la razón."}},
+ {name:"Nico Reyes",chair:3,
+  spec:{en:"Chair 3 · Beards and hot towel shaves · 11 years",es:"Silla 3 · Barbas y afeitado con toalla caliente · 11 años"},
+  tag:{en:"Chair 3 · Beards and hot towel shaves",es:"Silla 3 · Barbas y toalla caliente"},
+  bio:{en:"The beard chair. Sculpting, razor lines, and the full two-towel shave, done slow on purpose. Book him before weekends, his chair goes first.",es:"La silla de la barba. Diseño, líneas a navaja, y el afeitado completo de dos toallas, hecho lento a propósito. Resérvalo antes del fin de semana, su silla se llena primero."}}
+];
+var cur=0, elapsed=0, holding=false, DUR=3600, lastT=null;
+var imgs=$("showStage").querySelectorAll("img");
+function render(){
+ var b=BARBERS[cur];
+ imgs.forEach(function(im,i){im.classList.toggle("on",i===cur);});
+ document.querySelectorAll("#bTabs button").forEach(function(x,i){x.classList.toggle("on",i===cur);});
+ $("bName").textContent=b.name;
+ $("bSpec").textContent=b.spec[lang];
+ $("bBio").textContent=b.bio[lang];
+ $("showTag").textContent=b.tag[lang];
+ $("bCta").textContent=(lang==="es"?"Reservar con ":"Book with ")+b.name.split(" ")[0]+" · "+(lang==="es"?"Silla ":"Chair ")+b.chair;
+ $("fBarber").selectedIndex=cur;
+ for(var i=0;i<3;i++){var bar=$("bar"+i);bar.style.width=i<cur?"100%":(i===cur?(elapsed/DUR*100)+"%":"0%");}
+ summary();
+}
+function summary(){
+ var svc=$("fSvc").options[$("fSvc").selectedIndex].textContent;
+ var b=BARBERS[$("fBarber").selectedIndex];
+ $("msgBubble").textContent=lang==="es"?(svc+" con "+b.name+", Silla "+b.chair+"."):(svc+" with "+b.name+", Chair "+b.chair+".");
+}
+function go(i){cur=(i+3)%3;elapsed=0;render();}
+$("prevB").addEventListener("click",function(){go(cur-1);});
+$("nextB").addEventListener("click",function(){go(cur+1);});
+document.querySelectorAll("#bTabs button").forEach(function(x){x.addEventListener("click",function(){go(+x.getAttribute("data-i"));});});
+$("fBarber").addEventListener("change",function(){go($("fBarber").selectedIndex);});
+$("fSvc").addEventListener("change",summary);
+var stage=$("showStage");
+stage.addEventListener("pointerdown",function(){holding=true;});
+window.addEventListener("pointerup",function(){holding=false;});
+function tick(ts){
+ if(lastT===null)lastT=ts;
+ var dt=ts-lastT; lastT=ts;
+ if(!holding&&!reduced){elapsed+=dt; if(elapsed>=DUR){go(cur+1);} else {var bar=$("bar"+cur); if(bar)bar.style.width=(elapsed/DUR*100)+"%";}}
+ requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+/* Filmstrip */
+var strip=$("strip");
+function sp(){var m=strip.scrollWidth-strip.clientWidth;var p=m>0?strip.scrollLeft/m:0;$("stripFill").style.width=(18+p*82)+"%";}
+strip.addEventListener("scroll",sp,{passive:true});sp();
+/* Ticker */
+function buildTick(){var items=lang==="es"?"FADES ✦ CORTE CLÁSICO ✦ BARBA ✦ TOALLA CALIENTE ✦ SIN CITA ✦ WYNWOOD ✦ ":"FADES ✦ CLASSIC CUTS ✦ BEARDS ✦ HOT TOWEL ✦ WALK-INS ✦ WYNWOOD ✦ ";$("tick").textContent=items.repeat(4);}
+buildTick();
+/* Language */
+function setLang(l){lang=l;
+ document.querySelectorAll("[data-en]").forEach(function(el){var v=el.getAttribute("data-"+l);if(v!==null&&el.children.length===0)el.textContent=v;});
+ document.querySelectorAll("#fSvc option").forEach(function(o){o.textContent=o.getAttribute("data-"+l);});
+ document.querySelectorAll("img[data-es-alt]").forEach(function(im){if(l==="es")im.alt=im.getAttribute("data-es-alt");});
+ $("btnEN").classList.toggle("on",l==="en");$("btnES").classList.toggle("on",l==="es");
+ document.documentElement.lang=l;buildTick();render();
+}
+$("btnEN").addEventListener("click",function(){setLang("en");});
+$("btnES").addEventListener("click",function(){setLang("es");});
+/* Form */
+$("bookForm").addEventListener("submit",function(e){e.preventDefault();var n=$("fName").value.trim()||"friend";var b=BARBERS[$("fBarber").selectedIndex];var d=$("done");
+ d.textContent=lang==="es"?("Listo, "+n+". Tu silla con "+b.name+" queda reservada. Te llamamos para confirmar la hora."):("Done, "+n+". Your chair with "+b.name+" is reserved. We will call to confirm the time.");
+ d.classList.add("show");d.scrollIntoView({behavior:"smooth",block:"center"});});
+render();
+})();
+</script>
+</body>
+</html>
