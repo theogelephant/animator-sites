@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>MIGA &amp; ESPUMA — Bakery and Café, Coral Gables | Example Design</title>
+<meta name="description" content="Miga & Espuma, bakery and café in Coral Gables. Fresh pastelitos, cakes, and cafecito from 7 AM. Order ahead, skip the line. Example design by Seba Sites.">
+<meta name="theme-color" content="#2a1c10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232a1c10'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23d9a441' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--cream:#fbf3e2;--paper:#fff9ec;--cocoa:#2a1c10;--cocoa2:#3a2817;--terra:#bc5527;--gold:#d9a441;--sage:#5c6e4e;--muted:#8a7a63;--line:rgba(188,85,39,.28)}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--cocoa);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.banner{background:var(--cocoa);color:var(--cream);text-align:center;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:9px 12px;font-weight:700}
+.banner a{margin-left:6px;color:var(--gold)}
+header{position:sticky;top:0;z-index:40;background:rgba(251,243,226,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0}
+.logo{font-family:Georgia,serif;font-size:19px;letter-spacing:.12em;text-decoration:none;white-space:nowrap}
+.logo b{color:var(--terra);font-weight:400}
+.navlinks{display:none;gap:24px;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.navlinks a{text-decoration:none}
+.nav-right{display:flex;gap:10px;align-items:center}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:transparent;border:0;color:var(--muted);padding:7px 12px;font:inherit;font-size:12px;cursor:pointer}
+.lang button.on{background:var(--terra);color:#fff;font-weight:800}
+.nav-call{display:inline-flex;align-items:center;gap:7px;background:var(--cocoa);color:var(--cream);text-decoration:none;font-weight:800;font-size:13px;border-radius:999px;padding:9px 15px}
+.nav-call svg{width:15px;height:15px;fill:var(--cream)}
+.hero{position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;filter:brightness(.5)}
+.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,28,16,.2),rgba(42,28,16,.85))}
+.hero-in{position:relative;z-index:2;padding:72px 0 58px;max-width:720px;color:var(--paper)}
+.eyebrow{color:var(--gold);margin-bottom:14px}
+h1{font-size:clamp(46px,10.5vw,80px);line-height:.99}
+h1 .w{display:inline-block;animation:rise .85s cubic-bezier(.2,.8,.2,1) both}
+h1 .w:nth-child(2){animation-delay:.13s}h1 .w:nth-child(3){animation-delay:.26s}h1 .w:nth-child(4){animation-delay:.39s}
+h1 em{font-style:normal;color:var(--gold)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.sub{color:#f0e4cb;max-width:48ch;margin-top:16px;font-size:16px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:14px 24px;font-size:14px;font-weight:800;border:1px solid var(--terra);cursor:pointer;font:inherit;text-align:center}
+.btn.main{background:var(--terra);color:#fff}
+.btn.ghost{background:rgba(42,28,16,.35);color:var(--paper);border-color:var(--gold)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.chip{border:1px solid rgba(217,164,65,.5);border-radius:999px;padding:6px 12px;font-size:12px;color:var(--cream);background:rgba(42,28,16,.45)}
+.ticker{background:var(--cocoa);overflow:hidden;padding:11px 0}
+.ticker-track{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:tick 26s linear infinite;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--cream)}
+@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:62px 0}
+.kicker{color:var(--terra);margin-bottom:10px}
+h2{font-size:clamp(32px,6vw,46px);line-height:1.04}
+.lead{color:#6d5c43;max-width:58ch;margin-top:10px}
+/* Timed showcase, signature */
+.show{margin-top:26px;background:var(--cocoa);color:var(--paper);border-radius:24px;overflow:hidden;box-shadow:0 22px 50px rgba(42,28,16,.25)}
+.show-stage{position:relative;aspect-ratio:4/3;background:#000}
+.show-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .55s}
+.show-stage img.on{opacity:1}
+.show-bars{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:6px;z-index:3}
+.show-bars i{flex:1;height:4px;border-radius:99px;background:rgba(255,255,255,.3);position:relative;overflow:hidden}
+.show-bars i b{position:absolute;inset:0;width:0;background:var(--gold)}
+.show-tag{position:absolute;left:12px;bottom:12px;z-index:3;background:rgba(30,19,9,.88);border:1px solid rgba(217,164,65,.4);border-radius:999px;padding:7px 13px;font-size:12px;color:var(--cream)}
+.show-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid rgba(217,164,65,.5);background:rgba(30,19,9,.7);color:#fff;font-size:18px;cursor:pointer}
+.show-prev{left:10px}.show-next{right:10px}
+.show-body{padding:24px}
+.show-body h3{font-size:30px}
+.show-body .spec{color:var(--gold);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-top:2px}
+.show-body p{color:#e6d9bd;font-size:14px;margin-top:10px;max-width:56ch}
+.show-body .btn{border-color:var(--gold);background:var(--gold);color:#2a1c10}
+.show-tabs{display:flex;gap:9px;flex-wrap:wrap;padding:0 24px 24px}
+.show-tabs button{cursor:pointer;font:inherit;background:#241708;color:var(--paper);border:1px solid rgba(217,164,65,.4);border-radius:999px;padding:10px 16px;font-size:14px}
+.show-tabs button.on{background:var(--gold);color:#2a1c10;font-weight:800}
+/* Cafe cards */
+.cards{display:grid;gap:14px;margin-top:26px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 28px rgba(42,28,16,.07)}
+.card img{width:100%;height:190px;object-fit:cover}
+.card .cb{padding:20px}
+.card h3{font-size:21px}
+.card p{color:#6d5c43;font-size:14px;margin-top:5px}
+/* Filmstrip */
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 2px 8px;cursor:grab;-webkit-overflow-scrolling:touch}
+.strip figure{flex:0 0 76%;scroll-snap-align:start;border-radius:20px;overflow:hidden;position:relative}
+.strip img{width:100%;height:280px;object-fit:cover}
+.strip figcaption{position:absolute;left:12px;bottom:12px;background:rgba(30,19,9,.88);color:#fff;border-radius:999px;padding:7px 13px;font-size:12px}
+.strip figcaption b{color:var(--gold);font-family:"JetBrains Mono",monospace;font-weight:400;margin-right:7px}
+.stripbar{height:4px;background:#e7dcc2;border-radius:99px;margin-top:12px;overflow:hidden}
+.stripbar i{display:block;height:100%;width:18%;background:var(--terra);border-radius:99px}
+/* Order */
+.order-sec{background:var(--cocoa);color:var(--paper)}
+.order-sec .lead{color:#d8c9a6}.order-sec .kicker{color:var(--gold)}
+form.order{background:var(--paper);color:var(--cocoa);border-radius:24px;padding:24px;margin-top:24px}
+form.order label{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8a7a63;margin:14px 0 6px;font-weight:700}
+form.order input,form.order select{width:100%;padding:13px 14px;border:1px solid #ddd0ac;border-radius:12px;font:inherit;background:#fff;color:var(--cocoa)}
+form.order .btn{margin-top:20px;width:100%;background:var(--terra);color:#fff}
+.msgprev{background:#f4ecd4;border:1px solid #e2d5ab;border-radius:16px;padding:16px;margin-top:20px}
+.msgprev .mono{color:#9a8a68}
+.bubble{background:#fff;border:1px solid #e2d5ab;border-radius:14px;padding:13px 15px;margin-top:9px;font-size:14px}
+.done{display:none;margin-top:16px;background:#e9f2df;border:1px solid #b3cc9a;color:#2c4a1e;border-radius:12px;padding:14px;font-size:14px}
+.done.show{display:block}
+/* Prices at the bottom */
+.prices{padding:64px 0 70px}
+.price-list{list-style:none;margin-top:26px;border-top:1px solid var(--line)}
+.prow{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 4px;border-bottom:1px solid var(--line)}
+.prow h3{font-size:20px;font-family:Inter,system-ui,sans-serif;font-weight:700}
+.prow p{color:#8a7a63;font-size:13px;margin-top:2px;max-width:48ch}
+.prow .pr{font-family:Georgia,serif;color:var(--terra);font-size:23px;white-space:nowrap}
+.pgroup{padding:20px 4px 4px;color:var(--terra)}
+footer{background:var(--cocoa);color:#c9b992;padding:38px 0 96px;font-size:13px}
+footer .cols{display:grid;gap:20px}
+footer .flogo{font-family:Georgia,serif;font-size:20px;letter-spacing:.12em;color:var(--paper)}
+footer .flogo b{color:var(--gold);font-weight:400}
+.credit a{color:var(--gold);text-decoration:none}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;background:rgba(30,19,9,.97);border-top:1px solid rgba(217,164,65,.4)}
+.callbar a{flex:1;text-align:center;padding:15px 8px;text-decoration:none;font-weight:800;font-size:14px;color:var(--paper)}
+.callbar a:first-child{background:var(--terra);color:#fff}
+:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+@media(min-width:860px){
+ .navlinks{display:flex}
+ .hero-in{padding:104px 0 84px}
+ .show{display:grid;grid-template-columns:1.15fr .85fr}
+ .show-stage{aspect-ratio:auto;min-height:430px}
+ .cards{grid-template-columns:repeat(3,1fr)}
+ .strip figure{flex-basis:42%}
+ .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+ footer .cols{grid-template-columns:1.3fr 1fr 1fr}
+ .callbar{display:none}
+ footer{padding-bottom:38px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<p class="banner"><span data-en="Example design by Seba Sites. This is a fictional business. Want a website like this?" data-es="Diseño de ejemplo de Seba Sites. Este es un negocio ficticio. ¿Quieres una página como esta?">Example design by Seba Sites. This is a fictional business. Want a website like this?</span><a href="https://sebasites.com/#contact" data-en="Get your own" data-es="Pide la tuya">Get your own</a></p>
+
+<header><div class="wrap nav">
+<a class="logo" href="#top">MIGA <b>&amp; ESPUMA</b></a>
+<nav class="navlinks"><a href="#case" data-en="From the case" data-es="De la vitrina">From the case</a><a href="#cafe" data-en="The café" data-es="El café">The café</a><a href="#order" data-en="Order ahead" data-es="Ordena antes">Order ahead</a><a href="#prices" data-en="Prices" data-es="Precios">Prices</a></nav>
+<div class="nav-right">
+<div class="lang"><button id="btnEN" class="on" type="button">EN</button><button id="btnES" type="button">ES</button></div>
+<a class="nav-call" href="tel:+13055550127"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5l2.6 3.2-1.6 2.4c1 2.2 3 4.2 5.3 5.3l2.4-1.6 3.2 2.6-1.3 3.1C11.4 18.8 5.2 12.6 3.5 6.8z"/></svg><span data-en="Call" data-es="Llamar">Call</span></a>
+</div></div></header>
+
+<main id="top">
+<section class="hero">
+<div class="hero-bg"><img src="https://images.pexels.com/photos/30681620/pexels-photo-30681620.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="The bakery display case, full of fresh pastries" data-es-alt="La vitrina de la panadería, llena de dulces frescos" fetchpriority="high"></div>
+<div class="wrap hero-in">
+<p class="eyebrow mono" data-en="Coral Gables · Bakery and café · From 7 AM" data-es="Coral Gables · Panadería y café · Desde las 7 AM">Coral Gables · Bakery and café · From 7 AM</p>
+<h1><span class="w" data-en="Warm" data-es="Pan">Warm</span> <span class="w" data-en="bread." data-es="caliente.">bread.</span> <span class="w" data-en="Slow" data-es="Mañanas">Slow</span> <span class="w"><em data-en="mornings." data-es="sin prisa.">mornings.</em></span></h1>
+<p class="sub" data-en="Pastelitos out of the oven every hour, cakes built to order, and a cafecito window that never makes you wait inside. Order ahead and it is warm when you get here." data-es="Pastelitos saliendo del horno cada hora, cakes hechos por encargo, y una ventanita de cafecito que nunca te hace esperar adentro. Ordena antes y está caliente cuando llegas.">Pastelitos out of the oven every hour, cakes built to order, and a cafecito window that never makes you wait inside. Order ahead and it is warm when you get here.</p>
+<div class="cta-row"><a class="btn main" href="#order" data-en="Order ahead" data-es="Ordena por adelantado">Order ahead</a><a class="btn ghost" href="#prices" data-en="See prices" data-es="Ver precios">See prices</a></div>
+<div class="chips"><span class="chip" data-en="Baked at 5 AM daily" data-es="Horneado a las 5 AM diario">Baked at 5 AM daily</span><span class="chip" data-en="Cafecito window" data-es="Ventanita de cafecito">Cafecito window</span><span class="chip" data-en="Custom cakes in 48 hours" data-es="Cakes por encargo en 48 horas">Custom cakes in 48 hours</span></div>
+</div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tick"></div></div>
+
+<!-- SIGNATURE: timed showcase of the case -->
+<section id="case"><div class="wrap">
+<p class="kicker mono" data-en="From the case today" data-es="De la vitrina hoy">From the case today</p>
+<h2 data-en="The case, on rotation." data-es="La vitrina, en rotación.">The case, on rotation.</h2>
+<p class="lead" data-en="Four cakes holding the case this week. The stage rotates on its own, story style. Tap a name to jump, hold the photo to pause, and order the one on stage straight from here." data-es="Cuatro cakes en la vitrina esta semana. El escenario rota solo, estilo historia. Toca un nombre para saltar, mantén la foto para pausar, y ordena el que está en escena directo desde aquí.">Four cakes holding the case this week. The stage rotates on its own, story style. Tap a name to jump, hold the photo to pause, and order the one on stage straight from here.</p>
+
+<div class="show">
+<div class="show-stage" id="showStage">
+<img class="on" src="https://images.pexels.com/photos/2144200/pexels-photo-2144200.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A pink berry layer cake with fresh berries" data-es-alt="Un cake de capas rosado con frutas frescas">
+<img src="https://images.pexels.com/photos/5702876/pexels-photo-5702876.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A rustic dark chocolate cake" data-es-alt="Un cake rústico de chocolate oscuro" loading="lazy">
+<img src="https://images.pexels.com/photos/30177788/pexels-photo-30177788.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A tres leches cake, soaked and glossy" data-es-alt="Un cake tres leches, bañado y brillante" loading="lazy">
+<img src="https://images.pexels.com/photos/10891147/pexels-photo-10891147.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A classic vanilla layer cake" data-es-alt="Un cake clásico de vainilla en capas" loading="lazy">
+<div class="show-bars"><i><b id="bar0"></b></i><i><b id="bar1"></b></i><i><b id="bar2"></b></i><i><b id="bar3"></b></i></div>
+<button class="show-nav show-prev" id="prevB" type="button" aria-label="Previous cake">&#8592;</button>
+<button class="show-nav show-next" id="nextB" type="button" aria-label="Next cake">&#8594;</button>
+<span class="show-tag" id="showTag">In the case · Baked this morning</span>
+</div>
+<div>
+<div class="show-body">
+<h3 id="bName">Berry Layer Cake</h3>
+<p class="spec" id="bSpec">Vanilla sponge · Fresh berries · Chantilly</p>
+<p id="bBio">The one people photograph before they eat it. Three vanilla layers, berries between every one, and chantilly that holds its shape to the last slice.</p>
+<a class="btn" href="#order" id="bCta" style="margin-top:16px">Order the Berry Layer Cake</a>
+</div>
+<div class="show-tabs" id="bTabs">
+<button type="button" class="on" data-i="0">Berry</button>
+<button type="button" data-i="1">Chocolate</button>
+<button type="button" data-i="2">Tres Leches</button>
+<button type="button" data-i="3">Vanilla</button>
+</div>
+</div>
+</div>
+</div></section>
+
+<!-- CAFE -->
+<section id="cafe" style="padding-top:0"><div class="wrap">
+<p class="kicker mono" data-en="The café side" data-es="El lado del café">The café side</p>
+<h2 data-en="Coffee the Miami way." data-es="Café al estilo de Miami.">Coffee the Miami way.</h2>
+<div class="cards">
+<div class="card"><img src="https://images.pexels.com/photos/11160148/pexels-photo-11160148.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A cafecito being poured" data-es-alt="Un cafecito sirviéndose" loading="lazy"><div class="cb"><h3 data-en="The ventanita" data-es="La ventanita">The ventanita</h3><p data-en="Order at the window, drink it standing, talk for ten minutes anyway. That is the ritual and we protect it." data-es="Ordena en la ventana, tómalo de pie, y habla diez minutos igual. Ese es el ritual y lo protegemos.">Order at the window, drink it standing, talk for ten minutes anyway. That is the ritual and we protect it.</p></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/4921556/pexels-photo-4921556.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Espresso pulling into a small cup" data-es-alt="Un espresso cayendo en una taza pequeña" loading="lazy"><div class="cb"><h3 data-en="Pulled, never rushed" data-es="Colado, nunca apurado">Pulled, never rushed</h3><p data-en="The espuma is the whole point. Thick, sweet, and shared from the same colada into five little cups." data-es="La espuma es el punto entero. Espesa, dulce, y compartida de la misma colada en cinco tacitas.">The espuma is the whole point. Thick, sweet, and shared from the same colada into five little cups.</p></div></div>
+<div class="card"><img src="https://images.pexels.com/photos/18604200/pexels-photo-18604200.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A café con leche with coffee art" data-es-alt="Un café con leche con arte" loading="lazy"><div class="cb"><h3 data-en="Sit-down cups too" data-es="También para sentarse">Sit-down cups too</h3><p data-en="Café con leche and a warm pastelito at a real table, with the paper, for as long as the morning lets you." data-es="Café con leche y un pastelito caliente en una mesa de verdad, con el periódico, por todo el tiempo que la mañana te deje.">Café con leche and a warm pastelito at a real table, with the paper, for as long as the morning lets you.</p></div></div>
+</div>
+
+<div class="strip" id="strip">
+<figure><img src="https://images.pexels.com/photos/8279640/pexels-photo-8279640.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Hands working dough in the bakery" data-es-alt="Manos trabajando masa en la panadería" loading="lazy"><figcaption><b>01</b><span data-en="Dough at 5 AM" data-es="Masa a las 5 AM">Dough at 5 AM</span></figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/11288941/pexels-photo-11288941.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Fresh bread and pastries on the counter" data-es-alt="Pan y dulces frescos en el mostrador" loading="lazy"><figcaption><b>02</b><span data-en="Out of the oven" data-es="Recién horneado">Out of the oven</span></figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/7552737/pexels-photo-7552737.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A celebration cake ready for pickup" data-es-alt="Un cake de celebración listo para recoger" loading="lazy"><figcaption><b>03</b><span data-en="Cakes to order" data-es="Cakes por encargo">Cakes to order</span></figcaption></figure>
+<figure><img src="https://images.pexels.com/photos/18089587/pexels-photo-18089587.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="A plated dessert from the case" data-es-alt="Un postre de la vitrina servido" loading="lazy"><figcaption><b>04</b><span data-en="From the case" data-es="De la vitrina">From the case</span></figcaption></figure>
+</div>
+<div class="stripbar"><i id="stripFill"></i></div>
+</div></section>
+
+<!-- ORDER -->
+<section class="order-sec" id="order"><div class="wrap">
+<p class="kicker mono" data-en="Order ahead" data-es="Ordena por adelantado">Order ahead</p>
+<h2 data-en="Warm when you get here." data-es="Caliente cuando llegas.">Warm when you get here.</h2>
+<p class="lead" data-en="The form follows the cake on stage. Pick a different cake up there, and this order changes with it." data-es="El formulario sigue al cake en escena. Elige otro cake arriba, y esta orden cambia con él.">The form follows the cake on stage. Pick a different cake up there, and this order changes with it.</p>
+<form class="order" id="orderForm">
+<div class="form-grid">
+<div><label for="fName" data-en="Your name" data-es="Tu nombre">Your name</label><input id="fName" required autocomplete="name" placeholder="Ana"></div>
+<div><label for="fPhone" data-en="Phone" data-es="Teléfono">Phone</label><input id="fPhone" required type="tel" autocomplete="tel" placeholder="(305) 555-0000"></div>
+</div>
+<div class="form-grid">
+<div><label for="fItem" data-en="From the case" data-es="De la vitrina">From the case</label>
+<select id="fItem"><option>Berry Layer Cake</option><option>Dark Chocolate Cake</option><option>Tres Leches Cake</option><option>Vanilla Bean Cake</option></select></div>
+<div><label for="fWhen" data-en="Pickup time" data-es="Hora de recogida">Pickup time</label>
+<select id="fWhen"><option data-en="Today, morning" data-es="Hoy, en la mañana">Today, morning</option><option data-en="Today, afternoon" data-es="Hoy, en la tarde">Today, afternoon</option><option data-en="Tomorrow, morning" data-es="Mañana, en la mañana">Tomorrow, morning</option><option data-en="This weekend" data-es="Este fin de semana">This weekend</option></select></div>
+</div>
+<div class="msgprev"><span class="mono" data-en="Your order" data-es="Tu orden">Your order</span><p class="bubble" id="msgBubble">One Berry Layer Cake, for pickup today, morning.</p></div>
+<button class="btn" type="submit" data-en="Place my order" data-es="Hacer mi orden">Place my order</button>
+<div class="done" id="done" role="status"></div>
+<p style="font-size:12px;color:#9a8a68;margin-top:12px" data-en="Example design: the number is fictional and this demo form sends nothing." data-es="Diseño de ejemplo: el número es ficticio y este formulario de muestra no envía nada.">Example design: the number is fictional and this demo form sends nothing.</p>
+</form>
+</div></section>
+
+<!-- PRICES at the bottom -->
+<section class="prices" id="prices"><div class="wrap">
+<p class="kicker mono" data-en="Prices" data-es="Precios">Prices</p>
+<h2 data-en="The full menu, priced." data-es="El menú completo, con precios.">The full menu, priced.</h2>
+<p class="pgroup mono" data-en="From the oven" data-es="Del horno">From the oven</p>
+<ul class="price-list">
+<li class="prow"><div><h3 data-en="Butter croissant" data-es="Croissant de mantequilla">Butter croissant</h3><p data-en="Laminated over two days, baked at dawn." data-es="Laminado en dos días, horneado al amanecer.">Laminated over two days, baked at dawn.</p></div><span class="pr">$4.50</span></li>
+<li class="prow"><div><h3 data-en="Almond croissant" data-es="Croissant de almendra">Almond croissant</h3><p data-en="Twice-baked, almond cream, toasted flakes." data-es="Doble horneado, crema de almendra, láminas tostadas.">Twice-baked, almond cream, toasted flakes.</p></div><span class="pr">$5.75</span></li>
+<li class="prow"><div><h3 data-en="Guava pastelito" data-es="Pastelito de guayaba">Guava pastelito</h3><p data-en="Flaky, glossy, gone by ten most days." data-es="Hojaldrado, brillante, se acaba a las diez casi todos los días.">Flaky, glossy, gone by ten most days.</p></div><span class="pr">$3.25</span></li>
+<li class="prow"><div><h3 data-en="Ham croquetas, box of 4" data-es="Croquetas de jamón, caja de 4">Ham croquetas, box of 4</h3><p data-en="Crisp outside, béchamel inside, fried to order." data-es="Crujientes por fuera, bechamel por dentro, fritas al momento.">Crisp outside, béchamel inside, fried to order.</p></div><span class="pr">$6.00</span></li>
+</ul>
+<p class="pgroup mono" data-en="Cakes, whole" data-es="Cakes enteros">Cakes, whole</p>
+<ul class="price-list">
+<li class="prow"><div><h3 data-en="Berry Layer Cake" data-es="Cake de Frutas en Capas">Berry Layer Cake</h3><p data-en="The case favorite. Serves 12." data-es="El favorito de la vitrina. Sirve 12.">The case favorite. Serves 12.</p></div><span class="pr">$58</span></li>
+<li class="prow"><div><h3 data-en="Dark Chocolate Cake" data-es="Cake de Chocolate Oscuro">Dark Chocolate Cake</h3><p data-en="Rustic, deep, not too sweet. Serves 12." data-es="Rústico, profundo, no muy dulce. Sirve 12.">Rustic, deep, not too sweet. Serves 12.</p></div><span class="pr">$52</span></li>
+<li class="prow"><div><h3 data-en="Tres Leches Cake" data-es="Cake Tres Leches">Tres Leches Cake</h3><p data-en="Soaked overnight, cinnamon on top. Serves 12." data-es="Bañado toda la noche, canela encima. Sirve 12.">Soaked overnight, cinnamon on top. Serves 12.</p></div><span class="pr">$48</span></li>
+<li class="prow"><div><h3 data-en="Vanilla Bean Cake" data-es="Cake de Vainilla">Vanilla Bean Cake</h3><p data-en="The classic, done properly. Serves 12." data-es="El clásico, hecho como debe ser. Sirve 12.">The classic, done properly. Serves 12.</p></div><span class="pr">$46</span></li>
+<li class="prow"><div><h3 data-en="Cake by the slice" data-es="Cake por porción">Cake by the slice</h3><p data-en="Any cake in the case, cut thick." data-es="Cualquier cake de la vitrina, corte grueso.">Any cake in the case, cut thick.</p></div><span class="pr">$7.50</span></li>
+</ul>
+<p class="pgroup mono" data-en="The café" data-es="El café">The café</p>
+<ul class="price-list">
+<li class="prow"><div><h3>Cafecito</h3><p data-en="Thick espuma, shared the right way." data-es="Espuma espesa, compartido como debe ser.">Thick espuma, shared the right way.</p></div><span class="pr">$2.50</span></li>
+<li class="prow"><div><h3>Cortadito</h3><p data-en="Cut with hot milk, small and strong." data-es="Cortado con leche caliente, pequeño y fuerte.">Cut with hot milk, small and strong.</p></div><span class="pr">$3.25</span></li>
+<li class="prow"><div><h3 data-en="Café con leche" data-es="Café con leche">Café con leche</h3><p data-en="The sit-down cup, with the morning paper." data-es="La taza para sentarse, con el periódico de la mañana.">The sit-down cup, with the morning paper.</p></div><span class="pr">$4.25</span></li>
+<li class="prow"><div><h3>Espresso</h3><p data-en="Single origin, pulled slow." data-es="Origen único, colado lento.">Single origin, pulled slow.</p></div><span class="pr">$3.00</span></li>
+</ul>
+<div class="cta-row" style="margin-top:26px"><a class="btn main" href="#order" data-en="Order ahead" data-es="Ordena por adelantado">Order ahead</a><a class="btn" href="tel:+13055550127" style="background:transparent;color:var(--cocoa)" data-en="Call (305) 555-0127" data-es="Llamar (305) 555-0127">Call (305) 555-0127</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap cols">
+<div><p class="flogo">MIGA <b>&amp; ESPUMA</b></p><p style="margin-top:10px" data-en="Bakery and café. Pastelitos, cakes, and cafecito in Coral Gables." data-es="Panadería y café. Pastelitos, cakes y cafecito en Coral Gables.">Bakery and café. Pastelitos, cakes, and cafecito in Coral Gables.</p></div>
+<div><p data-en="2330 Ponce de Leon Blvd, Coral Gables, FL" data-es="2330 Ponce de Leon Blvd, Coral Gables, FL">2330 Ponce de Leon Blvd, Coral Gables, FL</p><p style="margin-top:8px" data-en="Mon to Sat, 7 AM to 7 PM · Sun, 8 AM to 3 PM" data-es="Lun a Sáb, 7 AM a 7 PM · Dom, 8 AM a 3 PM">Mon to Sat, 7 AM to 7 PM · Sun, 8 AM to 3 PM</p><p style="margin-top:8px"><a href="tel:+13055550127">(305) 555-0127</a></p></div>
+<div><p data-en="Example design by Seba Sites. Miga & Espuma is a fictional business. Stock photos from Pexels." data-es="Diseño de ejemplo de Seba Sites. Miga & Espuma es un negocio ficticio. Fotos de archivo de Pexels.">Example design by Seba Sites. Miga &amp; Espuma is a fictional business. Stock photos from Pexels.</p><p style="margin-top:8px" data-en="Terms · Billing · Privacy · Policies updated Dec 16, 2026" data-es="Términos · Pagos · Privacidad · Políticas actualizadas el 16 de dic de 2026">Terms · Billing · Privacy · Policies updated Dec 16, 2026</p><p class="credit" style="margin-top:8px"><span data-en="Website by" data-es="Página web por">Website by</span> <a href="https://sebasites.com">Seba Sites</a></p></div>
+</div></footer>
+
+<div class="callbar"><a href="tel:+13055550127" data-en="Call now" data-es="Llamar ahora">Call now</a><a href="#order" data-en="Order ahead" data-es="Ordena antes">Order ahead</a></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var lang="en";
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var ITEMS=[
+ {name:{en:"Berry Layer Cake",es:"Cake de Frutas en Capas"},
+  spec:{en:"Vanilla sponge · Fresh berries · Chantilly",es:"Bizcocho de vainilla · Frutas frescas · Chantilly"},
+  tag:{en:"In the case · Baked this morning",es:"En la vitrina · Horneado esta mañana"},
+  bio:{en:"The one people photograph before they eat it. Three vanilla layers, berries between every one, and chantilly that holds its shape to the last slice.",es:"El que la gente fotografía antes de comerlo. Tres capas de vainilla, frutas entre cada una, y un chantilly que aguanta hasta la última porción."}},
+ {name:{en:"Dark Chocolate Cake",es:"Cake de Chocolate Oscuro"},
+  spec:{en:"70 percent cacao · Rustic finish",es:"70 por ciento cacao · Acabado rústico"},
+  tag:{en:"In the case · Small batch",es:"En la vitrina · Lote pequeño"},
+  bio:{en:"Deep, dark, and deliberately not too sweet. The crust cracks a little on top, and that crack is exactly right.",es:"Profundo, oscuro, y a propósito no muy dulce. La corteza se agrieta un poco encima, y esa grieta es exactamente lo correcto."}},
+ {name:{en:"Tres Leches Cake",es:"Cake Tres Leches"},
+  spec:{en:"Soaked overnight · Cinnamon top",es:"Bañado toda la noche · Canela encima"},
+  tag:{en:"In the case · Made yesterday, better today",es:"En la vitrina · Hecho ayer, mejor hoy"},
+  bio:{en:"It sits in its three milks overnight, so by morning every bite is soaked through and the cinnamon lands last.",es:"Pasa la noche en sus tres leches, así que en la mañana cada bocado está bañado por completo y la canela llega al final."}},
+ {name:{en:"Vanilla Bean Cake",es:"Cake de Vainilla"},
+  spec:{en:"Real vanilla bean · Buttercream",es:"Vainilla natural · Buttercream"},
+  tag:{en:"In the case · The classic",es:"En la vitrina · El clásico"},
+  bio:{en:"The classic, done properly. Real bean in the sponge, real butter in the cream, nothing from a flavoring bottle.",es:"El clásico, hecho como debe ser. Vainilla natural en el bizcocho, mantequilla de verdad en la crema, nada de botellitas de sabor."}}
+];
+var cur=0, elapsed=0, holding=false, DUR=3600, lastT=null;
+var stage=$("showStage"), imgs=stage.querySelectorAll("img");
+var ITEM_EN=["Berry Layer Cake","Dark Chocolate Cake","Tres Leches Cake","Vanilla Bean Cake"];
+function summary(){
+ var it=ITEMS[$("fItem").selectedIndex];
+ var when=$("fWhen").options[$("fWhen").selectedIndex].textContent.toLowerCase();
+ $("msgBubble").textContent=lang==="es"?("Un "+it.name.es+", para recoger "+when+"."):("One "+it.name.en+", for pickup "+when+".");
+}
+function render(){
+ var it=ITEMS[cur];
+ imgs.forEach(function(im,i){im.classList.toggle("on",i===cur);});
+ document.querySelectorAll("#bTabs button").forEach(function(x,i){x.classList.toggle("on",i===cur);});
+ $("bName").textContent=it.name[lang];
+ $("bSpec").textContent=it.spec[lang];
+ $("bBio").textContent=it.bio[lang];
+ $("showTag").textContent=it.tag[lang];
+ $("bCta").textContent=(lang==="es"?"Ordenar el ":"Order the ")+it.name[lang];
+ $("fItem").selectedIndex=cur;
+ for(var i=0;i<4;i++){var bar=$("bar"+i);bar.style.width=i<cur?"100%":(i===cur?(elapsed/DUR*100)+"%":"0%");}
+ summary();
+}
+function go(i){cur=(i+4)%4;elapsed=0;render();}
+$("prevB").addEventListener("click",function(){go(cur-1);});
+$("nextB").addEventListener("click",function(){go(cur+1);});
+document.querySelectorAll("#bTabs button").forEach(function(x){x.addEventListener("click",function(){go(+x.getAttribute("data-i"));});});
+$("fItem").addEventListener("change",function(){go($("fItem").selectedIndex);});
+$("fWhen").addEventListener("change",summary);
+stage.addEventListener("pointerdown",function(){holding=true;});
+window.addEventListener("pointerup",function(){holding=false;});
+function tick(ts){if(lastT===null)lastT=ts;var dt=ts-lastT;lastT=ts;
+ if(!holding&&!reduced){elapsed+=dt;if(elapsed>=DUR){go(cur+1);}else{var bar=$("bar"+cur);if(bar)bar.style.width=(elapsed/DUR*100)+"%";}}
+ requestAnimationFrame(tick);}
+requestAnimationFrame(tick);
+/* Filmstrip */
+var strip=$("strip");
+function sp(){var m=strip.scrollWidth-strip.clientWidth;var p=m>0?strip.scrollLeft/m:0;$("stripFill").style.width=(18+p*82)+"%";}
+strip.addEventListener("scroll",sp,{passive:true});sp();
+/* Ticker */
+function buildTick(){var t=lang==="es"?"PASTELITOS ✦ CAFECITO ✦ CAKES POR ENCARGO ✦ PAN CALIENTE ✦ DESDE LAS 7 AM ✦ CORAL GABLES ✦ ":"PASTELITOS ✦ CAFECITO ✦ CUSTOM CAKES ✦ WARM BREAD ✦ FROM 7 AM ✦ CORAL GABLES ✦ ";$("tick").textContent=t.repeat(4);}
+buildTick();
+/* Language */
+function setLang(l){lang=l;
+ document.querySelectorAll("[data-en]").forEach(function(el){var v=el.getAttribute("data-"+l);if(v!==null&&el.children.length===0)el.textContent=v;});
+ document.querySelectorAll("#fWhen option").forEach(function(o){o.textContent=o.getAttribute("data-"+l);});
+ document.querySelectorAll("#fItem option").forEach(function(o,i){o.textContent=ITEMS[i].name[l];});
+ document.querySelectorAll("img[data-es-alt]").forEach(function(im){if(l==="es")im.alt=im.getAttribute("data-es-alt");});
+ var TABS=l==="es"?["Frutas","Chocolate","Tres Leches","Vainilla"]:["Berry","Chocolate","Tres Leches","Vanilla"];
+ document.querySelectorAll("#bTabs button").forEach(function(b,i){b.textContent=TABS[i];});
+ $("btnEN").classList.toggle("on",l==="en");$("btnES").classList.toggle("on",l==="es");
+ document.documentElement.lang=l;buildTick();render();
+}
+$("btnEN").addEventListener("click",function(){setLang("en");});
+$("btnES").addEventListener("click",function(){setLang("es");});
+/* Form */
+$("orderForm").addEventListener("submit",function(e){e.preventDefault();var n=$("fName").value.trim()||"friend";var it=ITEMS[$("fItem").selectedIndex];var d=$("done");
+ d.textContent=lang==="es"?("Listo, "+n+". Tu "+it.name.es+" queda ordenado. Te llamamos para confirmar la recogida."):("Done, "+n+". Your "+it.name.en+" is ordered. We will call to confirm pickup.");
+ d.classList.add("show");d.scrollIntoView({behavior:"smooth",block:"center"});});
+render();
+})();
+</script>
+</body>
+</html>
