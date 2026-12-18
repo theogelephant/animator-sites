@@ -34,11 +34,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .lead{color:var(--mute);font-size:clamp(16px,1.35vw,19px);max-width:46ch}
 
 /* sample strip */
-.strip{position:relative;z-index:60;background:#000;color:rgba(255,255,255,.55);font-size:11px;letter-spacing:.06em;text-align:center;padding:7px 12px;border-bottom:1px solid var(--line)}
+.strip{position:absolute;top:0;left:0;right:0;z-index:60;height:28px;line-height:28px;background:#000;color:rgba(255,255,255,.6);font-size:11px;letter-spacing:.05em;text-align:center;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:1px solid var(--line)}
 
 /* nav */
-.nav{position:fixed;left:0;right:0;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px var(--pad);transition:background .4s,backdrop-filter .4s,transform .4s}
-.nav.solid{background:rgba(10,10,11,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav{position:fixed;left:0;right:0;top:28px;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px var(--pad);transition:background .4s,backdrop-filter .4s,transform .4s,top .3s}
+.nav.solid{top:0;background:rgba(10,10,11,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .nav .logo{height:40px;width:auto}
 .nav-r{display:flex;align-items:center;gap:10px}
 .lang{min-width:48px;min-height:44px;border:1px solid var(--line);border-radius:99px;font-size:13px;font-weight:700;letter-spacing:.08em}
@@ -226,7 +226,7 @@ footer img{height:34px;width:auto}
 </head>
 <body>
 
-<div class="strip" data-en="Example design by Seba Sites for Mesa's Mobile Detailing. Not the official site." data-es="Diseño de ejemplo de Seba Sites para Mesa's Mobile Detailing. No es el sitio oficial.">Example design by Seba Sites for Mesa's Mobile Detailing. Not the official site.</div>
+<div class="strip" data-en="Example design by Seba Sites. Not the official site." data-es="Diseño de ejemplo de Seba Sites. No es el sitio oficial.">Example design by Seba Sites. Not the official site.</div>
 
 <header class="nav" id="nav">
   <a href="#top" aria-label="Mesa's Mobile Detailing"><img class="logo" src="img/logo.png" alt="Mesa's Mobile Detailing and Ceramic Coating logo" width="600" height="205"></a>
