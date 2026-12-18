@@ -236,12 +236,10 @@ footer img{height:34px;width:auto}
 @media (min-width:900px){.road{right:26px;top:110px;bottom:120px}.car{width:24px;height:44px;margin-left:-12px}.car .beam{width:34px;height:40px;margin-left:-17px}}
 @media (prefers-reduced-motion:reduce){.road{display:none}}
 
-/* drift intro */
-.intro{position:fixed;inset:0;z-index:100;background:radial-gradient(120% 90% at 50% 60%,#1b1b1e,#08080a 70%);overflow:hidden}
-.intro canvas{position:absolute;inset:0;width:100%;height:100%}
-.intro .icar{position:absolute;left:0;top:0;width:clamp(88px,9vw,130px);aspect-ratio:24/50;will-change:transform}
-.intro .icar svg{width:100%;height:100%;display:block;overflow:visible;filter:drop-shadow(0 14px 18px rgba(0,0,0,.7))}
-.intro .skip{position:absolute;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));min-height:44px;padding:0 18px;border-radius:99px;border:1px solid rgba(255,255,255,.25);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.7);z-index:2}
+/* video intro */
+.intro{position:fixed;inset:0;z-index:100;background:#08080a;overflow:hidden}
+.intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.intro .skip{position:absolute;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));min-height:44px;padding:0 18px;border-radius:99px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.35);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.8);z-index:2}
 .intro.gone{pointer-events:none}
 .intro.gone .skip{display:none}
 html.intro-on body{overflow:hidden}
@@ -250,22 +248,7 @@ html.intro-on body{overflow:hidden}
 <body>
 
 <div class="intro" id="intro" aria-hidden="true">
-  <canvas id="marks"></canvas>
-  <div class="icar" id="icar"><svg viewBox="0 0 24 50">
-    <defs><linearGradient id="bodyG" x1="0" x2="1"><stop offset="0" stop-color="#2a2a2e"/><stop offset=".5" stop-color="#4a4a50"/><stop offset="1" stop-color="#1c1c1f"/></linearGradient>
-      <radialGradient id="beamG" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#fff3c8" stop-opacity=".7"/><stop offset="1" stop-color="#fff3c8" stop-opacity="0"/></radialGradient></defs>
-    <path d="M4 -1 L-4 -26 L28 -26 L20 -1Z" fill="url(#beamG)" opacity=".8"/>
-    <rect x="0.4" y="9" width="3.2" height="7" rx="1.2" fill="#0b0b0b"/><rect x="20.4" y="9" width="3.2" height="7" rx="1.2" fill="#0b0b0b"/>
-    <rect x="0.4" y="35" width="3.4" height="8" rx="1.2" fill="#0b0b0b"/><rect x="20.2" y="35" width="3.4" height="8" rx="1.2" fill="#0b0b0b"/>
-    <path d="M12 1 C6 1 3.5 3 3 7 L2.4 16 C2 20 2.6 24 2.6 28 L2.2 36 C2 42 3 47 6 48.6 L18 48.6 C21 47 22 42 21.8 36 L21.4 28 C21.4 24 22 20 21.6 16 L21 7 C20.5 3 18 1 12 1Z" fill="url(#bodyG)"/>
-    <path d="M6.2 15.5 C8 13.8 16 13.8 17.8 15.5 L16.8 21 L7.2 21Z" fill="#0d0d10"/>
-    <path d="M7 32.5 L17 32.5 L16.2 37.5 C14 38.6 10 38.6 7.8 37.5Z" fill="#0d0d10"/>
-    <rect x="7.4" y="21.6" width="9.2" height="10.2" rx="2" fill="#38383d"/><image href="img/logo.png" x="4.6" y="5.6" width="14.8" height="5.06" preserveAspectRatio="xMidYMid meet"/><image href="img/logo.png" x="7" y="25" width="10" height="3.42" transform="rotate(90 12 26.7)" preserveAspectRatio="xMidYMid meet"/>
-    <path d="M12 38.8 L12 48" stroke="#d4b24c" stroke-width="1.1" opacity=".9"/>
-    <rect x="4" y="2.4" width="4.2" height="1.6" rx=".8" fill="#fff6d6"/><rect x="15.8" y="2.4" width="4.2" height="1.6" rx=".8" fill="#fff6d6"/>
-    <rect x="3.6" y="46.4" width="5" height="1.5" rx=".7" fill="#ff2a33"/><rect x="15.4" y="46.4" width="5" height="1.5" rx=".7" fill="#ff2a33"/>
-  </svg></div>
-  <canvas id="smoke"></canvas>
+  <video id="introVid" muted playsinline preload="auto"></video>
   <button class="skip" id="skip" data-en="Skip" data-es="Saltar">Skip</button>
 </div>
 <div class="strip" data-en="Example design by Seba Sites. Not the official site." data-es="Diseño de ejemplo de Seba Sites. No es el sitio oficial.">Example design by Seba Sites. Not the official site.</div>
@@ -602,60 +585,28 @@ const lenis = new Lenis({lerp:.1, smoothWheel:true});
 lenis.on('scroll', ScrollTrigger.update);
 gsap.ticker.add(t => lenis.raf(t*1000)); gsap.ticker.lagSmoothing(0);
 
-/* ---------- drift intro ---------- */
+/* ---------- video intro: drift, smoke fills the screen, site fades in ---------- */
 (function(){
-  const intro = $('#intro'), root = document.documentElement;
-  const finish = () => { root.classList.remove('intro-on'); intro.classList.add('gone'); window.__introDone = true; window.__startHero && window.__startHero(); };
-  const mk = $('#marks'), sm = $('#smoke'), car = $('#icar');
-  const d = Math.min(devicePixelRatio||1, 2);
-  const W = innerWidth, H = innerHeight;
-  [mk, sm].forEach(c => { c.width = W*d; c.height = H*d; c.getContext('2d').setTransform(d,0,0,d,0,0); });
-  const mc = mk.getContext('2d'), sc = sm.getContext('2d');
-  const pf = document.createElement('canvas'); pf.width = pf.height = 128; const pc = pf.getContext('2d');
-  const g = pc.createRadialGradient(64,64,0,64,64,64); g.addColorStop(0,'rgba(235,232,226,.55)'); g.addColorStop(.5,'rgba(220,216,208,.25)'); g.addColorStop(1,'rgba(210,205,198,0)');
-  pc.fillStyle = g; pc.fillRect(0,0,128,128);
-  const P = [];
-  function puff(x, y, r, vx, vy, grow){ if (P.length > 420) P.shift(); P.push({x, y, r, vx, vy, grow, rot:Math.random()*6}); }
-  const cw = car.offsetWidth, ch = car.offsetHeight;
-  const bez = (a,b,c,t) => (1-t)*(1-t)*a + 2*(1-t)*t*b + t*t*c;
-  const X = t => bez(-0.25*W, 0.12*W, 0.6*W, t), Y = t => bez(1.15*H, 0.3*H, 0.52*H, t);
-  const st = {t:0, fade:0}; let last = null, alive = true;
-  function frame(){
-    if (!alive) return;
-    const t = st.t, x = X(t), y = Y(t), t2 = Math.min(1, t + .01);
-    let travel = Math.atan2(Y(t2) - y, X(t2) - x) * 180/Math.PI + 90;
-    const drift = gsap.utils.clamp(0, 1, (t - .25) / .5) * 70;
-    const ang = travel + drift + Math.sin(t*30)*1.5;
-    gsap.set(car, {x: x - cw/2, y: y - ch/2, rotation: ang});
-    const rad = ang*Math.PI/180, fx = Math.sin(rad), fy = -Math.cos(rad), sx = Math.cos(rad), sy = Math.sin(rad);
-    const back = ch*.34, side = cw*.42;
-    const wheels = [[x - fx*back + sx*side, y - fy*back + sy*side], [x - fx*back - sx*side, y - fy*back - sy*side]];
-    if (t > .18 && t < 1){
-      mc.strokeStyle = 'rgba(0,0,0,.6)'; mc.lineWidth = cw*.15; mc.lineCap = 'round';
-      if (last) wheels.forEach((w,i) => { mc.beginPath(); mc.moveTo(last[i][0], last[i][1]); mc.lineTo(w[0], w[1]); mc.stroke(); });
-      const k = drift/70;
-      wheels.forEach(w => { for (let j = 0; j < 2 + k*3; j++) puff(w[0], w[1], cw*(.25 + Math.random()*.3), (Math.random()-.5)*1.4 - fx*1.6, (Math.random()-.5)*1.4 - fy*1.6, 1.012 + k*.012); });
-    }
-    last = wheels;
-    sc.clearRect(0, 0, W, H);
-    for (const p of P){
-      p.x += p.vx; p.y += p.vy; p.vx *= .985; p.vy *= .985; p.r *= p.grow; p.grow = Math.max(1.001, p.grow - .00015); p.rot += .004;
-      sc.globalAlpha = 1 - st.fade; sc.save(); sc.translate(p.x, p.y); sc.rotate(p.rot); sc.drawImage(pf, -p.r, -p.r, p.r*2, p.r*2); sc.restore();
-    }
-    sc.globalAlpha = 1;
-    requestAnimationFrame(frame);
-  }
-  requestAnimationFrame(frame);
-  const flood = () => { const cx = X(1), cy = Y(1); for (let i = 0; i < 60; i++){ const px = Math.random()*W, py = Math.random()*H, a = Math.atan2(py-cy, px-cx); puff(cx + (px-cx)*.85, cy + (py-cy)*.85, Math.max(W,H)*(.18 + Math.random()*.16), Math.cos(a)*(3 + Math.random()*5), Math.sin(a)*(3 + Math.random()*5), 1.016); } };
-  const itl = gsap.timeline({onComplete:() => { alive = false; intro.style.display = 'none'; }});
-  itl.to(st, {t:1, duration:1.9, ease:'power2.inOut'})
-     .add(flood, 1.45).add(flood, 1.7).add(flood, 1.95).add(flood, 2.2)
-     .to(car, {opacity:0, duration:.35}, 2.3)
-     .to(mk, {opacity:0, duration:.5}, 2.4)
-     .to(intro, {backgroundColor:'rgba(8,8,10,0)', backgroundImage:'none', duration:.01}, 2.75)
-     .add(finish, 2.8)
-     .to(st, {fade:1, duration:1.3, ease:'power2.in'}, 2.85);
-  $('#skip').addEventListener('click', () => itl.progress(1));
+  const intro = $('#intro'), v = $('#introVid'), root = document.documentElement;
+  let done = false;
+  const reveal = (dur) => {
+    if (done) return; done = true;
+    root.classList.remove('intro-on'); intro.classList.add('gone');
+    window.__introDone = true; window.__startHero && window.__startHero();
+    gsap.to(intro, {opacity:0, scale:1.06, duration:dur, ease:'power2.inOut', onComplete:() => { intro.style.display = 'none'; v.pause(); v.removeAttribute('src'); v.load(); }});
+  };
+  const desk = innerWidth > innerHeight;
+  v.poster = desk ? 'video/intro-desk.jpg' : 'video/intro-phone.jpg';
+  v.src = desk ? 'video/intro-desk.mp4' : 'video/intro-phone.mp4';
+  // smoke fills the frame at about 3.3s; start clearing then, about 1s of smoke total
+  v.addEventListener('timeupdate', () => { if (v.currentTime >= 3.35) reveal(.9); });
+  v.addEventListener('ended', () => reveal(.6));
+  v.addEventListener('error', () => reveal(.4));
+  const p = v.play(); if (p && p.catch) p.catch(() => reveal(.4));
+  // if the video can't start quickly, don't hold the site hostage
+  setTimeout(() => { if (v.currentTime < .05) reveal(.4); }, 2500);
+  setTimeout(() => reveal(.6), 6000);
+  $('#skip').addEventListener('click', () => reveal(.4));
 })();
 $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = $(a.getAttribute('href')); if(t){ e.preventDefault(); lenis.scrollTo(t, {offset:-60}); } }));
 
