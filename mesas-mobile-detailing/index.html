@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mesa's Mobile Detailing | Pembroke Pines</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Mobile detailing and ceramic coating in Pembroke Pines and Broward. 5.0 on Google. Call (954) 604-3121.">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/lambo.webp" media="(min-width: 900px)">
+<link rel="preload" as="image" href="img/wipe.webp" media="(max-width: 899px)">
+<style>
+:root{
+  --ink:#0a0a0b; --ink2:#121214; --line:rgba(255,255,255,.12);
+  --paper:#f3efe6; --mute:rgba(243,239,230,.62);
+  --gold:#d4b24c; --gold2:#f1d87c; --red:#e0262f;
+  --wide:"Archivo",system-ui,sans-serif; --serif:"Instrument Serif",Georgia,serif;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip;max-width:100%}
+html{-webkit-text-size-adjust:100%;scroll-behavior:auto}
+body{background:var(--ink);color:var(--paper);font-family:var(--wide);font-stretch:100%;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{padding:0 var(--pad)}
+.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.h2{font-stretch:125%;font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:-.01em;font-size:clamp(40px,7.4vw,112px)}
+.h2 em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;font-stretch:100%;color:var(--gold2);letter-spacing:0}
+.lead{color:var(--mute);font-size:clamp(16px,1.35vw,19px);max-width:46ch}
+
+/* sample strip */
+.strip{position:relative;z-index:60;background:#000;color:rgba(255,255,255,.55);font-size:11px;letter-spacing:.06em;text-align:center;padding:7px 12px;border-bottom:1px solid var(--line)}
+
+/* nav */
+.nav{position:fixed;left:0;right:0;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px var(--pad);transition:background .4s,backdrop-filter .4s,transform .4s}
+.nav.solid{background:rgba(10,10,11,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav .logo{height:40px;width:auto}
+.nav-r{display:flex;align-items:center;gap:10px}
+.lang{min-width:48px;min-height:44px;border:1px solid var(--line);border-radius:99px;font-size:13px;font-weight:700;letter-spacing:.08em}
+.callpill{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;border-radius:99px;background:var(--gold);color:#111;font-weight:800;font-size:14px;letter-spacing:.02em;box-shadow:0 10px 30px -10px rgba(212,178,76,.7);position:relative;overflow:hidden}
+.callpill::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.75) 50%,transparent 65%);transform:translateX(-120%);animation:glint 4.5s 2s infinite}
+@keyframes glint{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+.callpill svg{width:16px;height:16px}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;isolation:isolate}
+.hero-media{position:absolute;inset:0;z-index:-2}
+.hero-media img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);filter:brightness(.62) saturate(.9)}
+.hero-media picture{display:block;height:100%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,10,11,.6) 0%,rgba(10,10,11,0) 30%,rgba(10,10,11,.25) 55%,rgba(10,10,11,.96) 100%)}
+.sweep{position:absolute;inset:-20% -60%;z-index:-1;background:linear-gradient(100deg,transparent 42%,rgba(255,246,214,.0) 44%,rgba(255,246,214,.38) 50%,rgba(255,246,214,0) 56%,transparent 58%);transform:translateX(-70%);mix-blend-mode:screen;pointer-events:none}
+.hero-in{position:absolute;left:0;right:0;bottom:0;padding:0 var(--pad) clamp(96px,12vh,120px)}
+.rating{display:inline-flex;align-items:center;gap:12px;padding:10px 16px 10px 12px;border-radius:99px;background:rgba(10,10,11,.55);border:1px solid rgba(212,178,76,.45);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);margin-bottom:22px}
+.stars{display:flex;gap:3px}
+.stars i{width:18px;height:18px;position:relative;display:block}
+.stars i::before,.stars i::after{content:"";position:absolute;inset:0;clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.stars i::before{background:rgba(255,255,255,.18)}
+.stars i::after{background:var(--gold2);transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.stars.on i::after{transform:scale(1)}
+.stars.on i:nth-child(2)::after{transition-delay:.12s}.stars.on i:nth-child(3)::after{transition-delay:.24s}.stars.on i:nth-child(4)::after{transition-delay:.36s}.stars.on i:nth-child(5)::after{transition-delay:.48s}
+.rating b{font-size:18px;font-weight:800}
+.rating span{font-size:13px;color:var(--mute)}
+.mark{font-stretch:125%;font-weight:900;text-transform:uppercase;line-height:.82;font-size:clamp(64px,17.5vw,270px);letter-spacing:-.025em;display:flex;overflow:hidden;padding-bottom:.04em}
+.mark span{display:inline-block;transform:translateY(105%)}
+.mark .ap{color:var(--red)}
+.hero h1{font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(28px,3.6vw,54px);line-height:1.05;margin-top:12px;max-width:18ch}
+.hero h1 .gl{color:var(--gold2)}
+.hero p.sub{margin-top:14px;color:var(--mute);font-size:clamp(15px,1.25vw,18px);max-width:44ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.ghost{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;border:1px solid rgba(255,255,255,.3);font-weight:700;font-size:14px}
+.big{min-height:54px;padding:0 26px;font-size:16px}
+.scrollcue{position:absolute;right:var(--pad);bottom:clamp(100px,13vh,130px);writing-mode:vertical-rl;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+.scrollcue::after{content:"";display:inline-block;width:1px;height:56px;margin-top:12px;background:linear-gradient(var(--gold),transparent);animation:cue 2s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ticker */
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:18px 0;background:var(--ink2)}
+.ticker-row{display:flex;gap:44px;width:max-content;white-space:nowrap;font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:clamp(18px,2.2vw,28px)}
+.ticker-row span{display:inline-flex;align-items:center;gap:44px}
+.ticker-row span::after{content:"";width:9px;height:9px;background:var(--gold);transform:rotate(45deg)}
+
+/* polish signature */
+.polish{position:relative;height:100svh;overflow:hidden;background:#000}
+.polish-stage{position:absolute;inset:0}
+.polish-stage img,.polish-stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.polish-stage canvas{touch-action:pan-y}
+@media (max-width:899px){.polish-stage img{object-position:50% 45%}}
+.towel{position:absolute;left:0;top:0;width:clamp(90px,12vw,170px);aspect-ratio:1.3;border-radius:22% 30% 26% 34%;background:radial-gradient(circle at 30% 30%,#fff38a,#f2d21c 55%,#cfa90b);box-shadow:0 18px 40px -8px rgba(0,0,0,.6),inset -6px -8px 0 rgba(0,0,0,.08);pointer-events:none;opacity:0;will-change:transform}
+.towel::before{content:"";position:absolute;inset:8%;border-radius:inherit;background:repeating-linear-gradient(45deg,rgba(0,0,0,.05) 0 3px,transparent 3px 7px)}
+.polish-copy{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(90px,11vh,120px);pointer-events:none;text-shadow:0 2px 30px rgba(0,0,0,.6)}
+.polish-copy .h2{font-size:clamp(36px,6vw,92px)}
+.meter{margin-top:16px;width:min(320px,70vw);height:4px;border-radius:4px;background:rgba(255,255,255,.2);overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.polish-hint{position:absolute;top:96px;right:var(--pad);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.75);background:rgba(0,0,0,.45);padding:8px 14px;border-radius:99px}
+
+/* services */
+.services{padding:clamp(90px,12vw,160px) 0 clamp(60px,8vw,110px)}
+.sv-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px;margin-bottom:clamp(36px,5vw,70px)}
+.sv-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.sv{position:relative;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--ink2);text-align:left;width:100%}
+.sv-photo{height:200px;overflow:hidden}
+.sv-photo img{width:100%;height:130%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.sv-body{padding:20px 20px 22px;display:grid;grid-template-columns:auto 1fr auto;gap:4px 16px;align-items:center}
+.sv-n{font-size:12px;color:var(--gold);font-weight:700;letter-spacing:.1em;grid-row:span 2;align-self:start;padding-top:6px}
+.sv h3{font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:clamp(20px,2vw,28px);line-height:1}
+.sv-plus{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);position:relative;grid-row:span 2}
+.sv-plus::before,.sv-plus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;background:var(--paper);transform:translate(-50%,-50%);transition:transform .35s}
+.sv-plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+.sv.open .sv-plus::after{transform:translate(-50%,-50%) rotate(0)}
+.sv.open .sv-plus{background:var(--gold);border-color:var(--gold)}
+.sv.open .sv-plus::before,.sv.open .sv-plus::after{background:#111}
+.sv-tag{color:var(--mute);font-size:14px}
+.sv-more{grid-column:2/4;max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.2,.7,.2,1)}
+.sv-more p{padding-top:12px;color:var(--paper);opacity:.85;font-size:15px;max-width:52ch}
+.sv.open .sv-more{max-height:220px}
+.extras{margin-top:clamp(30px,4vw,56px);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.extras b{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-right:8px;font-weight:600}
+.chip{padding:10px 16px;border-radius:99px;border:1px solid var(--line);font-size:14px;font-weight:600;opacity:0;transform:translateY(12px)}
+
+/* gallery */
+.gallery{padding:clamp(60px,8vw,120px) 0}
+.g-head{margin-bottom:clamp(30px,4vw,60px)}
+.g-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.g-item{position:relative;border-radius:16px;overflow:hidden;background:#151517;clip-path:inset(12% 0 12% 0 round 16px)}
+.g-item img{width:100%;height:100%;object-fit:cover;transform:scale(1.18)}
+.g-item.tall{grid-row:span 2}
+.g-item figcaption{position:absolute;left:12px;bottom:10px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.55);padding:6px 10px;border-radius:99px;backdrop-filter:blur(6px)}
+.g-item::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.22) 50%,transparent 60%);transform:translateX(-110%);pointer-events:none}
+.g-item.shine::after{transition:transform 1.1s ease;transform:translateX(110%)}
+.g-cols{display:none}
+
+/* reviews */
+.reviews{padding:clamp(80px,10vw,150px) 0;background:radial-gradient(120% 80% at 50% 0%,#17150f 0%,var(--ink) 60%)}
+.r-score{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
+.r-score .num{font-stretch:125%;font-weight:900;font-size:clamp(72px,11vw,160px);line-height:.8;color:var(--gold2)}
+.r-score .stars i{width:26px;height:26px}
+.r-score small{display:block;color:var(--mute);font-size:14px;margin-top:8px}
+.quote{font-family:var(--serif);font-size:clamp(28px,4.2vw,64px);line-height:1.1;max-width:22ch}
+.quote .w{opacity:.16;transition:opacity .3s}
+.quote .w.lit{opacity:1}
+.quote-by{margin-top:18px;color:var(--gold);font-weight:700;letter-spacing:.08em;font-size:14px;text-transform:uppercase}
+.r-cards{margin-top:clamp(40px,6vw,80px);display:grid;grid-template-columns:1fr;gap:12px}
+.rc{border:1px solid var(--line);border-radius:20px;padding:22px;background:rgba(255,255,255,.02)}
+.rc .stars i{width:14px;height:14px}
+.rc p{margin:12px 0 14px;font-size:16px}
+.rc b{font-size:13px;letter-spacing:.06em}
+.rc small{color:var(--mute);font-size:12px;display:block}
+.r-link{display:inline-flex;margin-top:26px;min-height:44px;align-items:center;border-bottom:1px solid var(--gold);color:var(--gold2);font-weight:700}
+
+/* prices */
+.prices{padding:clamp(80px,10vw,140px) 0 clamp(60px,8vw,110px);border-top:1px solid var(--line)}
+.p-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:clamp(28px,4vw,52px)}
+.sizes{display:inline-flex;padding:5px;border:1px solid var(--line);border-radius:99px;background:var(--ink2);position:relative}
+.sizes button{position:relative;z-index:1;min-height:44px;padding:0 16px;border-radius:99px;font-size:14px;font-weight:700;transition:color .3s}
+.sizes button[aria-pressed=true]{color:#111}
+.sizes .pill{position:absolute;top:5px;bottom:5px;left:5px;border-radius:99px;background:var(--gold);transition:transform .45s cubic-bezier(.3,1.3,.5,1),width .45s}
+.p-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.pc{position:relative;border:1px solid var(--line);border-radius:24px;padding:28px 24px;background:var(--ink2);overflow:hidden}
+.pc.hot{border-color:rgba(212,178,76,.6);background:linear-gradient(160deg,#1c1910,#111012 60%)}
+.pc .badge{display:inline-block;margin-bottom:12px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:var(--red);padding:6px 10px;border-radius:99px}
+.pc h3{font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:22px}
+.price{display:flex;align-items:flex-start;gap:4px;margin:14px 0 6px;font-stretch:125%;font-weight:900;font-size:clamp(56px,6vw,84px);line-height:1}
+.price sup{font-size:.4em;margin-top:.25em;color:var(--gold)}
+.price .v{display:inline-block}
+.pc .for{color:var(--mute);font-size:13px}
+.pc ul{list-style:none;margin-top:18px;display:grid;gap:8px;font-size:15px}
+.pc li{display:flex;gap:10px}
+.pc li::before{content:"";flex:none;width:7px;height:7px;margin-top:.6em;background:var(--gold);transform:rotate(45deg)}
+.pc .callpill{margin-top:22px;width:100%;justify-content:center}
+.p-note{margin-top:22px;color:var(--mute);font-size:14px}
+
+/* final */
+.final{position:relative;padding:clamp(100px,14vw,200px) 0 clamp(150px,16vw,200px);text-align:center;overflow:hidden}
+.final .h2{font-size:clamp(46px,9vw,150px)}
+.final p{margin:20px auto 0;color:var(--mute);max-width:40ch}
+.final .callpill{margin-top:34px}
+.final .tel{display:block;margin-top:20px;font-stretch:125%;font-weight:800;font-size:clamp(26px,4vw,48px);letter-spacing:.02em}
+footer{border-top:1px solid var(--line);padding:30px var(--pad) 110px;display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;color:var(--mute);font-size:13px}
+footer img{height:34px;width:auto}
+
+/* sticky call bar (phone) */
+.callbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:55;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 8px 8px 16px;border-radius:20px;background:rgba(18,18,20,.88);border:1px solid rgba(212,178,76,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transform:translateY(140%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.callbar.show{transform:none}
+.callbar .mini{font-size:12px;line-height:1.25;color:var(--mute)}
+.callbar .mini b{display:block;color:var(--paper);font-size:14px}
+.callbar .callpill{min-height:48px}
+
+@media (min-width:900px){
+  .nav .logo{height:48px}
+  .sv-grid{grid-template-columns:repeat(6,1fr);gap:16px}
+  .sv{grid-column:span 2}
+  .sv:nth-child(1),.sv:nth-child(2){grid-column:span 3}
+  .sv-photo{height:260px}
+  .sv:nth-child(1) .sv-photo,.sv:nth-child(2) .sv-photo{height:340px}
+  .sv:hover .sv-photo img{transform:scale(1.06)}
+  .g-grid{display:none}
+  .g-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+  .g-col{display:grid;gap:16px}
+  .g-col:nth-child(2){margin-top:120px}
+  .g-col .g-item{clip-path:none}
+  .g-item img{transform:none}
+  .r-wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:start}
+  .r-cards{margin-top:0;grid-template-columns:1fr 1fr}
+  .p-grid{grid-template-columns:repeat(3,1fr)}
+  
+  .callbar{left:auto;right:24px;bottom:24px;width:auto;padding:8px 8px 8px 20px}
+}
+@media (max-width:899px){
+  .nav .callpill{display:none}
+  .scrollcue{display:none}
+  .sv-photo{height:170px}
+}
+@media (prefers-reduced-motion:reduce){
+  .mark span{transform:none}
+  .callpill::after,.scrollcue::after{animation:none}
+  .chip{opacity:1;transform:none}
+  .g-item{clip-path:none}
+  .quote .w{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<div class="strip" data-en="Example design by Seba Sites for Mesa's Mobile Detailing. Not the official site." data-es="Diseño de ejemplo de Seba Sites para Mesa's Mobile Detailing. No es el sitio oficial.">Example design by Seba Sites for Mesa's Mobile Detailing. Not the official site.</div>
+
+<header class="nav" id="nav">
+  <a href="#top" aria-label="Mesa's Mobile Detailing"><img class="logo" src="img/logo.png" alt="Mesa's Mobile Detailing and Ceramic Coating logo" width="600" height="205"></a>
+  <div class="nav-r">
+    <button class="lang" id="lang" aria-label="Cambiar a español">ES</button>
+    <a class="callpill" href="tel:+19546043121"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span data-en="Call (954) 604-3121" data-es="Llame (954) 604-3121">Call (954) 604-3121</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="hero-media" id="heroMedia">
+    <picture>
+      <source media="(min-width: 900px)" srcset="img/lambo.webp">
+      <img src="img/wipe.webp" alt="Matte black Lamborghini Huracán detailed by Mesa's, parked on a paver driveway" data-alt-phone="Gloved hand buffing a glossy black car with a yellow microfiber towel" id="heroImg">
+    </picture>
+  </div>
+  <div class="sweep" id="sweep"></div>
+  <div class="hero-in">
+    <a class="rating" href="https://www.google.com/maps/place/Mesa%27s+Mobile+Detailing/@26.0171656,-80.2758109,17z/data=!4m8!3m7!1s0x88d9a925315248c1:0x8c96e9e761759efc!8m2!3d26.0171656!4d-80.2758109!9m1!1b1" target="_blank" rel="noopener" aria-label="5.0 stars from 166 Google reviews">
+      <span class="stars" id="heroStars"><i></i><i></i><i></i><i></i><i></i></span>
+      <b>5.0</b><span><span class="count" data-to="166">0</span> <span data-en="Google reviews" data-es="reseñas en Google">Google reviews</span></span>
+    </a>
+    <div class="mark" aria-label="Mesa's"><span>M</span><span>E</span><span>S</span><span>A</span><span class="ap">’</span><span>S</span></div>
+    <h1 data-en='Showroom shine, <span class="gl">in your driveway.</span>' data-es='Brillo de concesionario, <span class="gl">en la entrada de su casa.</span>'>Showroom shine, <span class="gl">in your driveway.</span></h1>
+    <p class="sub" data-en="Mobile detailing, paint correction and ceramic coating in Pembroke Pines and across Broward. Matt comes to you." data-es="Detallado móvil, corrección de pintura y recubrimiento cerámico en Pembroke Pines y todo Broward. Matt va a donde usted esté.">Mobile detailing, paint correction and ceramic coating in Pembroke Pines and across Broward. Matt comes to you.</p>
+    <div class="hero-cta">
+      <a class="callpill big" href="tel:+19546043121"><span data-en="Tap to call" data-es="Toque para llamar">Tap to call</span></a>
+      <a class="ghost" href="#work" data-en="See the work" data-es="Vea el trabajo">See the work</a>
+    </div>
+  </div>
+  <div class="scrollcue" data-en="Scroll" data-es="Baje">Scroll</div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-row" id="ticker">
+  <span data-en="Ceramic coating" data-es="Recubrimiento cerámico">Ceramic coating</span><span data-en="Paint correction" data-es="Corrección de pintura">Paint correction</span><span data-en="Headlight restoration" data-es="Restauración de faros">Headlight restoration</span><span data-en="Clay bar included" data-es="Clay bar incluido">Clay bar included</span><span data-en="Shampoo and steam" data-es="Champú y vapor">Shampoo and steam</span><span data-en="We come to you" data-es="Vamos a usted">We come to you</span>
+</div></div>
+
+<section class="polish" id="polish">
+  <div class="polish-stage">
+    <img src="img/porsche.webp" alt="Chalk gray Porsche 911 with a red top, freshly detailed, front view" id="polishImg">
+    <canvas id="haze" aria-hidden="true"></canvas>
+    <div class="towel" id="towel"></div>
+  </div>
+  <div class="polish-hint" data-en="Scroll or swipe to wipe" data-es="Baje o deslice para limpiar">Scroll or swipe to wipe</div>
+  <div class="polish-copy">
+    <p class="eyebrow" data-en="By hand, panel by panel" data-es="A mano, panel por panel">By hand, panel by panel</p>
+    <h2 class="h2" data-en='Every inch <em>gets the towel.</em>' data-es='Cada centímetro <em>recibe la toalla.</em>'>Every inch <em>gets the towel.</em></h2>
+    <div class="meter"><i id="meter"></i></div>
+  </div>
+</section>
+
+<section class="services wrap" id="services">
+  <div class="sv-head">
+    <div>
+      <p class="eyebrow" data-en="Services" data-es="Servicios">Services</p>
+      <h2 class="h2" data-en='What Matt <em>brings</em>' data-es='Lo que Matt <em>trae</em>'>What Matt <em>brings</em></h2>
+    </div>
+    <p class="lead" data-en="Tap a service to see what it covers. Everything happens at your home or job." data-es="Toque un servicio para ver lo que incluye. Todo se hace en su casa o en su trabajo.">Tap a service to see what it covers. Everything happens at your home or job.</p>
+  </div>
+  <div class="sv-grid">
+    <button class="sv" aria-expanded="false"><div class="sv-photo"><img src="img/tesla.webp" alt="White Tesla Model S glossy at dusk on a driveway" loading="lazy"></div>
+      <div class="sv-body"><span class="sv-n">01</span><h3 data-en="Ceramic coating" data-es="Recubrimiento cerámico">Ceramic coating</h3><span class="sv-plus" aria-hidden="true"></span><span class="sv-tag" data-en="Protection that stays glossy" data-es="Protección que se mantiene brillante">Protection that stays glossy</span>
+      <div class="sv-more"><p data-en="Keeps your paint protected from scratches, UV rays and other environmental damage." data-es="Protege la pintura de rayones, rayos UV y otros daños del ambiente.">Keeps your paint protected from scratches, UV rays and other environmental damage.</p></div></div></button>
+    <button class="sv" aria-expanded="false"><div class="sv-photo"><img src="img/defender.webp" alt="Detailer finishing a bronze Land Rover Defender with a microfiber towel" loading="lazy"></div>
+      <div class="sv-body"><span class="sv-n">02</span><h3 data-en="Paint correction" data-es="Corrección de pintura">Paint correction</h3><span class="sv-plus" aria-hidden="true"></span><span class="sv-tag" data-en="1, 2 or 3 step" data-es="De 1, 2 o 3 pasos">1, 2 or 3 step</span>
+      <div class="sv-more"><p data-en="Whether it's a 1, 2 or 3 step process, the paint comes back to showroom quality. Swirls and scratches out." data-es="Sea de 1, 2 o 3 pasos, la pintura vuelve a calidad de exhibición. Sin remolinos ni rayones.">Whether it's a 1, 2 or 3 step process, the paint comes back to showroom quality. Swirls and scratches out.</p></div></div></button>
+    <button class="sv" aria-expanded="false"><div class="sv-photo"><img src="img/raptor.webp" alt="Gray Ford Ranger Raptor being detailed in a driveway" loading="lazy"></div>
+      <div class="sv-body"><span class="sv-n">03</span><h3 data-en="Headlights" data-es="Faros">Headlights</h3><span class="sv-plus" aria-hidden="true"></span><span class="sv-tag" data-en="See clearly again" data-es="Vuelva a ver claro">See clearly again</span>
+      <div class="sv-more"><p data-en="Buffed, wet sanded and polished back to new." data-es="Pulidos, lijados al agua y abrillantados como nuevos.">Buffed, wet sanded and polished back to new.</p></div></div></button>
+    <button class="sv" aria-expanded="false"><div class="sv-photo"><img src="img/wipe.webp" alt="Gloved hand buffing a glossy black car with a yellow microfiber towel" loading="lazy" style="object-position:30% 20%"></div>
+      <div class="sv-body"><span class="sv-n">04</span><h3 data-en="Wash and wax" data-es="Lavado y cera">Wash and wax</h3><span class="sv-plus" aria-hidden="true"></span><span class="sv-tag" data-en="Clay bar at no extra cost" data-es="Clay bar sin costo extra">Clay bar at no extra cost</span>
+      <div class="sv-more"><p data-en="It's more than wipe on, wipe off. Every wax gets a clay bar treatment first, at no extra cost." data-es="Es más que poner y quitar. Cada encerado lleva primero clay bar, sin costo extra.">It's more than wipe on, wipe off. Every wax gets a clay bar treatment first, at no extra cost.</p></div></div></button>
+    <button class="sv" aria-expanded="false"><div class="sv-photo"><img src="img/bmw-interior.webp" alt="Clean cream leather seats and carpet inside a BMW X4 M" loading="lazy"></div>
+      <div class="sv-body"><span class="sv-n">05</span><h3 data-en="Shampoo and steam" data-es="Champú y vapor">Shampoo and steam</h3><span class="sv-plus" aria-hidden="true"></span><span class="sv-tag" data-en="Seats and carpet" data-es="Asientos y alfombras">Seats and carpet</span>
+      <div class="sv-more"><p data-en="Scrub and steam the stains out of the seats and carpet." data-es="Se tallan y se sacan con vapor las manchas de asientos y alfombras.">Scrub and steam the stains out of the seats and carpet.</p></div></div></button>
+  </div>
+  <div class="extras" id="extras">
+    <b data-en="Also" data-es="También">Also</b>
+    <span class="chip" data-en="Sprinkler stains" data-es="Manchas de aspersor">Sprinkler stains</span>
+    <span class="chip" data-en="Tree sap" data-es="Savia de árbol">Tree sap</span>
+    <span class="chip" data-en="Dog hair" data-es="Pelo de perro">Dog hair</span>
+    <span class="chip" data-en="Sticker removal" data-es="Quitar calcomanías">Sticker removal</span>
+    <span class="chip" data-en="Scratch removal" data-es="Quitar rayones">Scratch removal</span>
+    <span class="chip" data-en="Regular washes" data-es="Lavados regulares">Regular washes</span>
+  </div>
+</section>
+
+<section class="gallery wrap" id="work">
+  <div class="g-head">
+    <p class="eyebrow" data-en="Recent work" data-es="Trabajos recientes">Recent work</p>
+    <h2 class="h2" data-en='Real cars. <em>Real driveways.</em>' data-es='Autos reales. <em>Entradas reales.</em>'>Real cars. <em>Real driveways.</em></h2>
+  </div>
+  <!-- phone grid -->
+  <div class="g-grid" id="gGrid"></div>
+  <!-- desktop columns -->
+  <div class="g-cols" id="gCols"><div class="g-col" data-speed="-60"></div><div class="g-col" data-speed="40"></div><div class="g-col" data-speed="-30"></div></div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap r-wrap">
+    <div>
+      <div class="r-score">
+        <div class="num">5.0</div>
+        <div><span class="stars" id="revStars"><i></i><i></i><i></i><i></i><i></i></span><small data-en="Average from 166 reviews on Google" data-es="Promedio de 166 reseñas en Google">Average from 166 reviews on Google</small></div>
+      </div>
+      <p class="quote" id="quote" data-en="Anyone who owns a black vehicle knows how difficult it can be to keep the paint looking flawless. Matt's attention to detail makes a huge difference." data-es="Cualquiera que tenga un vehículo negro sabe lo difícil que es mantener la pintura impecable. La atención al detalle de Matt hace una gran diferencia.">Anyone who owns a black vehicle knows how difficult it can be to keep the paint looking flawless. Matt's attention to detail makes a huge difference.</p>
+      <p class="quote-by">Luis M. · <span data-en="Google review" data-es="reseña en Google">Google review</span></p>
+      <a class="r-link" href="https://www.google.com/maps/place/Mesa%27s+Mobile+Detailing/@26.0171656,-80.2758109,17z/data=!4m8!3m7!1s0x88d9a925315248c1:0x8c96e9e761759efc!8m2!3d26.0171656!4d-80.2758109!9m1!1b1" target="_blank" rel="noopener" data-en="Read all reviews on Google" data-es="Lea todas las reseñas en Google">Read all reviews on Google</a>
+    </div>
+    <div class="r-cards">
+      <figure class="rc"><span class="stars on"><i></i><i></i><i></i><i></i><i></i></span><p>“He also texted me ahead of time when he was on the way the morning of our appointment. He is reliable and very detail oriented.”</p><b>Mary F.</b><small>Google</small></figure>
+      <figure class="rc"><span class="stars on"><i></i><i></i><i></i><i></i><i></i></span><p>“I got 2 step paint correction and ceramic coating, & FULL interior detail. Brought paint back to life!”</p><b>Google reviewer</b><small data-en="3 months ago" data-es="hace 3 meses">3 months ago</small></figure>
+      <figure class="rc"><span class="stars on"><i></i><i></i><i></i><i></i><i></i></span><p>“Very satisfied with the work on my car! It shines and was freshly cleaned, almost like new!”</p><b>Philip E.</b><small>Google</small></figure>
+      <figure class="rc"><span class="stars on"><i></i><i></i><i></i><i></i><i></i></span><p>“The convenience of having your car professionally cleaned right at your doorstep makes the experience even better.”</p><b>Google reviewer</b><small data-en="Last week" data-es="La semana pasada">Last week</small></figure>
+    </div>
+  </div>
+</section>
+
+<section class="prices wrap" id="prices">
+  <div class="p-head">
+    <div>
+      <p class="eyebrow" data-en="Prices" data-es="Precios">Prices</p>
+      <h2 class="h2" data-en='Pick your <em>size</em>' data-es='Elija su <em>tamaño</em>'>Pick your <em>size</em></h2>
+    </div>
+    <div class="sizes" role="group" aria-label="Vehicle size" id="sizes">
+      <span class="pill" id="pill"></span>
+      <button aria-pressed="true" data-i="0" data-en="Sedan" data-es="Sedán">Sedan</button>
+      <button aria-pressed="false" data-i="1" data-en="Mid SUV" data-es="SUV mediana">Mid SUV</button>
+      <button aria-pressed="false" data-i="2" data-en="Full SUV" data-es="SUV grande">Full SUV</button>
+    </div>
+  </div>
+  <div class="p-grid">
+    <div class="pc"><h3 data-en="Mini detail" data-es="Mini detallado">Mini detail</h3>
+      <div class="price"><sup>$</sup><span class="v" data-p="75,75,75">75</span></div><p class="for" data-en="Same price for every size" data-es="Mismo precio para todos los tamaños">Same price for every size</p>
+      <ul><li data-en="Any size, one price" data-es="Cualquier tamaño, un precio">Any size, one price</li><li data-en="Done at your home or job" data-es="En su casa o su trabajo">Done at your home or job</li></ul>
+      <a class="callpill" href="tel:+19546043121" data-en="Book mini detail" data-es="Reservar mini">Book mini detail</a></div>
+    <div class="pc"><h3 data-en="Interior detail" data-es="Detallado interior">Interior detail</h3>
+      <div class="price"><sup>$</sup><span class="v" data-p="140,170,180">140</span></div><p class="for" data-en="Sedan $140 · Mid-size $170 · Full-size SUV $180" data-es="Sedán $140 · Mediana $170 · SUV grande $180">Sedan $140 · Mid-size $170 · Full-size SUV $180</p>
+      <ul><li data-en="The inside, top to bottom" data-es="El interior, de arriba abajo">The inside, top to bottom</li><li data-en="Done at your home or job" data-es="En su casa o su trabajo">Done at your home or job</li></ul>
+      <a class="callpill" href="tel:+19546043121" data-en="Book interior" data-es="Reservar interior">Book interior</a></div>
+    <div class="pc hot"><span class="badge" data-en="Top package" data-es="Paquete top" data-x="1">Top package</span><h3 data-en="Platinum package" data-es="Paquete Platinum">Platinum package</h3>
+      <div class="price"><sup>$</sup><span class="v" data-p="250,300,350">250</span></div><p class="for" data-en="Sedan $250 · Mid-size $300 · Full-size SUV $350" data-es="Sedán $250 · Mediana $300 · SUV grande $350">Sedan $250 · Mid-size $300 · Full-size SUV $350</p>
+      <ul><li data-en="The full package" data-es="El paquete completo">The full package</li><li data-en="Done at your home or job" data-es="En su casa o su trabajo">Done at your home or job</li></ul>
+      <a class="callpill" href="tel:+19546043121" data-en="Book platinum" data-es="Reservar platinum">Book platinum</a></div>
+  </div>
+  <p class="p-note" data-en="Ceramic coating, paint correction and headlights are quoted after a look at your car. Call for a quote." data-es="El recubrimiento cerámico, la corrección de pintura y los faros se cotizan después de ver su auto. Llame para cotizar.">Ceramic coating, paint correction and headlights are quoted after a look at your car. Call for a quote.</p>
+</section>
+
+<section class="final wrap" id="final">
+  <p class="eyebrow" data-en="Pembroke Pines · Broward" data-es="Pembroke Pines · Broward">Pembroke Pines · Broward</p>
+  <h2 class="h2" data-en='Stay home. <em>We’ll bring the shine.</em>' data-es='Quédese en casa. <em>Le llevamos el brillo.</em>'>Stay home. <em>We’ll bring the shine.</em></h2>
+  <p data-en="One call books it. Matt comes to your home or job." data-es="Una llamada y listo. Matt va a su casa o a su trabajo.">One call books it. Matt comes to your home or job.</p>
+  <a class="callpill big" href="tel:+19546043121" data-en="Tap to call" data-es="Toque para llamar">Tap to call</a>
+  <a class="tel" href="tel:+19546043121">(954) 604-3121</a>
+</section>
+</main>
+
+<footer>
+  <img src="img/logo.png" alt="Mesa's Mobile Detailing logo" width="600" height="205" loading="lazy">
+  <div>(954) 604-3121 · mesasmobiledetailing@gmail.com</div>
+  <div data-en="Example design by Seba Sites" data-es="Diseño de ejemplo de Seba Sites">Example design by Seba Sites</div>
+</footer>
+
+<div class="callbar" id="callbar">
+  <div class="mini"><b>5.0 ★ Google</b><span data-en="Mobile detailing" data-es="Detallado móvil">Mobile detailing</span></div>
+  <a class="callpill" href="tel:+19546043121"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span data-en="Tap to call" data-es="Toque para llamar">Tap to call</span></a>
+</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+(function(){
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const isDesk = () => innerWidth >= 900;
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+
+/* ---------- language ---------- */
+let lang = 'en';
+function setLang(l){
+  lang = l; document.documentElement.lang = l;
+  $$('[data-en]').forEach(el => { if(el.dataset.x) return; el.innerHTML = el.dataset[l]; });
+  $('.badge').textContent = $('.badge').dataset[l];
+  $('#lang').textContent = l === 'en' ? 'ES' : 'EN';
+  $('#lang').setAttribute('aria-label', l === 'en' ? 'Cambiar a español' : 'Switch to English');
+  splitQuote(); movePill();
+}
+$('#lang').addEventListener('click', () => setLang(lang === 'en' ? 'es' : 'en'));
+
+/* ---------- hero phone alt ---------- */
+function heroAlt(){ const i=$('#heroImg'); if(!i.dataset.altDesk) i.dataset.altDesk=i.alt; i.alt = isDesk()? i.dataset.altDesk : i.dataset.altPhone; }
+heroAlt(); addEventListener('resize', heroAlt);
+
+/* ---------- gallery build ---------- */
+const G = [
+  ['lambo','Lamborghini Huracán','Matte black Lamborghini Huracán on a paver driveway','tall'],
+  ['cybertruck','Tesla Cybertruck','Satin black Tesla Cybertruck on a stone driveway',''],
+  ['defender','Land Rover Defender','Detailer finishing a bronze Land Rover Defender',''],
+  ['porsche','Porsche 911','Chalk gray Porsche 911 with a red top','tall'],
+  ['tesla','Tesla Model S','White Tesla Model S at dusk',''],
+  ['bmw-interior','BMW X4 M','Cream leather interior of a BMW X4 M after detailing',''],
+  ['raptor','Ford Ranger Raptor','Gray Ford Ranger Raptor mid detail',''],
+  ['wipe','Hand finish','Hand buffing a black car with a microfiber towel','tall']
+];
+const fig = (g, ratio) => `<figure class="g-item ${g[3]}"><img src="img/${g[0]}.webp" alt="${g[2]}" loading="lazy" style="aspect-ratio:${ratio}"><figcaption>${g[1]}</figcaption></figure>`;
+$('#gGrid').innerHTML = G.map(g => fig(g, g[3] ? '3/4.4' : '1/1')).join('');
+const cols = $$('#gCols .g-col');
+G.forEach((g,i) => cols[i%3].insertAdjacentHTML('beforeend', fig(g, g[3] ? '4/5' : '4/3')));
+$$('#gGrid .g-item.tall').forEach(e=>e.style.gridRow='span 2');
+
+/* ---------- services tap ---------- */
+$$('.sv').forEach(b => b.addEventListener('click', () => {
+  const o = !b.classList.contains('open');
+  b.classList.toggle('open', o); b.setAttribute('aria-expanded', o);
+}));
+
+/* ---------- prices size toggle ---------- */
+let size = 0;
+function movePill(){
+  const b = $$('#sizes button')[size], p = $('#pill');
+  p.style.width = b.offsetWidth + 'px';
+  p.style.transform = `translateX(${b.offsetLeft - 5}px)`;
+}
+$$('#sizes button').forEach(b => b.addEventListener('click', () => {
+  size = +b.dataset.i;
+  $$('#sizes button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  movePill();
+  $$('.price .v').forEach(v => {
+    const to = +v.dataset.p.split(',')[size], from = +v.textContent;
+    if (to === from) return;
+    if (RM || !window.gsap){ v.textContent = to; return; }
+    const o = {n:from};
+    gsap.fromTo(v,{y:-14,opacity:.2},{y:0,opacity:1,duration:.45,ease:'back.out(2)'});
+    gsap.to(o,{n:to,duration:.5,ease:'power2.out',onUpdate:()=>v.textContent=Math.round(o.n)});
+  });
+}));
+addEventListener('resize', movePill);
+document.fonts && document.fonts.ready.then(movePill); movePill();
+
+/* ---------- quote words ---------- */
+function splitQuote(){
+  const q = $('#quote'); const t = q.dataset[lang];
+  q.innerHTML = t.split(' ').map(w => `<span class="w">${w}</span>`).join(' ');
+  if (RM) $$('#quote .w').forEach(w=>w.classList.add('lit'));
+  if (window.ScrollTrigger) ScrollTrigger.refresh();
+}
+splitQuote();
+
+/* ---------- haze canvas (polish signature) ---------- */
+const cv = $('#haze'), ctx = cv.getContext('2d'), pimg = $('#polishImg');
+let cleared = 0, hazeReady = false, total = 1;
+function coverRect(iw, ih, cw, ch){ const s = Math.max(cw/iw, ch/ih); const w = iw*s, h = ih*s; return [(cw-w)/2, (ch-h)/2, w, h]; }
+function paintHaze(){
+  const r = cv.getBoundingClientRect(); const d = Math.min(devicePixelRatio||1, 2);
+  cv.width = Math.round(r.width*d); cv.height = Math.round(r.height*d);
+  ctx.setTransform(1,0,0,1,0,0);
+  ctx.globalCompositeOperation = 'source-over';
+  ctx.filter = 'blur(5px) saturate(.35) brightness(1.08) contrast(.8)';
+  const [x,y,w,h] = coverRect(pimg.naturalWidth, pimg.naturalHeight, cv.width, cv.height);
+  ctx.drawImage(pimg, x, y, w, h);
+  ctx.filter = 'none';
+  ctx.fillStyle = 'rgba(205,200,188,.42)'; ctx.fillRect(0,0,cv.width,cv.height);
+  // water-spot speckle
+  for (let i=0;i<900;i++){ ctx.fillStyle = `rgba(255,255,255,${Math.random()*.18})`; ctx.beginPath(); ctx.arc(Math.random()*cv.width, Math.random()*cv.height, Math.random()*3*d+.5, 0, 7); ctx.fill(); }
+  ctx.globalCompositeOperation = 'destination-out';
+  hazeReady = true; total = cv.width*cv.height; lastT = 0; pathPts.length = 0;
+}
+const brush = () => Math.max(cv.width, cv.height) * (isDesk()? .12 : .2);
+function wipeAt(px, py){ // px,py in canvas px
+  const b = brush();
+  const g = ctx.createRadialGradient(px,py,b*.2,px,py,b);
+  g.addColorStop(0,'rgba(0,0,0,1)'); g.addColorStop(.7,'rgba(0,0,0,.9)'); g.addColorStop(1,'rgba(0,0,0,0)');
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(px,py,b,0,7); ctx.fill();
+}
+// zigzag towel path, t in 0..1 -> normalized point
+function pathAt(t){
+  const rows = 4.5; const yy = .12 + t*.86; const ph = t*rows*Math.PI;
+  const xx = .5 - Math.cos(ph)*.46;
+  return [xx, yy];
+}
+let lastT = 0; const pathPts = [];
+function wipeTo(t){
+  if (!hazeReady) return;
+  const steps = Math.ceil(Math.abs(t-lastT)*260);
+  for (let i=1;i<=steps;i++){ const tt = lastT + (t-lastT)*i/steps; if (tt < lastT) continue; const [nx,ny] = pathAt(tt); wipeAt(nx*cv.width, ny*cv.height); }
+  if (t > lastT) lastT = t;
+  const [nx,ny] = pathAt(t);
+  const tw = $('#towel'); const r = cv.getBoundingClientRect();
+  tw.style.opacity = t>0.005 && t<0.995 ? 1 : 0;
+  tw.style.transform = `translate(${nx*r.width - tw.offsetWidth/2}px, ${ny*r.height - tw.offsetHeight/2}px) rotate(${Math.sin(t*40)*14}deg)`;
+  $('#meter').style.width = Math.min(100, Math.max(lastT*104, 0)) + '%';
+  cv.style.opacity = 1 - Math.min(1, Math.max(0, (t-.82)/.14));
+}
+// finger / mouse wipe too
+let down = false;
+function pt(e){ const r = cv.getBoundingClientRect(); const d = cv.width/r.width; return [(e.clientX-r.left)*d, (e.clientY-r.top)*d]; }
+cv.addEventListener('pointerdown', e => { down = true; const [x,y]=pt(e); wipeAt(x,y); });
+cv.addEventListener('pointermove', e => { if (down || e.pointerType==='mouse' && e.buttons) { const [x,y]=pt(e); wipeAt(x,y); } else if (e.pointerType==='mouse'){ const [x,y]=pt(e); wipeAt(x,y); } });
+addEventListener('pointerup', () => down = false);
+function initHaze(){ if (pimg.complete && pimg.naturalWidth) paintHaze(); else pimg.addEventListener('load', paintHaze, {once:true}); }
+if (RM){ cv.style.display='none'; $('.polish-hint').style.display='none'; $('#meter').style.width='100%'; } else initHaze();
+let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if(!RM){ const t=lastT; paintHaze(); wipeTo(t);} }, 200); });
+
+/* ---------- call bar ---------- */
+const bar = $('#callbar');
+function barCheck(){ bar.classList.toggle('show', scrollY > innerHeight*.55); $('#nav').classList.toggle('solid', scrollY > 40); }
+addEventListener('scroll', barCheck, {passive:true}); barCheck();
+
+/* ---------- count + stars (no-motion safe) ---------- */
+function countUp(el){ const to=+el.dataset.to; if(RM||!window.gsap){el.textContent=to;return;} const o={n:0}; gsap.to(o,{n:to,duration:1.6,ease:'power3.out',delay:.6,onUpdate:()=>el.textContent=Math.round(o.n)}); }
+
+if (!window.gsap || RM){
+  $$('.count').forEach(c=>c.textContent=c.dataset.to); $$('.stars').forEach(s=>s.classList.add('on'));
+  $$('.mark span').forEach(s=>s.style.transform='none'); return;
+}
+
+/* ---------- motion ---------- */
+gsap.registerPlugin(ScrollTrigger);
+const lenis = new Lenis({lerp:.1, smoothWheel:true});
+lenis.on('scroll', ScrollTrigger.update);
+gsap.ticker.add(t => lenis.raf(t*1000)); gsap.ticker.lagSmoothing(0);
+$$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = $(a.getAttribute('href')); if(t){ e.preventDefault(); lenis.scrollTo(t, {offset:-60}); } }));
+
+// hero intro
+const tl = gsap.timeline({delay:.15});
+tl.to('.hero-media img', {scale:1.02, duration:2.4, ease:'power3.out'}, 0)
+  .to('.mark span', {y:0, duration:1.1, stagger:.06, ease:'expo.out'}, .15)
+  .from('.hero h1, .hero p.sub, .hero-cta', {y:30, opacity:0, duration:.9, stagger:.1, ease:'power3.out'}, .6)
+  .from('.rating', {y:-16, opacity:0, duration:.7, ease:'power3.out', onComplete:()=>$('#heroStars').classList.add('on')}, .35)
+  .fromTo('#sweep', {xPercent:-70}, {xPercent:70, duration:1.8, ease:'power2.inOut'}, .5)
+  .from('.nav', {y:-30, opacity:0, duration:.7}, .2);
+$$('.hero .count').forEach(countUp);
+setInterval(() => gsap.fromTo('#sweep',{xPercent:-70},{xPercent:70,duration:1.8,ease:'power2.inOut'}), 7000);
+
+// hero scroll out
+gsap.to('.hero-media img', {yPercent:12, scale:1.12, ease:'none', scrollTrigger:{trigger:'#hero', start:'top top', end:'bottom top', scrub:true}});
+gsap.to('.hero-in', {y:-80, opacity:0, ease:'none', scrollTrigger:{trigger:'#hero', start:'40% top', end:'bottom top', scrub:true}});
+
+// ticker, speed reacts to scroll
+const row = $('#ticker'); row.innerHTML += row.innerHTML;
+const tick = gsap.to(row, {xPercent:-50, duration:28, ease:'none', repeat:-1});
+ScrollTrigger.create({onUpdate: s => { const v = Math.min(Math.abs(s.getVelocity())/500, 5); gsap.to(tick, {timeScale: (s.direction<0?-1:1)*(1+v), duration:.3, overwrite:true}); gsap.to(tick,{timeScale:1,duration:1.2,delay:.3}); }});
+
+// polish pin
+ScrollTrigger.create({trigger:'#polish', start:'top top', end:() => '+=' + innerHeight*1.6, pin:true, scrub:true, anticipatePin:1,
+  onUpdate: s => wipeTo(s.progress)});
+gsap.from('.polish-copy > *', {y:40, opacity:0, stagger:.1, duration:.8, ease:'power3.out', scrollTrigger:{trigger:'#polish', start:'top 60%'}});
+
+// heading rise
+$$('.h2').filter(h=>!h.closest('#polish,#final')).forEach(h => gsap.from(h, {y:50, opacity:0, duration:1, ease:'power3.out', scrollTrigger:{trigger:h, start:'top 88%'}}));
+
+// services
+$$('.sv').forEach((s,i) => {
+  gsap.from(s, {y:60, opacity:0, duration:.9, ease:'power3.out', delay:(i%3)*.08, scrollTrigger:{trigger:s, start:'top 92%'}});
+  gsap.fromTo(s.querySelector('.sv-photo img'), {yPercent:-12}, {yPercent:0, ease:'none', scrollTrigger:{trigger:s, start:'top bottom', end:'bottom top', scrub:true}});
+});
+gsap.to('.chip', {opacity:1, y:0, stagger:.07, duration:.5, ease:'back.out(2)', scrollTrigger:{trigger:'#extras', start:'top 90%'}});
+
+// gallery
+const mm = gsap.matchMedia();
+mm.add('(max-width: 899px)', () => {
+  $$('#gGrid .g-item').forEach(f => {
+    gsap.to(f, {clipPath:'inset(0% 0 0% 0 round 16px)', ease:'power2.out', scrollTrigger:{trigger:f, start:'top 95%', end:'top 55%', scrub:true, onLeave:()=>f.classList.add('shine')}});
+    gsap.to(f.querySelector('img'), {scale:1, ease:'none', scrollTrigger:{trigger:f, start:'top bottom', end:'bottom 40%', scrub:true}});
+  });
+});
+mm.add('(min-width: 900px)', () => {
+  $$('#gCols .g-col').forEach(c => gsap.fromTo(c, {y:0}, {y:+c.dataset.speed*-1.5, ease:'none', scrollTrigger:{trigger:'#gCols', start:'top bottom', end:'bottom top', scrub:true}}));
+  $$('#gCols .g-item').forEach(f => {
+    gsap.from(f, {opacity:0, y:80, duration:1, ease:'power3.out', scrollTrigger:{trigger:f, start:'top 92%', onEnter:()=>setTimeout(()=>f.classList.add('shine'),500)}});
+  });
+});
+
+// reviews
+ScrollTrigger.create({trigger:'#revStars', start:'top 85%', onEnter:()=>$('#revStars').classList.add('on')});
+ScrollTrigger.create({trigger:'#quote', start:'top 80%', end:'bottom 45%', scrub:true, onUpdate:s=>{ const w=$$('#quote .w'); const n=Math.round(s.progress*w.length); w.forEach((x,i)=>x.classList.toggle('lit', i<n)); }});
+gsap.from('.rc', {y:50, opacity:0, stagger:.1, duration:.8, ease:'power3.out', scrollTrigger:{trigger:'.r-cards', start:'top 85%'}});
+
+// prices
+gsap.from('.pc', {y:70, opacity:0, stagger:.12, duration:.9, ease:'power3.out', scrollTrigger:{trigger:'.p-grid', start:'top 85%'}});
+
+// final words
+gsap.from('#final .h2, #final p, #final .callpill, #final .tel', {y:40, opacity:0, stagger:.1, duration:.9, ease:'power3.out', scrollTrigger:{trigger:'#final', start:'top 75%'}});
+
+addEventListener('load', () => ScrollTrigger.refresh());
+})();
+</script>
+</body>
+</html>
