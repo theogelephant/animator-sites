@@ -227,13 +227,13 @@ footer img{height:34px;width:auto}
 .road{position:fixed;z-index:45;right:10px;top:96px;bottom:110px;width:2px;pointer-events:none;background:repeating-linear-gradient(to bottom,rgba(255,255,255,.22) 0 8px,transparent 8px 16px);opacity:0;transition:opacity .5s}
 .road.on{opacity:1}
 .road .fill{position:absolute;left:0;top:0;width:100%;height:0;background:linear-gradient(var(--gold),var(--gold2));box-shadow:0 0 8px rgba(241,216,124,.6)}
-.car{position:absolute;left:50%;top:0;width:16px;height:30px;margin-left:-8px;will-change:transform}
-.car svg{width:100%;height:100%;display:block;transform:rotate(180deg);overflow:visible;filter:drop-shadow(0 3px 4px rgba(0,0,0,.6))}
-.car .beam{position:absolute;left:50%;top:100%;width:22px;height:26px;margin-left:-11px;background:radial-gradient(ellipse at 50% 0%,rgba(255,240,190,.55),transparent 70%);opacity:.9}
+.car{position:absolute;left:50%;top:0;width:19px;height:39px;margin-left:-9.5px;will-change:transform}
+.car svg{width:100%;height:100%;display:block;transform:rotate(180deg);overflow:visible;filter:drop-shadow(0 6px 6px rgba(0,0,0,.55))}
+.car .beam{position:absolute;left:50%;top:96%;width:34px;height:44px;margin-left:-17px;background:radial-gradient(ellipse at 50% 0%,rgba(255,244,205,.5),rgba(255,244,205,.12) 45%,transparent 72%);opacity:.9;filter:blur(1px)}
 .car .spark{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:2px solid var(--gold2);opacity:0;transform:scale(.3)}
 .road.done .spark{animation:park 1.2s ease-out}
 @keyframes park{0%{opacity:1;transform:scale(.3)}100%{opacity:0;transform:scale(1.6)}}
-@media (min-width:900px){.road{right:26px;top:110px;bottom:120px}.car{width:24px;height:44px;margin-left:-12px}.car .beam{width:34px;height:40px;margin-left:-17px}}
+@media (min-width:900px){.road{right:30px;top:110px;bottom:120px}.car{width:32px;height:66px;margin-left:-16px}.car .beam{width:48px;height:64px;margin-left:-24px}}
 @media (prefers-reduced-motion:reduce){.road{display:none}}
 
 /* video intro */
@@ -419,12 +419,52 @@ html.intro-on body{overflow:hidden}
 
 <div class="road" id="road" aria-hidden="true"><div class="fill" id="roadFill"></div>
   <div class="car" id="car"><span class="beam"></span><span class="spark"></span>
-    <svg viewBox="0 0 24 44"><rect x="2" y="2" width="20" height="40" rx="7" fill="#d4b24c"/><rect x="2" y="2" width="20" height="40" rx="7" fill="url(#cg)"/>
-      <path d="M5 27h14l-1.6 7.5H6.6z" fill="#141416"/><path d="M5.5 15.5h13l-1.4-6H6.9z" fill="#141416"/>
-      <rect x="4.5" y="16.5" width="15" height="9.5" rx="2" fill="#c09a33"/><image href="img/logo.png" x="5" y="37" width="14" height="4.8" transform="rotate(180 12 39.4)"/>
-      <rect x="3.5" y="38.5" width="4" height="2.2" rx="1" fill="#e0262f"/><rect x="16.5" y="38.5" width="4" height="2.2" rx="1" fill="#e0262f"/>
-      <rect x="3.5" y="3.2" width="4" height="2" rx="1" fill="#fff6d6"/><rect x="16.5" y="3.2" width="4" height="2" rx="1" fill="#fff6d6"/>
-      <defs><linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient></defs>
+    <svg viewBox="0 0 60 124" aria-hidden="true">
+      <defs>
+        <linearGradient id="rb" x1="0" x2="1"><stop offset="0" stop-color="#0c0c0e"/><stop offset=".18" stop-color="#2b2b30"/><stop offset=".42" stop-color="#4a4a52"/><stop offset=".5" stop-color="#5a5a62"/><stop offset=".58" stop-color="#46464e"/><stop offset=".82" stop-color="#24242a"/><stop offset="1" stop-color="#09090b"/></linearGradient>
+        <linearGradient id="rbv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient>
+        <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4250"/><stop offset=".45" stop-color="#0d1016"/><stop offset=".55" stop-color="#1c2230"/><stop offset="1" stop-color="#05070a"/></linearGradient>
+        <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        <radialGradient id="shadow" cx=".5" cy=".5" r=".5"><stop offset=".6" stop-color="#000" stop-opacity=".7"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+        <radialGradient id="tail" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff6a6a"/><stop offset=".5" stop-color="#e0262f"/><stop offset="1" stop-color="#e0262f" stop-opacity="0"/></radialGradient>
+        <clipPath id="bodyClip"><path d="M30 3C19 3 12.5 6 11 14L9.2 30C8.6 36 8 42 8.4 50L7.6 74C7 88 7.6 102 9 110C10.4 118 16 121.5 30 121.5C44 121.5 49.6 118 51 110C52.4 102 53 88 52.4 74L51.6 50C52 42 51.4 36 50.8 30L49 14C47.5 6 41 3 30 3Z"/></clipPath>
+      </defs>
+      <ellipse cx="30" cy="63" rx="30" ry="62" fill="url(#shadow)"/>
+      <!-- tires peeking out -->
+      <rect x="4.6" y="20" width="6" height="17" rx="2.4" fill="#050506"/><rect x="49.4" y="20" width="6" height="17" rx="2.4" fill="#050506"/>
+      <rect x="4" y="84" width="6.6" height="19" rx="2.6" fill="#050506"/><rect x="49.4" y="84" width="6.6" height="19" rx="2.6" fill="#050506"/>
+      <!-- body -->
+      <path d="M30 3C19 3 12.5 6 11 14L9.2 30C8.6 36 8 42 8.4 50L7.6 74C7 88 7.6 102 9 110C10.4 118 16 121.5 30 121.5C44 121.5 49.6 118 51 110C52.4 102 53 88 52.4 74L51.6 50C52 42 51.4 36 50.8 30L49 14C47.5 6 41 3 30 3Z" fill="url(#rb)"/>
+      <g clip-path="url(#bodyClip)">
+        <rect width="60" height="124" fill="url(#rbv)"/>
+        <!-- fender bulges -->
+        <ellipse cx="9" cy="29" rx="5" ry="14" fill="#000" opacity=".35"/><ellipse cx="51" cy="29" rx="5" ry="14" fill="#000" opacity=".35"/>
+        <ellipse cx="8.5" cy="94" rx="6" ry="17" fill="#000" opacity=".35"/><ellipse cx="51.5" cy="94" rx="6" ry="17" fill="#000" opacity=".35"/>
+        <!-- hood creases -->
+        <path d="M21 8 C20 16 20.5 26 22 36" stroke="#6a6a72" stroke-width=".6" fill="none" opacity=".6"/><path d="M39 8 C40 16 39.5 26 38 36" stroke="#6a6a72" stroke-width=".6" fill="none" opacity=".6"/>
+        <!-- specular streak -->
+        <rect x="24" y="-6" width="8" height="136" fill="url(#sh)" opacity=".35" transform="rotate(-6 30 62)"/>
+      </g>
+      <!-- windshield -->
+      <path d="M15.5 40C19 36.2 41 36.2 44.5 40L42 55C36 53.6 24 53.6 18 55Z" fill="url(#gl)"/>
+      <path d="M19 41.5C24 39.5 31 39.3 36 40.2L22 52.5C21 53 19.5 53.4 18.6 53.8Z" fill="#fff" opacity=".1"/>
+      <!-- roof -->
+      <path d="M18 55C24 53.6 36 53.6 42 55L42.6 78C36 79.4 24 79.4 17.4 78Z" fill="#1d1d22"/>
+      <path d="M18 55C24 53.6 36 53.6 42 55L42.6 78C36 79.4 24 79.4 17.4 78Z" fill="url(#rb)" opacity=".55"/>
+      <image href="img/logo.png" x="18.5" y="61.2" width="23" height="7.86" opacity=".95"/>
+      <!-- side windows -->
+      <path d="M15.8 42L17.6 55L17 77L14.8 74.5L14 56Z" fill="url(#gl)" opacity=".9"/><path d="M44.2 42L42.4 55L43 77L45.2 74.5L46 56Z" fill="url(#gl)" opacity=".9"/>
+      <!-- rear glass -->
+      <path d="M17.4 78C24 79.4 36 79.4 42.6 78L41 90C35 91.3 25 91.3 19 90Z" fill="url(#gl)"/>
+      <!-- mirrors -->
+      <path d="M12.6 41L6.8 43.2C6 43.6 6.2 45.4 7.2 45.6L13.2 45Z" fill="#141417"/><path d="M47.4 41L53.2 43.2C54 43.6 53.8 45.4 52.8 45.6L46.8 45Z" fill="#141417"/>
+      <!-- spoiler -->
+      <path d="M12 111.5H48L47 115.5H13Z" fill="#0a0a0c"/><path d="M13 112H47" stroke="#4a4a52" stroke-width=".5"/>
+      <!-- headlights -->
+      <path d="M13.6 9.6C15.6 7.4 19 6.4 22.6 6.2L21.6 9.2C19 9.6 16.4 10.4 14.2 11.6Z" fill="#fff8e0"/><path d="M46.4 9.6C44.4 7.4 41 6.4 37.4 6.2L38.4 9.2C41 9.6 43.6 10.4 45.8 11.6Z" fill="#fff8e0"/>
+      <!-- tail lights -->
+      <path d="M11.6 116.6C16 118.6 22 119.4 27 119.6V121C21 120.8 15 119.8 11 117.8Z" fill="#ff2a33"/><path d="M48.4 116.6C44 118.6 38 119.4 33 119.6V121C39 120.8 45 119.8 49 117.8Z" fill="#ff2a33"/>
+      <ellipse cx="18" cy="120" rx="9" ry="3.5" fill="url(#tail)" opacity=".6"/><ellipse cx="42" cy="120" rx="9" ry="3.5" fill="url(#tail)" opacity=".6"/>
     </svg></div></div>
 <div class="callbar" id="callbar">
   <div class="mini"><b>5.0 ★ Google</b><span data-en="Mobile detailing" data-es="Detallado móvil">Mobile detailing</span></div>
