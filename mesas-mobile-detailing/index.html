@@ -599,7 +599,8 @@ gsap.ticker.add(t => lenis.raf(t*1000)); gsap.ticker.lagSmoothing(0);
   v.poster = desk ? 'video/intro-desk.jpg' : 'video/intro-phone.jpg';
   v.src = desk ? 'video/intro-desk.mp4' : 'video/intro-phone.mp4';
   // smoke fills the frame at about 3.3s; start clearing then, about 1s of smoke total
-  v.addEventListener('timeupdate', () => { if (v.currentTime >= 3.35) reveal(.9); });
+  const at = desk ? 2.95 : 3.35;
+  v.addEventListener('timeupdate', () => { if (v.currentTime >= at) reveal(.9); });
   v.addEventListener('ended', () => reveal(.6));
   v.addEventListener('error', () => reveal(.4));
   const p = v.play(); if (p && p.catch) p.catch(() => reveal(.4));
