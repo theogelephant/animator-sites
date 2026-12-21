@@ -3,253 +3,323 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Ember &amp; Oak — Miami Steakhouse | Brickell</title>
-<meta name="description" content="Ember & Oak is a Miami steakhouse in Brickell. Dry-aged cuts over oak fire, a menu you can pre-order from, and a grill that stays on until midnight.">
-<meta name="theme-color" content="#17100b">
+<title>Ember &amp; Oak — The Art of Fire | Brickell Steakhouse, Miami</title>
+<meta name="description" content="Ember & Oak — The Art of Fire. An exclusive oak-fired steakhouse in Brickell, Miami. Dry-aged cuts, a menu you can pre-order from, and a grill that stays on until midnight.">
+<meta name="theme-color" content="#080808">
 <link rel="canonical" href="https://theogelephant.github.io/animator-sites/steakhouse-olio-style/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ember & Oak — Miami Steakhouse">
-<meta property="og:description" content="Cut thick. Seared over oak. You call the rest. Book a table in Brickell.">
+<meta property="og:title" content="Ember & Oak — The Art of Fire">
+<meta property="og:description" content="Cut thick. Seared over oak. You call the rest. A cinematic steakhouse in Brickell, Miami.">
 <meta property="og:url" content="https://theogelephant.github.io/animator-sites/steakhouse-olio-style/">
 <meta property="og:image" content="https://images.pexels.com/photos/7741852/pexels-photo-7741852.jpeg?auto=compress&cs=tinysrgb&w=1200">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317100b'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23e8a33d' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080808'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23D97736' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Playfair+Display:ital,wght@1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant","name":"Ember & Oak","servesCuisine":"Steakhouse","telephone":"+1-305-555-0100","address":{"@type":"PostalAddress","streetAddress":"1420 Brickell Ave","addressLocality":"Miami","addressRegion":"FL","postalCode":"33131","addressCountry":"US"},"openingHours":"Tu-Su 12:00-24:00","priceRange":"$$"}
 </script>
 <style>
 :root{
-  --sky:#f7f1e3; --sky-ink:#221a11; --gold:#e8a33d; --gold-deep:#b97a1e;
-  --night:#17100b; --night-2:#241610; --cream:#f7f1e3; --cream-dim:#cfc4ae;
-  --line:rgba(34,26,17,.16); --line-light:rgba(247,241,227,.16);
-  --head:'Archivo',sans-serif; --serif:'Playfair Display',serif; --body:'Inter',sans-serif;
+  --bg0:#080808; --coal:#111110; --coal2:#17140f; --panel:#1d1913;
+  --ivory:#f2ead8; --ivory-dim:rgba(242,234,216,.64); --ivory-faint:rgba(242,234,216,.42);
+  --ember:#D97736; --ember-soft:#eda15f; --bronze:#a97c50; --silver:#c9c4bb;
+  --line:rgba(242,234,216,.14); --line-soft:rgba(242,234,216,.08);
+  --serif:'Playfair Display',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
 html,body{overflow-x:clip}
-body{font-family:var(--body);background:var(--sky);color:var(--sky-ink);transition:background-color .25s linear,color .25s linear;-webkit-font-smoothing:antialiased}
+body{font-family:var(--sans);background:#2b2016;color:var(--ivory);-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
 .wrap{width:min(1240px,100% - 40px);margin-inline:auto}
-.sample-banner{background:#17100b;color:#f7f1e3;text-align:center;font-size:12.5px;letter-spacing:.04em;padding:8px 12px;position:relative;z-index:60}
-.sample-banner b{color:var(--gold);font-weight:600}
+::selection{background:var(--ember);color:#140b04}
+
+/* ---------- sample banner ---------- */
+.sample-banner{background:#000;color:var(--ivory-dim);text-align:center;font:500 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;position:relative;z-index:60;border-bottom:1px solid var(--line-soft)}
+.sample-banner b{color:var(--ember);font-weight:500}
 
 /* ---------- header ---------- */
-header.site{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--sky) 88%,transparent);backdrop-filter:blur(10px);transition:background-color .25s linear;border-bottom:1px solid var(--line)}
-.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.logo{font-family:var(--head);font-weight:900;font-size:24px;letter-spacing:.01em;text-decoration:none;line-height:1}
-.logo span{color:var(--gold-deep)}
-.clockchip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:5px 11px;margin-left:12px;vertical-align:middle;white-space:nowrap}
-.clockchip .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(232,163,61,.25)}
-nav.main{display:flex;gap:26px;font-size:14.5px;font-weight:500}
-nav.main a{text-decoration:none;opacity:.85}
-nav.main a:hover{opacity:1}
+header.site{position:sticky;top:0;z-index:50;background:rgba(10,9,8,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-soft)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0}
+.logo{text-decoration:none;line-height:1;display:block}
+.logo .l-name{font:600 23px var(--serif);letter-spacing:.04em;color:var(--ivory)}
+.logo .l-name span{color:var(--ember)}
+.logo .l-tag{display:block;font:500 8.5px var(--mono);letter-spacing:.42em;color:var(--bronze);margin-top:4px;text-transform:uppercase}
+.clockchip{display:inline-flex;align-items:center;gap:7px;font:500 12px var(--mono);border:1px solid var(--line);border-radius:99px;padding:5px 11px;margin-left:14px;vertical-align:middle;white-space:nowrap;color:var(--ivory-dim)}
+.clockchip .dot{width:7px;height:7px;border-radius:50%;background:var(--ember);box-shadow:0 0 8px rgba(217,119,54,.8);animation:dotPulse 2.6s ease-in-out infinite}
+@keyframes dotPulse{0%,100%{opacity:1}50%{opacity:.35}}
+nav.main{display:flex;gap:28px;font-size:14px;font-weight:500}
+nav.main a{text-decoration:none;color:var(--ivory-dim);position:relative;padding:4px 0;transition:color .25s}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--ember);transform:scaleX(0);transform-origin:right;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+nav.main a:hover{color:var(--ivory)}
+nav.main a:hover::after{transform:scaleX(1);transform-origin:left}
 .hd-right{display:flex;align-items:center;gap:10px}
-.langbtn{font:600 12.5px var(--body);border:1px solid var(--line);background:transparent;color:inherit;border-radius:99px;padding:7px 12px;cursor:pointer}
-.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px var(--body);text-decoration:none;border-radius:99px;padding:13px 24px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .2s;white-space:nowrap}
-.btn:active{transform:scale(.97)}
-.btn-dark{background:#17100b;color:#f7f1e3}
-.btn-gold{background:var(--gold);color:#241505}
-.btn-ghost{border-color:currentColor;background:transparent}
-.btn:focus-visible,.langbtn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold-deep);outline-offset:2px}
+.langbtn{font:600 12px var(--sans);border:1px solid var(--line);background:transparent;color:var(--ivory);border-radius:99px;padding:7px 12px;cursor:pointer;transition:border-color .2s}
+.langbtn:hover{border-color:var(--ember)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 14.5px var(--sans);text-decoration:none;border-radius:99px;padding:13px 24px;border:1px solid transparent;cursor:pointer;transition:transform .18s cubic-bezier(.22,1.4,.36,1),background .2s,border-color .2s;white-space:nowrap}
+.btn:active{transform:scale(.965)}
+.btn-ember{background:var(--ember);color:#180d03}
+.btn-ember:hover{background:var(--ember-soft)}
+.btn-ghost{border-color:var(--line);background:transparent;color:var(--ivory)}
+.btn-ghost:hover{border-color:var(--ember);color:var(--ember-soft)}
+.btn:focus-visible,.langbtn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
 
-/* ---------- the show (static fallback = stacked sections) ---------- */
-.beat-a{padding:56px 0 0}
-.eyebrow{font:600 12px var(--body);letter-spacing:.22em;text-transform:uppercase;opacity:.65;display:flex;align-items:center;gap:10px}
-.eyebrow::before{content:"";width:26px;height:1px;background:currentColor}
-h1,h2{font-family:var(--head);font-weight:900;line-height:.98;letter-spacing:-.015em}
-h1{font-size:clamp(46px,8.5vw,104px);margin:18px 0 8px}
-h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:500;letter-spacing:0}
-.hero-sub{font-size:clamp(16px,2vw,19px);max-width:52ch;opacity:.78;margin:14px 0 26px}
+/* ---------- shared type ---------- */
+.eyebrow{font:500 11.5px var(--mono);letter-spacing:.3em;text-transform:uppercase;color:var(--ember);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:30px;height:1px;background:var(--ember)}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.04;letter-spacing:.005em}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--ember-soft)}
+.mono{font-family:var(--mono)}
+
+/* ---------- the show (static fallback = stacked scenes) ---------- */
+.beat-a{padding:64px 0 0}
+h1{font-size:clamp(46px,7.6vw,98px);margin:20px 0 10px}
+.hero-sub{font-size:clamp(15.5px,1.9vw,18.5px);max-width:50ch;color:var(--ivory-dim);margin:16px 0 28px;line-height:1.6}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.hero-photo{margin-top:44px;border-radius:22px;overflow:hidden;position:relative}
+.scrolldown{display:flex;align-items:center;gap:10px;margin-top:38px;font:500 10.5px var(--mono);letter-spacing:.34em;text-transform:uppercase;color:var(--ivory-faint)}
+.scrolldown i{display:block;width:1px;height:44px;background:linear-gradient(var(--ember),transparent);animation:drip 2.2s ease-in-out infinite;transform-origin:top}
+@keyframes drip{0%{transform:scaleY(.2);opacity:.4}55%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:.25}}
+.hero-photo{margin-top:46px;border-radius:20px;overflow:hidden;position:relative}
 .hero-photo img{width:100%;height:clamp(300px,52vw,560px);object-fit:cover}
-.hero-photo figcaption{position:absolute;left:16px;bottom:16px;background:rgba(23,16,11,.72);color:#f7f1e3;backdrop-filter:blur(6px);padding:9px 14px;border-radius:12px;font-size:13.5px}
-.hero-photo figcaption b{color:var(--gold)}
+.hero-photo figcaption{position:absolute;left:16px;bottom:16px;background:rgba(8,8,8,.78);color:var(--ivory);padding:10px 15px;border-radius:10px;font-size:13.5px;border:1px solid var(--line-soft)}
+.hero-photo figcaption b{color:var(--ember-soft);font-weight:600}
 
-/* ---------- spotlight beat ---------- */
+/* spotlight beat */
 .beat-b{padding:96px 0 10px}
-.beat-b h2{font-size:clamp(40px,6vw,76px);margin:14px 0 10px}
-.beat-b .meta{font:600 17px var(--body);margin-bottom:12px}
-.beat-b .meta b{color:var(--gold-deep)}
-.beat-b p{opacity:.78;max-width:44ch;margin-bottom:24px;font-size:16.5px;line-height:1.55}
-.spot-photo{border-radius:22px;overflow:hidden}
-.spot-photo img{width:100%;height:clamp(320px,44vw,520px);object-fit:cover}
-.addbtn{display:inline-flex;align-items:center;gap:10px;background:#17100b;color:#f7f1e3;border:none;border-radius:99px;padding:13px 22px;font:600 15px var(--body);cursor:pointer}
-.addbtn .plus{width:24px;height:24px;border-radius:50%;background:var(--gold);color:#241505;display:grid;place-items:center;font-size:17px;line-height:1}
-.addbtn.added{background:#3d6420}
+.beat-b h2{font-size:clamp(42px,6vw,78px);margin:14px 0 12px}
+.beat-b .meta{font:500 15px var(--mono);letter-spacing:.12em;color:var(--silver);margin-bottom:14px}
+.beat-b .meta b{color:var(--ember-soft);font-weight:500}
+.beat-b p{color:var(--ivory-dim);max-width:44ch;margin-bottom:26px;font-size:16.5px;line-height:1.6}
+.spot-photo{border-radius:20px;overflow:hidden;position:relative}
+.spot-photo img{width:100%;height:clamp(320px,44vw,520px);object-fit:cover;transition:transform .8s ease}
+.spot-photo{transition:box-shadow .5s ease}
+.spot-photo.lit{box-shadow:0 26px 70px rgba(217,119,54,.30)}
+.spot-photo.lit img{transform:scale(1.05)}
+.addbtn{display:inline-flex;align-items:center;gap:10px;background:var(--ember);color:#180d03;border:none;border-radius:99px;padding:13px 22px;font:600 15px var(--sans);cursor:pointer;transition:transform .18s cubic-bezier(.22,1.4,.36,1),background .2s}
+.addbtn:active{transform:scale(.96)}
+.addbtn .plus{width:24px;height:24px;border-radius:50%;background:#180d03;color:var(--ember-soft);display:grid;place-items:center;font-size:17px;line-height:1}
+.addbtn.added{background:#3f6123;color:#eef7e0}
+.addbtn.added .plus{background:#eef7e0;color:#3f6123}
+/* steam wisps over the signature plate */
+.steam{position:absolute;left:50%;top:6%;width:90px;height:150px;pointer-events:none;opacity:0;z-index:3}
+.steam i{position:absolute;bottom:0;width:26px;height:64px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,250,240,.5),rgba(255,250,240,0));filter:blur(7px);animation:steamUp 3.6s ease-in-out infinite}
+.steam i:nth-child(1){left:8px;animation-delay:0s}
+.steam i:nth-child(2){left:34px;animation-delay:1.2s;height:80px}
+.steam i:nth-child(3){left:58px;animation-delay:2.3s}
+@keyframes steamUp{0%{transform:translateY(14px) scale(.7);opacity:0}35%{opacity:.55}100%{transform:translateY(-56px) translateX(10px) scale(1.25);opacity:0}}
+html.showon .show-stage.ph-b .steam,html.showon .show-stage.ph-c .steam{opacity:1}
+html:not(.showon) .steam{opacity:1}
 
-/* ---------- transition band ---------- */
-.band{margin-top:96px;position:relative;border-radius:0;overflow:hidden}
+/* transition band (candles) */
+.band{margin-top:96px;position:relative;overflow:hidden}
 .band img{width:100%;height:clamp(340px,56vh,520px);object-fit:cover}
-.band .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,9,5,.66),rgba(15,9,5,.12) 60%)}
-.band .band-in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;color:#f7f1e3}
+.band .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,4,3,.72),rgba(5,4,3,.14) 62%)}
+.band .band-in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;color:var(--ivory)}
 .band h2{font-size:clamp(38px,5.6vw,68px);max-width:12ch}
-.band p{margin-top:12px;opacity:.85;max-width:40ch;font-size:16.5px}
+.band p{margin-top:12px;color:var(--ivory-dim);max-width:40ch;font-size:16.5px;line-height:1.6}
 
 /* ---------- menu ---------- */
-.menu-sec{background:var(--night);color:var(--cream);margin-top:0;padding:88px 0 110px;border-radius:28px 28px 0 0}
-.menu-sec h2{font-size:clamp(40px,6vw,72px);margin:12px 0 6px}
-.menu-sec .lede{opacity:.75;font-size:16.5px}
-.example-note{font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;opacity:.55;margin-top:10px}
-.tabs{display:flex;gap:8px;margin:34px 0 8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.menu-sec{background:var(--bg0);padding:96px 0 110px;border-radius:28px 28px 0 0;position:relative;z-index:2}
+.menu-sec h2{font-size:clamp(42px,6vw,74px);margin:14px 0 8px}
+.menu-sec .lede{color:var(--ivory-dim);font-size:16.5px}
+.example-note{font:500 11px var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--ivory-faint);margin-top:12px}
+.tabs{display:flex;gap:8px;margin:36px 0 10px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tab{flex:0 0 auto;font:600 14.5px var(--body);color:var(--cream);background:transparent;border:1px solid var(--line-light);border-radius:99px;padding:10px 18px;cursor:pointer}
-.tab[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:#241505}
-.dish{display:flex;align-items:center;gap:16px;padding:16px 4px;border-bottom:1px solid var(--line-light)}
-.dish img{width:58px;height:58px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.tab{flex:0 0 auto;font:600 14px var(--sans);color:var(--ivory-dim);background:transparent;border:1px solid var(--line);border-radius:99px;padding:10px 18px;cursor:pointer;transition:all .2s}
+.tab:hover{color:var(--ivory);border-color:var(--bronze)}
+.tab[aria-selected="true"]{background:var(--ember);border-color:var(--ember);color:#180d03}
+.dish{display:flex;align-items:center;gap:18px;padding:18px 4px;border-bottom:1px solid var(--line-soft);position:relative}
+.dish img.thumb{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:0 0 auto;transition:transform .45s ease;cursor:pointer}
+.dish:hover img.thumb{transform:scale(1.1)}
 .dish .d-main{flex:1;min-width:0}
-.dish .d-name{font:700 17.5px var(--head);letter-spacing:.01em}
-.dish .d-desc{font-size:13.5px;opacity:.62;margin-top:2px}
-.dish .d-price{font:700 16.5px var(--body);white-space:nowrap}
-.dish .d-price small{display:block;text-align:right;font-weight:500;font-size:12px;opacity:.55}
-.plusbtn{width:42px;height:42px;flex:0 0 auto;border-radius:50%;border:1px solid var(--line-light);background:transparent;color:var(--gold);font-size:22px;cursor:pointer;display:grid;place-items:center;transition:background .15s,transform .1s}
+.dish .d-name{font:600 20px var(--serif);letter-spacing:.01em;cursor:pointer;display:inline-block}
+.dish .d-name:hover{color:var(--ember-soft)}
+.dish .d-desc{font-size:13.5px;color:var(--ivory-dim);margin-top:3px;line-height:1.45}
+.dish .d-acts{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.dish .d-price{font:500 16px var(--mono);white-space:nowrap;text-align:right}
+.dish .d-price small{display:block;font-size:11px;color:var(--ivory-faint);margin-top:3px;letter-spacing:.06em}
+.detbtn{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;background:none;border:1px solid var(--line);color:var(--silver);border-radius:99px;padding:8px 12px;cursor:pointer;transition:all .2s;white-space:nowrap}
+.detbtn:hover{border-color:var(--ember);color:var(--ember-soft)}
+.plusbtn{width:44px;height:44px;flex:0 0 auto;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ember-soft);font-size:22px;cursor:pointer;display:grid;place-items:center;transition:background .15s,transform .15s}
+.plusbtn:hover{transform:scale(1.1);border-color:var(--ember)}
 .plusbtn:active{transform:scale(.92)}
-.plusbtn.in{background:var(--gold);color:#241505;border-color:var(--gold)}
+.plusbtn.in{background:var(--ember);color:#180d03;border-color:var(--ember)}
+.dish::after{content:"";position:absolute;left:4px;right:4px;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--ember),rgba(217,119,54,0));transform:scaleX(0);transform-origin:left;transition:transform .45s ease}
+.dish.lit::after{transform:scaleX(1)}
+.dish img.pop{animation:thumbPop .38s ease}
+@keyframes thumbPop{35%{transform:scale(1.22)}}
+/* dishes are SET DOWN: drop + breath of rotation + overshoot settle */
+html.anim .dish.rv{transform:translateY(30px) rotate(-1.3deg);transition:opacity .55s ease,transform .6s cubic-bezier(.22,1.18,.36,1)}
+html.anim .dish.rv.in{transform:none}
+/* floating circular dish photo following the rows (desktop) */
+.menu-disc{display:none}
+@media (min-width:901px){
+  .menu-wrap{position:relative}
+  .menu-disc{display:block;position:absolute;right:1%;top:0;width:196px;height:196px;border-radius:50%;overflow:hidden;opacity:0;transform:scale(.5);transition:transform .55s cubic-bezier(.22,1.2,.36,1),opacity .35s ease;pointer-events:none;z-index:6;box-shadow:0 26px 60px rgba(0,0,0,.6);border:2px solid rgba(217,119,54,.55)}
+  .menu-disc.show{opacity:1}
+  .menu-disc img{width:100%;height:100%;object-fit:cover}
+}
+
+/* ---------- dish detail sheet ---------- */
+.sheet-back{position:fixed;inset:0;background:rgba(4,3,2,.66);z-index:80;opacity:0;pointer-events:none;transition:opacity .3s ease}
+.sheet-back.open{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:81;left:50%;bottom:0;transform:translate(-50%,105%);width:min(680px,100%);max-height:88vh;max-height:88svh;overflow:auto;background:var(--coal2);color:var(--ivory);border:1px solid var(--line);border-bottom:none;border-radius:22px 22px 0 0;transition:transform .5s cubic-bezier(.22,1.12,.36,1);box-shadow:0 -30px 80px rgba(0,0,0,.6)}
+.sheet.open{transform:translate(-50%,0)}
+@media (min-width:760px){ .sheet{bottom:auto;top:50%;transform:translate(-50%,-46%);opacity:0;pointer-events:none;border-bottom:1px solid var(--line);border-radius:22px;transition:transform .45s cubic-bezier(.22,1.12,.36,1),opacity .3s} .sheet.open{transform:translate(-50%,-50%);opacity:1;pointer-events:auto} }
+.sheet figure{position:relative}
+.sheet figure img{width:100%;height:250px;object-fit:cover}
+.sheet .s-close{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(8,8,8,.72);color:var(--ivory);font-size:19px;cursor:pointer;display:grid;place-items:center}
+.sheet .s-in{padding:24px 26px 28px}
+.sheet h3{font:600 30px var(--serif);line-height:1.1}
+.sheet .s-price{font:500 16px var(--mono);color:var(--ember-soft);margin-top:6px}
+.sheet .s-desc{color:var(--ivory-dim);line-height:1.6;margin-top:12px;font-size:15.5px}
+.sheet .s-lab{font:500 10.5px var(--mono);letter-spacing:.26em;text-transform:uppercase;color:var(--bronze);margin:22px 0 10px}
+.sheet .s-facts{font-size:14px;color:var(--ivory-dim);line-height:1.55}
+.sheet .s-facts b{color:var(--silver);font-weight:600}
+.pchips{display:flex;gap:8px;flex-wrap:wrap}
+.pchip{font:500 13px var(--mono);border:1px solid var(--line);background:transparent;color:var(--ivory-dim);border-radius:99px;padding:9px 14px;cursor:pointer;transition:all .18s}
+.pchip:hover{border-color:var(--bronze);color:var(--ivory)}
+.pchip[aria-pressed="true"]{background:var(--ember);border-color:var(--ember);color:#180d03}
+.sheet .s-row{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:26px;flex-wrap:wrap}
+.qty{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);border-radius:99px;padding:4px}
+.qty button{width:38px;height:38px;border-radius:50%;border:none;background:transparent;color:var(--ember-soft);font-size:20px;cursor:pointer;display:grid;place-items:center}
+.qty button:active{transform:scale(.9)}
+.qty output{font:500 16px var(--mono);min-width:34px;text-align:center}
+.sheet .s-add{flex:1;justify-content:center;min-width:210px}
 
 /* ---------- order tray ---------- */
-.tray{position:fixed;right:18px;bottom:96px;z-index:55;width:min(348px,calc(100vw - 36px));background:#fffdf7;color:#241a10;border-radius:18px;box-shadow:0 22px 50px rgba(10,5,2,.4);padding:16px 18px;transform:translateY(16px);opacity:0;pointer-events:none;transition:.25s ease}
+.tray{position:fixed;right:18px;bottom:96px;z-index:55;width:min(360px,calc(100vw - 36px));background:#14110d;color:var(--ivory);border:1px solid var(--line);border-radius:18px;box-shadow:0 22px 50px rgba(0,0,0,.55);padding:17px 19px;transform:translateY(16px);opacity:0;pointer-events:none;transition:.25s ease}
 .tray.show{transform:none;opacity:1;pointer-events:auto}
-.tray h3{font:800 16px var(--head);display:flex;justify-content:space-between;align-items:baseline}
-.tray h3 span{font:700 18px var(--body);color:var(--gold-deep)}
-.tray ul{list-style:none;margin:10px 0;max-height:168px;overflow:auto}
-.tray li{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;padding:5px 0;border-bottom:1px dashed rgba(36,26,16,.14)}
-.tray li button{background:none;border:none;color:#b03a1e;font-size:16px;cursor:pointer;padding:2px 6px}
-.tray .t-note{font-size:12px;opacity:.6;margin-top:8px}
-.tray .t-book{display:block;text-align:center;margin-top:10px;background:#17100b;color:#f7f1e3;text-decoration:none;font-weight:600;border-radius:99px;padding:11px}
+.tray h3{font:600 17px var(--serif);display:flex;justify-content:space-between;align-items:baseline}
+.tray h3 span:last-child{font:500 17px var(--mono);color:var(--ember-soft)}
+.tray ul{list-style:none;margin:10px 0;max-height:190px;overflow:auto;transition:max-height .35s ease,opacity .3s ease,margin .3s ease}
+.tray.mini ul{max-height:0;opacity:0;margin:0;overflow:hidden}
+.tray.mini .t-note{display:none}
+.tray.mini .t-book{margin-top:8px}
+.tray li{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13.5px;padding:7px 0;border-bottom:1px dashed rgba(242,234,216,.13)}
+.tray li .t-name{min-width:0}
+.tray li .t-name small{display:block;color:var(--ivory-faint);font:400 11px var(--mono);margin-top:2px}
+.tray li .t-right{display:flex;align-items:center;gap:7px;flex:0 0 auto}
+.tray li .t-line{font:500 13.5px var(--mono)}
+.tray .t-step{display:inline-flex;align-items:center;gap:2px}
+.tray .t-step button{width:24px;height:24px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ember-soft);font-size:14px;cursor:pointer;display:grid;place-items:center;line-height:1}
+.tray .t-step output{font:500 12.5px var(--mono);min-width:20px;text-align:center}
+.tray li .t-x{background:none;border:none;color:#c65a3a;font-size:16px;cursor:pointer;padding:2px 4px}
+.tray .t-note{font-size:11.5px;color:var(--ivory-faint);margin-top:9px;line-height:1.5}
+.tray .t-book{display:block;text-align:center;margin-top:11px;background:var(--ember);color:#180d03;text-decoration:none;font-weight:600;border-radius:99px;padding:11px;transition:background .2s}
+.tray .t-book:hover{background:var(--ember-soft)}
+html.anim .tray li{animation:liIn .35s ease both}
+@keyframes liIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.tray.pop{animation:trayPop .35s ease}
+@keyframes trayPop{0%{transform:scale(1)}35%{transform:scale(1.03)}100%{transform:scale(1)}}
 
 /* ---------- story ---------- */
-.story{position:relative;color:#f7f1e3;overflow:hidden}
+.story{position:relative;color:var(--ivory);overflow:hidden;background:#0a0705}
 .story img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.story .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,8,4,.82),rgba(15,8,4,.35) 62%,rgba(15,8,4,.1))}
-.story .story-in{position:relative;padding:110px 0}
-.story h2{font-size:clamp(38px,5.6vw,66px);max-width:11ch}
-.story p{margin-top:16px;max-width:46ch;line-height:1.6;opacity:.88;font-size:16.5px}
+.story .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,5,3,.86),rgba(8,5,3,.42) 62%,rgba(8,5,3,.16))}
+.story .ghost{position:absolute;right:-1%;top:26px;font:700 clamp(120px,22vw,300px)/1 var(--serif);color:transparent;-webkit-text-stroke:1px rgba(242,234,216,.07);letter-spacing:.02em;pointer-events:none;user-select:none}
+.story .sweep{position:absolute;inset:-10% -30%;background:radial-gradient(42% 70% at 50% 50%,rgba(255,166,66,.20),rgba(255,140,40,0) 70%);pointer-events:none;opacity:0}
+.story .embers{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.story .embers i{position:absolute;bottom:-12px;width:5px;height:5px;border-radius:50%;background:#ffb066;box-shadow:0 0 10px 2px rgba(255,150,50,.55);opacity:0;animation:rise linear infinite;animation-play-state:paused}
+.story.on .embers i{animation-play-state:running}
+@keyframes rise{0%{transform:translateY(0) translateX(0);opacity:0}12%{opacity:.95}70%{opacity:.6}100%{transform:translateY(-105vh) translateX(26px);opacity:0}}
+.story .story-in{position:relative;padding:118px 0}
+.story h2{font-size:clamp(40px,5.8vw,70px);max-width:12ch}
+.story p.lede{margin-top:18px;max-width:47ch;line-height:1.65;color:rgba(242,234,216,.85);font-size:16.5px}
+.craft{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px;max-width:860px}
+.craft div{border-top:1px solid rgba(242,234,216,.22);padding-top:16px}
+.craft .n{font:500 12px var(--mono);color:var(--ember-soft);letter-spacing:.2em}
+.craft h4{font:600 19px var(--serif);margin:8px 0 6px}
+.craft p{font-size:13.5px;line-height:1.55;color:rgba(242,234,216,.66)}
+.story-card{position:absolute;z-index:2;right:max(20px,calc((100vw - 1240px)/2));top:50%;width:min(330px,30vw);border-radius:14px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.6);transform:translateY(-50%) rotate(-3deg)}
+.story-card img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+html.anim .story-card.rv{transform:translateY(calc(-50% + 54px)) rotate(-9deg);transition:opacity .8s ease,transform 1s cubic-bezier(.22,1.15,.36,1)}
+html.anim .story-card.rv.in{transform:translateY(-50%) rotate(-3deg)}
+@media (max-width:1000px){
+  .story-card{position:relative;right:auto;top:auto;width:min(430px,100%);margin-top:34px;transform:rotate(-2deg)}
+  html.anim .story-card.rv{transform:translateY(34px) rotate(-5deg)}
+  html.anim .story-card.rv.in{transform:rotate(-2deg)}
+  .craft{grid-template-columns:1fr;gap:18px}
+}
 
 /* ---------- rooms ---------- */
-.rooms{padding:96px 0}
-.rooms h2{font-size:clamp(38px,5.6vw,66px);margin:12px 0 30px}
+.rooms{padding:104px 0;background:#14110d;margin-top:-26px;border-radius:28px 28px 0 0;position:relative;z-index:3;box-shadow:0 -18px 44px rgba(0,0,0,.4);overflow-x:clip}
+.rooms h2{font-size:clamp(40px,5.8vw,70px);margin:14px 0 32px}
 .room-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.room{border-radius:22px;overflow:hidden;position:relative;min-height:420px;display:flex;align-items:flex-end;color:#f7f1e3}
+.room{border-radius:20px;overflow:hidden;position:relative;min-height:440px;display:flex;align-items:flex-end;color:var(--ivory)}
 .room img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.room .r-veil{position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,8,4,.78),rgba(15,8,4,0) 55%)}
+.room .r-veil{position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,4,3,.82),rgba(5,4,3,0) 56%)}
 .room .r-in{position:relative;padding:28px}
-.room h3{font:800 clamp(26px,3.4vw,38px) var(--head);line-height:1.02}
-.room h3 em{font-family:var(--serif);font-style:italic;font-weight:500}
-.room p{opacity:.85;margin-top:8px;font-size:15.5px;max-width:36ch}
+.room .r-lab{font:500 11px var(--mono);letter-spacing:.26em;color:var(--ember-soft);text-transform:uppercase}
+.room h3{font:600 clamp(27px,3.4vw,39px) var(--serif);line-height:1.05;margin-top:9px}
+.room h3 em{font-style:italic;font-weight:500;color:var(--ember-soft)}
+.room p{color:rgba(242,234,216,.82);margin-top:9px;font-size:15px;max-width:37ch;line-height:1.55}
+html.anim .room.rv{transform:translateX(-38px)}
+html.anim .room-grid .room:nth-child(2).rv{transform:translateX(38px)}
+html.anim .room.rv.in{transform:none}
 
 /* ---------- booking ---------- */
-.book{background:var(--night);color:var(--cream);padding:96px 0 120px}
+.book{background:var(--coal);padding:104px 0 120px;border-radius:28px 28px 0 0;margin-top:-26px;position:relative;z-index:4;box-shadow:0 -18px 44px rgba(0,0,0,.5)}
 .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.book h2{font-size:clamp(40px,6vw,72px);margin:12px 0 10px}
-.book .lede{opacity:.75;max-width:42ch;line-height:1.55}
-.dialbox{margin-top:34px;display:flex;align-items:center;gap:26px}
-.dial{width:190px;height:190px;flex:0 0 auto;cursor:grab;touch-action:none}
+.book h2{font-size:clamp(42px,6vw,74px);margin:14px 0 10px}
+.book .lede{color:var(--ivory-dim);max-width:42ch;line-height:1.6}
+.dialbox{margin-top:36px;display:flex;align-items:center;gap:28px}
+.dial{width:196px;height:196px;flex:0 0 auto;cursor:grab;touch-action:none;filter:drop-shadow(0 18px 34px rgba(0,0,0,.5))}
 .dial:active{cursor:grabbing}
-.timebig{font:800 34px var(--head)}
-.stepper{display:flex;gap:8px;margin-top:10px}
-.stepper button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line-light);background:transparent;color:var(--gold);font-size:20px;cursor:pointer}
-form.bookform{display:grid;gap:14px}
-form.bookform label{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.75;display:block;margin-bottom:6px}
-form.bookform input,form.bookform select,form.bookform textarea{width:100%;background:#fffdf7;color:#241a10;border:none;border-radius:12px;padding:13px 14px;font:400 15.5px var(--body)}
+.timebig{font:600 36px var(--serif)}
+.timebig small{display:block;font:500 11px var(--mono);letter-spacing:.18em;color:var(--ivory-faint);margin-top:5px;text-transform:uppercase}
+.stepper{display:flex;gap:8px;margin-top:14px}
+.stepper button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ember-soft);font-size:20px;cursor:pointer;transition:all .18s}
+.stepper button:hover{border-color:var(--ember)}
+.stepper button:active{transform:scale(.92)}
+.slots{display:flex;gap:7px;flex-wrap:wrap;margin-top:26px;max-width:420px}
+.slot{font:500 12.5px var(--mono);border:1px solid var(--line);background:transparent;color:var(--ivory-dim);border-radius:99px;padding:8px 12px;cursor:pointer;transition:all .18s}
+.slot:hover{border-color:var(--bronze);color:var(--ivory)}
+.slot[aria-pressed="true"]{background:var(--ember);border-color:var(--ember);color:#180d03}
+form.bookform{display:grid;gap:15px}
+.bsum{font:500 12px var(--mono);letter-spacing:.1em;color:var(--ember-soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:rgba(217,119,54,.06);line-height:1.6;text-transform:uppercase}
+form.bookform label{font:500 11px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--ivory-dim);display:block;margin-bottom:7px}
+form.bookform input,form.bookform select,form.bookform textarea{width:100%;background:#0d0c0a;color:var(--ivory);border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:400 15.5px var(--sans);transition:border-color .2s}
+form.bookform input:focus,form.bookform select:focus,form.bookform textarea:focus{border-color:var(--ember);outline:none}
 form.bookform textarea{min-height:74px;resize:vertical}
 .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
-.chip{font:600 13.5px var(--body);border:1px solid var(--line-light);background:transparent;color:var(--cream);border-radius:99px;padding:8px 14px;cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--gold);color:#241505;border-color:var(--gold)}
-.form-ok{display:none;background:#2c4d1c;color:#eaf5dd;border-radius:12px;padding:14px 16px;font-size:15px}
+.chip{font:500 13px var(--mono);border:1px solid var(--line);background:transparent;color:var(--ivory-dim);border-radius:99px;padding:9px 14px;cursor:pointer;transition:all .18s}
+.chip:hover{border-color:var(--bronze);color:var(--ivory)}
+.chip[aria-pressed="true"]{background:var(--ember);color:#180d03;border-color:var(--ember)}
+.form-ok{display:none;background:#24351a;color:#e6f3d8;border:1px solid rgba(150,200,110,.3);border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.55}
 .form-ok.show{display:block}
 
 /* ---------- close / footer ---------- */
-.close-sec{position:relative;color:#f7f1e3;overflow:hidden}
-.close-sec img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.close-sec .veil{position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,8,4,.9),rgba(15,8,4,.55))}
-.close-in{position:relative;padding:100px 0 46px}
-.close-in h2{font-size:clamp(42px,7vw,84px);max-width:12ch}
-.close-cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 40px}
-.visit{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;border-top:1px solid var(--line-light);padding-top:28px;font-size:15px;line-height:1.6}
-.visit h4{font:700 12.5px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
-.visit a{text-decoration:none;border-bottom:1px solid rgba(232,163,61,.5)}
-footer.site{position:relative;color:var(--cream-dim);font-size:13.5px;padding:26px 0 110px}
-footer.site .f-in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line-light);padding-top:20px}
-footer.site a{color:var(--gold);text-decoration:none}
+.close-sec{position:relative;color:var(--ivory);overflow:hidden;background:#050403}
+.close-sec img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.close-sec .veil{position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,3,2,.94),rgba(4,3,2,.55))}
+.close-in{position:relative;padding:110px 0 46px}
+.close-in h2{font-size:clamp(44px,7vw,88px);max-width:13ch}
+.close-cta{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 44px}
+.visit{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;border-top:1px solid var(--line);padding-top:30px;font-size:15px;line-height:1.65;color:var(--ivory-dim)}
+.visit h4{font:500 11px var(--mono);letter-spacing:.26em;text-transform:uppercase;color:var(--ember-soft);margin-bottom:9px}
+.visit a{text-decoration:none;border-bottom:1px solid rgba(217,119,54,.5);color:var(--ivory)}
+footer.site{position:relative;color:var(--ivory-faint);font-size:13px;padding:28px 0 110px}
+footer.site .f-in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line-soft);padding-top:20px}
+footer.site a{color:var(--ember-soft);text-decoration:none}
+html.anim .close-sec img.bg{animation:kb 26s ease-in-out infinite alternate;animation-play-state:paused}
+html.anim .close-sec.kb-on img.bg{animation-play-state:running}
+@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-1.5%,1.5%)}}
 
 /* ---------- sticky mobile bar ---------- */
-.stickybar{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:56;background:rgba(23,16,11,.94);backdrop-filter:blur(8px);border-radius:99px;display:none;align-items:center;justify-content:space-between;padding:7px;box-shadow:0 14px 34px rgba(10,5,2,.35)}
-.stickybar a{color:#f7f1e3;text-decoration:none;font:600 14.5px var(--body);padding:10px 16px;border-radius:99px}
-.stickybar a.mid{background:var(--gold);color:#241505}
+.stickybar{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:56;background:rgba(10,9,8,.94);border:1px solid var(--line-soft);border-radius:99px;display:none;align-items:center;justify-content:space-between;padding:7px;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.stickybar a{color:var(--ivory);text-decoration:none;font:600 14.5px var(--sans);padding:10px 16px;border-radius:99px}
+.stickybar a.mid{background:var(--ember);color:#180d03}
 
 /* ---------- reveals ---------- */
 html.anim .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 html.anim .rv.in{opacity:1;transform:none}
 
-/* ---------- motion pass (Dec 21, 2026) ---------- */
-.spot-photo{transition:box-shadow .5s ease}
-.spot-photo img{transition:transform .8s ease}
-.spot-photo.lit{box-shadow:0 26px 70px rgba(185,122,30,.38)}
-.spot-photo.lit img{transform:scale(1.05)}
-.dish img{transition:transform .45s ease}
-.dish:hover img,.dish:active img{transform:scale(1.12)}
-html.anim .room img{transform:scale(1.09)}
-html.anim .tray li{animation:liIn .35s ease both}
-@keyframes liIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.tray.pop{animation:trayPop .35s ease}
-@keyframes trayPop{0%{transform:scale(1)}35%{transform:scale(1.03)}100%{transform:scale(1)}}
-html.anim .close-sec img.bg{animation:kb 26s ease-in-out infinite alternate;animation-play-state:paused}
-html.anim .close-sec.kb-on img.bg{animation-play-state:running}
-@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-1.5%,1.5%)}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
-
-/* ---------- motion rebuild (Dec 21, 2026 · MOTION-MAP.md) ---------- */
-/* clock dot breathes */
-.clockchip .dot{animation:dotPulse 2.6s ease-in-out infinite}
-@keyframes dotPulse{0%,100%{opacity:1}50%{opacity:.4}}
-.btn:hover{transform:translateY(-1px)}
-.plusbtn{transition:background .15s,transform .15s}
-.plusbtn:hover{transform:scale(1.1)}
-
-/* dishes are SET DOWN, not faded: drop + a breath of rotation + overshoot settle */
-html.anim .dish.rv{transform:translateY(30px) rotate(-1.3deg);transition:opacity .55s ease,transform .6s cubic-bezier(.22,1.18,.36,1)}
-html.anim .dish.rv.in{transform:none}
-.dish{position:relative}
-.dish::after{content:"";position:absolute;left:4px;right:4px;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--gold),rgba(232,163,61,0));transform:scaleX(0);transform-origin:left;transition:transform .45s ease}
-.dish.lit::after{transform:scaleX(1)}
-.dish img.pop{animation:thumbPop .38s ease}
-@keyframes thumbPop{35%{transform:scale(1.22)}}
-
-/* menu spotlight disc: the reel's floating dish photo (desktop, hover-capable only) */
-.menu-disc{display:none}
-@media (min-width:901px){
-  .menu-wrap{position:relative}
-  .menu-disc{display:block;position:absolute;right:1%;top:0;width:196px;height:196px;border-radius:50%;overflow:hidden;opacity:0;transform:scale(.5);transition:transform .55s cubic-bezier(.22,1.2,.36,1),opacity .35s ease;pointer-events:none;z-index:6;box-shadow:0 26px 60px rgba(0,0,0,.55);border:3px solid rgba(232,163,61,.55)}
-  .menu-disc.show{opacity:1}
-  .menu-disc img{width:100%;height:100%;object-fit:cover}
-}
-
-/* story: the board returns as a tilted card over the embers */
-.story-card{position:absolute;z-index:2;right:max(20px,calc((100vw - 1240px)/2));top:50%;width:min(330px,30vw);border-radius:14px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.55);transform:translateY(-50%) rotate(-3deg)}
-.story-card img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
-html.anim .story-card.rv{transform:translateY(calc(-50% + 54px)) rotate(-9deg);transition:opacity .8s ease,transform 1s cubic-bezier(.22,1.15,.36,1)}
-html.anim .story-card.rv.in{transform:translateY(-50%) rotate(-3deg)}
-@media (max-width:1000px){
-  .story-card{position:relative;right:auto;top:auto;width:min(430px,100%);margin-top:30px;transform:rotate(-2deg)}
-  html.anim .story-card.rv{transform:translateY(34px) rotate(-5deg)}
-  html.anim .story-card.rv.in{transform:rotate(-2deg)}
-}
-
-/* rooms slide in from opposite sides and settle */
-html.anim .room.rv{transform:translateX(-38px)}
-html.anim .room-grid .room:nth-child(2).rv{transform:translateX(38px)}
-html.anim .room.rv.in{transform:none}
-
-/* overlap handoffs: later scenes slide OVER earlier ones, no hard cuts */
-.rooms{margin-top:-26px;border-radius:28px 28px 0 0;background:var(--sky);position:relative;z-index:3;box-shadow:0 -18px 44px rgba(10,5,2,.16)}
-.book{border-radius:28px 28px 0 0;margin-top:-26px;position:relative;z-index:4;box-shadow:0 -18px 44px rgba(10,5,2,.22)}
-
-/* ---------- the pinned show (engaged by JS: html.showon) ---------- */
+/* ---------- the pinned show (JS: html.showon) ---------- */
 .spark{display:none}
 .show-stage>.actor-candles{width:100vw;margin-left:calc(50% - 50vw)}
 html.showon .show-track{height:345vh}
@@ -258,15 +328,19 @@ html.showon .beat-a,html.showon .beat-b{position:absolute;z-index:5;left:max(20p
 html.showon .beat>*{opacity:0;transform:translateX(-28px);transition:opacity .55s ease,transform .6s cubic-bezier(.22,1,.36,1)}
 html.showon .beat.on{pointer-events:auto}
 html.showon .beat.on>*{opacity:1;transform:none}
-html.showon .beat.on>*:nth-child(2){transition-delay:.09s}
-html.showon .beat.on>*:nth-child(3){transition-delay:.18s}
-html.showon .beat.on>*:nth-child(4){transition-delay:.27s}
-html.showon .beat.on>*:nth-child(5){transition-delay:.36s}
+html.showon .beat-a.on>*:nth-child(2){transition-delay:.09s}
+html.showon .beat-a.on>*:nth-child(3){transition-delay:.18s}
+html.showon .beat-a.on>*:nth-child(4){transition-delay:.27s}
+html.showon .beat-a.on>*:nth-child(5){transition-delay:.36s}
+/* signature beat: name, meta, story, button land ONLY after the plate settles */
+html.showon .beat-b.on>*:nth-child(1){transition-delay:.5s}
+html.showon .beat-b.on>*:nth-child(2){transition-delay:.68s}
+html.showon .beat-b.on>*:nth-child(3){transition-delay:.88s}
+html.showon .beat-b.on>*:nth-child(4){transition-delay:1.06s}
+html.showon .beat-b.on>*:nth-child(5){transition-delay:1.3s}
+html.showon .beat-b.on .addbtn{animation:popIn .5s cubic-bezier(.22,1.4,.36,1) 1.45s both}
 html.showon .show-stage.ph-c .beat-c>*{opacity:1;transform:none}
 html.showon .show-stage.ph-c .beat-c>*:nth-child(2){transition-delay:.12s}
-/* the sauce-bowl beat: in the T-Bone scene the small pieces POP in after the plate lands */
-html.showon .beat-b.on .meta{animation:popIn .5s cubic-bezier(.22,1.4,.36,1) .3s both}
-html.showon .beat-b.on .addbtn{animation:popIn .5s cubic-bezier(.22,1.4,.36,1) .55s both}
 @keyframes popIn{from{opacity:0;transform:scale(.82) translateY(10px)}to{opacity:1;transform:none}}
 html.showon .actor{position:absolute;z-index:2;pointer-events:none;margin:0;will-change:transform,opacity}
 html.showon .actor-board{right:max(20px,calc((100vw - 1240px)/2));top:50%;width:min(610px,52vw)}
@@ -275,8 +349,8 @@ html.showon .actor-plate{right:max(20px,calc((100vw - 1240px)/2));top:50%;width:
 html.showon .actor-plate img{height:min(56vh,520px);height:min(56svh,520px)}
 html.showon .actor-candles{inset:0;top:0;left:0;width:100%;height:100%;border-radius:0;z-index:3;opacity:0;visibility:hidden}
 html.showon .actor-candles img{height:100%}
-html.showon .show-light{position:absolute;inset:-12% -22%;z-index:4;pointer-events:none;opacity:0;background:radial-gradient(58% 88% at 32% 46%,rgba(255,178,66,.5),rgba(255,138,40,.16) 46%,rgba(255,138,40,0) 70%)}
-html.showon .spark{display:block;position:absolute;width:6px;height:6px;border-radius:50%;background:#ffb84d;opacity:0;z-index:4;animation:sparkRise 6s linear infinite;animation-play-state:paused}
+html.showon .show-light{position:absolute;inset:-12% -22%;z-index:4;pointer-events:none;opacity:0;background:radial-gradient(58% 88% at 32% 46%,rgba(255,170,60,.42),rgba(255,138,40,.14) 46%,rgba(255,138,40,0) 70%)}
+html.showon .spark{display:block;position:absolute;width:6px;height:6px;border-radius:50%;background:#ffb066;opacity:0;z-index:4;animation:sparkRise 6s linear infinite;animation-play-state:paused}
 html.showon .spark.s1{left:36%;bottom:16%}
 html.showon .spark.s2{left:58%;bottom:10%;animation-duration:8.5s;animation-delay:2.4s}
 html.showon .show-stage.ph-c .spark{animation-play-state:running}
@@ -290,21 +364,33 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
 /* ---------- responsive ---------- */
 @media (max-width:900px){
   nav.main{display:none}
-  .book-grid{grid-template-columns:1fr;gap:30px}
+  .book-grid{grid-template-columns:1fr;gap:34px}
   .room-grid{grid-template-columns:1fr}
   .room{min-height:340px}
   .visit{grid-template-columns:1fr}
   .stickybar{display:flex}
   .tray{bottom:86px}
-  .beat-a{padding-top:38px}
+  .beat-a{padding-top:40px}
   .dialbox{gap:18px}
-  .dial{width:158px;height:158px}
+  .dial{width:162px;height:162px}
   footer.site{padding-bottom:104px}
+  .dish{gap:13px}
+  .dish img.thumb{width:62px;height:62px}
+  .dish .d-name{font-size:18px}
+  .detbtn{display:none}
+  .dish .d-price{font-size:14.5px}
+}
+@media (max-width:600px){
+  .hd{gap:10px}
+  .logo .l-name{font-size:20px}
+  .clockchip{margin-left:9px;padding:4px 9px;font-size:11px}
+  header.site .hd .btn{display:none}
 }
 @media (min-width:901px){
-  .dish{padding:18px 4px}
-  .menu-list{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}
+  .dish{padding:20px 4px}
+  .menu-list{display:grid;grid-template-columns:1fr 1fr;column-gap:46px}
 }
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -313,53 +399,55 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
 
 <header class="site">
   <div class="wrap hd">
-    <div>
-      <a class="logo" href="#top">EMBER <span>&amp;</span> OAK</a>
+    <div style="display:flex;align-items:center">
+      <a class="logo" href="#top"><span class="l-name">EMBER <span>&amp;</span> OAK</span><span class="l-tag">The Art of Fire</span></a>
       <span class="clockchip" aria-hidden="true"><span class="dot"></span><span id="clockLabel">12:00 PM</span></span>
     </div>
     <nav class="main" aria-label="Main">
       <a href="#menu" data-en="Menu" data-es="Menú">Menu</a>
       <a href="#story" data-en="Story" data-es="Historia">Story</a>
       <a href="#rooms" data-en="Rooms" data-es="Salones">Rooms</a>
-      <a href="#book" data-en="Find us" data-es="Visítanos">Find us</a>
+      <a href="#book" data-en="Reservations" data-es="Reservas">Reservations</a>
     </nav>
     <div class="hd-right">
       <button class="langbtn" id="langBtn" type="button" aria-label="Cambiar a español">ES</button>
-      <a class="btn btn-dark" href="#book" data-en="Book a table" data-es="Reservar mesa">Book a table</a>
+      <a class="btn btn-ember" href="#book" data-en="Book a table" data-es="Reservar mesa">Book a table</a>
     </div>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- THE SHOW · noon to candles on one pinned stage (MOTION-MAP S1-S7) -->
+  <!-- THE SHOW · one pinned stage, noon to candles (MOTION-MAP S1–S7) -->
   <section class="show" id="show">
    <div class="show-track">
     <div class="show-stage wrap" id="showStage">
      <div class="beat beat-a">
-    <p class="eyebrow" data-en="Brickell · Miami · Oak-fired" data-es="Brickell · Miami · Al fuego de roble">Brickell · Miami · Oak-fired</p>
+    <p class="eyebrow" data-en="The Art of Fire · Brickell · Miami" data-es="El arte del fuego · Brickell · Miami">The Art of Fire · Brickell · Miami</p>
     <h1><span data-en="Cut thick." data-es="Corte grueso.">Cut thick.</span><br>
-    <span data-en="Seared over oak." data-es="Sellado al roble.">Seared over oak.</span><br>
-    <em data-en="You call the rest." data-es="Tú decides el resto.">You call the rest.</em></h1>
+    <span data-en="Seared over" data-es="Sellado al">Seared over</span> <em data-en="oak." data-es="roble.">oak.</em><br>
+    <span data-en="You call the rest." data-es="Tú decides el resto.">You call the rest.</span></h1>
     <p class="hero-sub" data-en="Dry-aged steaks, sides with a point of view, and sauces made in-house. See the dishes, tap to pre-order, and sit down to a table that is already working for you." data-es="Cortes madurados, acompañantes con carácter y salsas hechas en casa. Mira los platos, toca para pre-ordenar y siéntate a una mesa que ya trabaja para ti.">Dry-aged steaks, sides with a point of view, and sauces made in-house. See the dishes, tap to pre-order, and sit down to a table that is already working for you.</p>
     <div class="hero-cta">
-      <a class="btn btn-dark" href="#book" data-en="Book a table" data-es="Reservar mesa">Book a table</a>
+      <a class="btn btn-ember" href="#book" data-en="Book a table" data-es="Reservar mesa">Book a table</a>
       <a class="btn btn-ghost" href="#menu" data-en="See the menu" data-es="Ver el menú">See the menu</a>
     </div>
+    <p class="scrolldown" aria-hidden="true"><i></i><span data-en="Scroll — the day begins" data-es="Desliza — empieza el día">Scroll — the day begins</span></p>
      </div>
      <figure class="actor actor-board hero-photo">
       <img src="https://images.pexels.com/photos/7741852/pexels-photo-7741852.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Grilled ribeye steak on a wooden board with rosemary and sauces" fetchpriority="high">
       <figcaption><b data-en="Today at the pass:" data-es="Hoy en la cocina:">Today at the pass:</b> <span data-en="45-day dry-aged ribeye, finished over oak embers." data-es="Ribeye madurado 45 días, terminado sobre brasas de roble.">45-day dry-aged ribeye, finished over oak embers.</span></figcaption>
      </figure>
      <div class="beat beat-b">
-        <p class="eyebrow" data-en="The one to share" data-es="El de compartir">The one to share</p>
+        <p class="eyebrow" data-en="The signature" data-es="El de la casa">The signature</p>
         <h2>The<br>T-Bone</h2>
-        <p class="meta">700 gm · <b>$68</b></p>
+        <p class="meta">700 GM · <b>$68</b></p>
         <p data-en="Tenderloin and strip on one bone. Any two sides, any two sauces. Add it to your booking and it hits the fire the minute you sit down." data-es="Lomo y bife en un solo hueso. Dos acompañantes y dos salsas a tu elección. Agrégalo a tu reserva y entra al fuego en cuanto te sientas.">Tenderloin and strip on one bone. Any two sides, any two sauces. Add it to your booking and it hits the fire the minute you sit down.</p>
-        <button class="addbtn" type="button" data-add data-name="T-Bone" data-price="68"><span class="plus">+</span><span data-en="Add to my booking" data-es="Agregar a mi reserva">Add to my booking</span></button>
+        <button class="addbtn" type="button" data-add data-dish="tbone"><span class="plus">+</span><span data-en="Add to my booking" data-es="Agregar a mi reserva">Add to my booking</span></button>
      </div>
      <figure class="actor actor-plate spot-photo">
         <img src="https://images.pexels.com/photos/36691297/pexels-photo-36691297.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="T-bone steak served with asparagus and roasted potatoes" loading="lazy">
+        <span class="steam" aria-hidden="true"><i></i><i></i><i></i></span>
      </figure>
      <div class="actor actor-candles band">
     <img src="https://images.pexels.com/photos/18823960/pexels-photo-18823960.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Candlelit terrace tables at dusk" loading="lazy">
@@ -379,9 +467,9 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
   <section class="menu-sec" id="menu">
     <div class="wrap menu-wrap">
       <div class="menu-disc" id="menuDisc" aria-hidden="true"><img id="menuDiscImg" alt=""></div>
-      <p class="eyebrow rv" style="color:var(--gold)" data-en="Pre-order before you sit" data-es="Pre-ordena antes de sentarte">Pre-order before you sit</p>
+      <p class="eyebrow rv" data-en="Pre-order before you sit" data-es="Pre-ordena antes de sentarte">Pre-order before you sit</p>
       <h2 class="rv" data-en="The menu" data-es="El menú">The menu</h2>
-      <p class="lede rv" data-en="Tap a dish to add it to your booking." data-es="Toca un plato para agregarlo a tu reserva.">Tap a dish to add it to your booking.</p>
+      <p class="lede rv" data-en="Tap a dish for portions, ingredients and allergens — or add it straight to your booking." data-es="Toca un plato para ver porciones, ingredientes y alérgenos — o agrégalo directo a tu reserva.">Tap a dish for portions, ingredients and allergens — or add it straight to your booking.</p>
       <p class="example-note rv" data-en="Example prices — sample menu" data-es="Precios de ejemplo — menú de muestra">Example prices — sample menu</p>
 
       <div class="tabs" role="tablist" aria-label="Menu categories">
@@ -391,83 +479,71 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
       </div>
 
       <div class="menu-list" data-panel="steaks">
-        <div class="dish rv">
-          <img src="https://images.pexels.com/photos/29095927/pexels-photo-29095927.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Bone-in ribeye on a dark board with flaked salt" loading="lazy">
-          <div class="d-main"><div class="d-name">Bone-in Ribeye</div><div class="d-desc" data-en="45-day dry-aged, oak finish" data-es="Madurado 45 días, terminado al roble">45-day dry-aged, oak finish</div></div>
-          <div class="d-price">$62<small>300 gm</small></div>
-          <button class="plusbtn" type="button" data-add data-name="Bone-in Ribeye" data-price="62" aria-label="Add Bone-in Ribeye to booking">+</button>
+        <div class="dish rv" data-dishrow="ribeye">
+          <img class="thumb" data-open="ribeye" src="https://images.pexels.com/photos/29095927/pexels-photo-29095927.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Bone-in ribeye on a dark board with flaked salt" loading="lazy">
+          <div class="d-main"><span class="d-name" data-open="ribeye" data-en="Bone-in Ribeye" data-es="Ribeye con hueso">Bone-in Ribeye</span><div class="d-desc" data-en="45-day dry-aged, oak finish" data-es="Madurado 45 días, terminado al roble">45-day dry-aged, oak finish</div></div>
+          <div class="d-acts"><div class="d-price">$62<small>300 GM</small></div><button class="detbtn" type="button" data-open="ribeye" data-en="Details" data-es="Detalles">Details</button><button class="plusbtn" type="button" data-add data-dish="ribeye" aria-label="Add Bone-in Ribeye to booking">+</button></div>
         </div>
-        <div class="dish rv">
-          <img src="https://images.pexels.com/photos/36750232/pexels-photo-36750232.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Tomahawk steak on a wooden board" loading="lazy">
-          <div class="d-main"><div class="d-name">Tomahawk for Two</div><div class="d-desc" data-en="On the bone, carved at the table" data-es="Con hueso, cortado en la mesa">On the bone, carved at the table</div></div>
-          <div class="d-price">$118<small>900 gm</small></div>
-          <button class="plusbtn" type="button" data-add data-name="Tomahawk for Two" data-price="118" aria-label="Add Tomahawk for Two to booking">+</button>
+        <div class="dish rv" data-dishrow="tomahawk">
+          <img class="thumb" data-open="tomahawk" src="https://images.pexels.com/photos/36750232/pexels-photo-36750232.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Tomahawk steak on a wooden board" loading="lazy">
+          <div class="d-main"><span class="d-name" data-open="tomahawk" data-en="Tomahawk for Two" data-es="Tomahawk para dos">Tomahawk for Two</span><div class="d-desc" data-en="On the bone, carved at the table" data-es="Con hueso, cortado en la mesa">On the bone, carved at the table</div></div>
+          <div class="d-acts"><div class="d-price">$118<small>900 GM</small></div><button class="detbtn" type="button" data-open="tomahawk" data-en="Details" data-es="Detalles">Details</button><button class="plusbtn" type="button" data-add data-dish="tomahawk" aria-label="Add Tomahawk for Two to booking">+</button></div>
         </div>
-        <div class="dish rv">
-          <img src="https://images.pexels.com/photos/4661888/pexels-photo-4661888.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Sliced filet mignon stacked on a board" loading="lazy">
-          <div class="d-main"><div class="d-name">Filet Mignon</div><div class="d-desc" data-en="Center cut, bone-marrow butter" data-es="Corte central, mantequilla de tuétano">Center cut, bone-marrow butter</div></div>
-          <div class="d-price">$54<small>250 gm</small></div>
-          <button class="plusbtn" type="button" data-add data-name="Filet Mignon" data-price="54" aria-label="Add Filet Mignon to booking">+</button>
+        <div class="dish rv" data-dishrow="filet">
+          <img class="thumb" data-open="filet" src="https://images.pexels.com/photos/4661888/pexels-photo-4661888.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Sliced filet mignon stacked on a board" loading="lazy">
+          <div class="d-main"><span class="d-name" data-open="filet" data-en="Filet Mignon" data-es="Filet mignon">Filet Mignon</span><div class="d-desc" data-en="Center cut, bone-marrow butter" data-es="Corte central, mantequilla de tuétano">Center cut, bone-marrow butter</div></div>
+          <div class="d-acts"><div class="d-price">$54<small>250 GM</small></div><button class="detbtn" type="button" data-open="filet" data-en="Details" data-es="Detalles">Details</button><button class="plusbtn" type="button" data-add data-dish="filet" aria-label="Add Filet Mignon to booking">+</button></div>
         </div>
-        <div class="dish rv">
-          <img src="https://images.pexels.com/photos/36682999/pexels-photo-36682999.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Close-up of a grilled New York strip with peppercorns" loading="lazy">
-          <div class="d-main"><div class="d-name">New York Strip</div><div class="d-desc" data-en="Cracked pepper crust, ember onions" data-es="Costra de pimienta, cebollas a la brasa">Cracked pepper crust, ember onions</div></div>
-          <div class="d-price">$48<small>300 gm</small></div>
-          <button class="plusbtn" type="button" data-add data-name="New York Strip" data-price="48" aria-label="Add New York Strip to booking">+</button>
+        <div class="dish rv" data-dishrow="strip">
+          <img class="thumb" data-open="strip" src="https://images.pexels.com/photos/36682999/pexels-photo-36682999.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Close-up of a grilled New York strip with peppercorns" loading="lazy">
+          <div class="d-main"><span class="d-name" data-open="strip" data-en="New York Strip" data-es="New York strip">New York Strip</span><div class="d-desc" data-en="Cracked pepper crust, ember onions" data-es="Costra de pimienta, cebollas a la brasa">Cracked pepper crust, ember onions</div></div>
+          <div class="d-acts"><div class="d-price">$48<small>300 GM</small></div><button class="detbtn" type="button" data-open="strip" data-en="Details" data-es="Detalles">Details</button><button class="plusbtn" type="button" data-add data-dish="strip" aria-label="Add New York Strip to booking">+</button></div>
         </div>
-        <div class="dish rv">
-          <img src="https://images.pexels.com/photos/31224908/pexels-photo-31224908.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Porterhouse steak on a board with chili peppers" loading="lazy">
-          <div class="d-main"><div class="d-name">Porterhouse</div><div class="d-desc" data-en="The T-bone's bigger brother" data-es="El hermano mayor del T-bone">The T-bone's bigger brother</div></div>
-          <div class="d-price">$84<small>800 gm</small></div>
-          <button class="plusbtn" type="button" data-add data-name="Porterhouse" data-price="84" aria-label="Add Porterhouse to booking">+</button>
+        <div class="dish rv" data-dishrow="porterhouse">
+          <img class="thumb" data-open="porterhouse" src="https://images.pexels.com/photos/31224908/pexels-photo-31224908.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Porterhouse steak on a board with chili peppers" loading="lazy">
+          <div class="d-main"><span class="d-name" data-open="porterhouse" data-en="Porterhouse" data-es="Porterhouse">Porterhouse</span><div class="d-desc" data-en="The T-bone's bigger brother" data-es="El hermano mayor del T-bone">The T-bone's bigger brother</div></div>
+          <div class="d-acts"><div class="d-price">$84<small>800 GM</small></div><button class="detbtn" type="button" data-open="porterhouse" data-en="Details" data-es="Detalles">Details</button><button class="plusbtn" type="button" data-add data-dish="porterhouse" aria-label="Add Porterhouse to booking">+</button></div>
         </div>
-        <div class="dish rv">
-          <img src="https://images.pexels.com/photos/29095939/pexels-photo-29095939.jpeg?auto=compress&cs=tinysrgb&w=200" alt="T-bone steak with a glass of red wine" loading="lazy">
-          <div class="d-main"><div class="d-name">T-Bone</div><div class="d-desc" data-en="Any two sides, any two sauces" data-es="Dos acompañantes y dos salsas a elegir">Any two sides, any two sauces</div></div>
-          <div class="d-price">$68<small>700 gm</small></div>
-          <button class="plusbtn" type="button" data-add data-name="T-Bone" data-price="68" aria-label="Add T-Bone to booking">+</button>
+        <div class="dish rv" data-dishrow="tbone">
+          <img class="thumb" data-open="tbone" src="https://images.pexels.com/photos/29095939/pexels-photo-29095939.jpeg?auto=compress&cs=tinysrgb&w=200" alt="T-bone steak with a glass of red wine" loading="lazy">
+          <div class="d-main"><span class="d-name" data-open="tbone" data-en="T-Bone" data-es="T-Bone">T-Bone</span><div class="d-desc" data-en="Any two sides, any two sauces" data-es="Dos acompañantes y dos salsas a elegir">Any two sides, any two sauces</div></div>
+          <div class="d-acts"><div class="d-price">$68<small>700 GM</small></div><button class="detbtn" type="button" data-open="tbone" data-en="Details" data-es="Detalles">Details</button><button class="plusbtn" type="button" data-add data-dish="tbone" aria-label="Add T-Bone to booking">+</button></div>
         </div>
       </div>
 
       <div class="menu-list" data-panel="starters" hidden>
-        <div class="dish rv">
-          <img src="https://images.pexels.com/photos/30882828/pexels-photo-30882828.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Burrata with heirloom tomatoes and basil" loading="lazy">
-          <div class="d-main"><div class="d-name">Burrata &amp; Heirloom Tomato</div><div class="d-desc" data-en="Basil oil, aged balsamic, grilled bread" data-es="Aceite de albahaca, balsámico añejo, pan a la parrilla">Basil oil, aged balsamic, grilled bread</div></div>
-          <div class="d-price">$19<small data-en="to share" data-es="para compartir">to share</small></div>
-          <button class="plusbtn" type="button" data-add data-name="Burrata & Heirloom Tomato" data-price="19" aria-label="Add Burrata and Heirloom Tomato to booking">+</button>
+        <div class="dish rv" data-dishrow="burrata">
+          <img class="thumb" data-open="burrata" src="https://images.pexels.com/photos/30882828/pexels-photo-30882828.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Burrata with heirloom tomatoes and basil" loading="lazy">
+          <div class="d-main"><span class="d-name" data-open="burrata" data-en="Burrata &amp; Heirloom Tomato" data-es="Burrata y tomate heirloom">Burrata &amp; Heirloom Tomato</span><div class="d-desc" data-en="Basil oil, aged balsamic, grilled bread" data-es="Aceite de albahaca, balsámico añejo, pan a la parrilla">Basil oil, aged balsamic, grilled bread</div></div>
+          <div class="d-acts"><div class="d-price">$19<small data-en="TO SHARE" data-es="PARA COMPARTIR">TO SHARE</small></div><button class="detbtn" type="button" data-open="burrata" data-en="Details" data-es="Detalles">Details</button><button class="plusbtn" type="button" data-add data-dish="burrata" aria-label="Add Burrata and Heirloom Tomato to booking">+</button></div>
         </div>
-        <div class="dish rv">
-          <img src="https://images.pexels.com/photos/39452706/pexels-photo-39452706.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Grilled octopus with herbs on an elegant plate" loading="lazy">
-          <div class="d-main"><div class="d-name">Charred Octopus</div><div class="d-desc" data-en="Smoked paprika, crispy potato, lemon ash" data-es="Pimentón ahumado, papa crocante, ceniza de limón">Smoked paprika, crispy potato, lemon ash</div></div>
-          <div class="d-price">$24<small data-en="starter" data-es="entrada">starter</small></div>
-          <button class="plusbtn" type="button" data-add data-name="Charred Octopus" data-price="24" aria-label="Add Charred Octopus to booking">+</button>
+        <div class="dish rv" data-dishrow="octopus">
+          <img class="thumb" data-open="octopus" src="https://images.pexels.com/photos/39452706/pexels-photo-39452706.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Grilled octopus with herbs on an elegant plate" loading="lazy">
+          <div class="d-main"><span class="d-name" data-open="octopus" data-en="Charred Octopus" data-es="Pulpo a la brasa">Charred Octopus</span><div class="d-desc" data-en="Smoked paprika, crispy potato, lemon ash" data-es="Pimentón ahumado, papa crocante, ceniza de limón">Smoked paprika, crispy potato, lemon ash</div></div>
+          <div class="d-acts"><div class="d-price">$24<small data-en="STARTER" data-es="ENTRADA">STARTER</small></div><button class="detbtn" type="button" data-open="octopus" data-en="Details" data-es="Detalles">Details</button><button class="plusbtn" type="button" data-add data-dish="octopus" aria-label="Add Charred Octopus to booking">+</button></div>
         </div>
       </div>
 
       <div class="menu-list" data-panel="drinks" hidden>
-        <div class="dish rv">
-          <img src="https://images.pexels.com/photos/29707925/pexels-photo-29707925.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Smoked old fashioned cocktail on a bar counter" loading="lazy">
-          <div class="d-main"><div class="d-name">Smoked Old Fashioned</div><div class="d-desc" data-en="Oak smoke, demerara, orange oils" data-es="Humo de roble, demerara, aceites de naranja">Oak smoke, demerara, orange oils</div></div>
-          <div class="d-price">$17<small data-en="bar" data-es="barra">bar</small></div>
-          <button class="plusbtn" type="button" data-add data-name="Smoked Old Fashioned" data-price="17" aria-label="Add Smoked Old Fashioned to booking">+</button>
+        <div class="dish rv" data-dishrow="oldfashioned">
+          <img class="thumb" data-open="oldfashioned" src="https://images.pexels.com/photos/29707925/pexels-photo-29707925.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Smoked old fashioned cocktail on a bar counter" loading="lazy">
+          <div class="d-main"><span class="d-name" data-open="oldfashioned" data-en="Smoked Old Fashioned" data-es="Old fashioned ahumado">Smoked Old Fashioned</span><div class="d-desc" data-en="Oak smoke, demerara, orange oils" data-es="Humo de roble, demerara, aceites de naranja">Oak smoke, demerara, orange oils</div></div>
+          <div class="d-acts"><div class="d-price">$17<small data-en="BAR" data-es="BARRA">BAR</small></div><button class="detbtn" type="button" data-open="oldfashioned" data-en="Details" data-es="Detalles">Details</button><button class="plusbtn" type="button" data-add data-dish="oldfashioned" aria-label="Add Smoked Old Fashioned to booking">+</button></div>
         </div>
-        <div class="dish rv">
-          <img src="https://images.pexels.com/photos/11898906/pexels-photo-11898906.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Bottle of red wine beside a steak in the dining room" loading="lazy">
-          <div class="d-main"><div class="d-name">Sommelier's Red</div><div class="d-desc" data-en="By the glass — ask what is open tonight" data-es="Por copa — pregunta qué está abierto hoy">By the glass — ask what is open tonight</div></div>
-          <div class="d-price">$16<small data-en="glass" data-es="copa">glass</small></div>
-          <button class="plusbtn" type="button" data-add data-name="Sommelier's Red" data-price="16" aria-label="Add Sommelier's Red to booking">+</button>
+        <div class="dish rv" data-dishrow="red">
+          <img class="thumb" data-open="red" src="https://images.pexels.com/photos/11898906/pexels-photo-11898906.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Bottle of red wine beside a steak in the dining room" loading="lazy">
+          <div class="d-main"><span class="d-name" data-open="red" data-en="Sommelier's Red" data-es="Tinto del sommelier">Sommelier's Red</span><div class="d-desc" data-en="By the glass — ask what is open tonight" data-es="Por copa — pregunta qué está abierto hoy">By the glass — ask what is open tonight</div></div>
+          <div class="d-acts"><div class="d-price">$16<small data-en="GLASS" data-es="COPA">GLASS</small></div><button class="detbtn" type="button" data-open="red" data-en="Details" data-es="Detalles">Details</button><button class="plusbtn" type="button" data-add data-dish="red" aria-label="Add Sommelier's Red to booking">+</button></div>
         </div>
-        <div class="dish rv">
-          <img src="https://images.pexels.com/photos/30181075/pexels-photo-30181075.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Dark chocolate tart with caramel being sliced" loading="lazy">
-          <div class="d-main"><div class="d-name">Dark Chocolate Tart</div><div class="d-desc" data-en="Salted caramel, cocoa-nib crunch" data-es="Caramelo salado, crocante de cacao">Salted caramel, cocoa-nib crunch</div></div>
-          <div class="d-price">$14<small data-en="dessert" data-es="postre">dessert</small></div>
-          <button class="plusbtn" type="button" data-add data-name="Dark Chocolate Tart" data-price="14" aria-label="Add Dark Chocolate Tart to booking">+</button>
+        <div class="dish rv" data-dishrow="tart">
+          <img class="thumb" data-open="tart" src="https://images.pexels.com/photos/30181075/pexels-photo-30181075.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Dark chocolate tart with caramel being sliced" loading="lazy">
+          <div class="d-main"><span class="d-name" data-open="tart" data-en="Dark Chocolate Tart" data-es="Tarta de chocolate oscuro">Dark Chocolate Tart</span><div class="d-desc" data-en="Salted caramel, cocoa-nib crunch" data-es="Caramelo salado, crocante de cacao">Salted caramel, cocoa-nib crunch</div></div>
+          <div class="d-acts"><div class="d-price">$14<small data-en="DESSERT" data-es="POSTRE">DESSERT</small></div><button class="detbtn" type="button" data-open="tart" data-en="Details" data-es="Detalles">Details</button><button class="plusbtn" type="button" data-add data-dish="tart" aria-label="Add Dark Chocolate Tart to booking">+</button></div>
         </div>
-        <div class="dish rv">
-          <img src="https://images.pexels.com/photos/17303221/pexels-photo-17303221.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Chocolate dessert served in the dining room" loading="lazy">
-          <div class="d-main"><div class="d-name">Burnt Basque Cheesecake</div><div class="d-desc" data-en="Caramelized top, macerated plums" data-es="Parte superior caramelizada, ciruelas maceradas">Caramelized top, macerated plums</div></div>
-          <div class="d-price">$13<small data-en="dessert" data-es="postre">dessert</small></div>
-          <button class="plusbtn" type="button" data-add data-name="Burnt Basque Cheesecake" data-price="13" aria-label="Add Burnt Basque Cheesecake to booking">+</button>
+        <div class="dish rv" data-dishrow="cheesecake">
+          <img class="thumb" data-open="cheesecake" src="https://images.pexels.com/photos/17303221/pexels-photo-17303221.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Chocolate dessert served in the dining room" loading="lazy">
+          <div class="d-main"><span class="d-name" data-open="cheesecake" data-en="Burnt Basque Cheesecake" data-es="Tarta de queso vasca quemada">Burnt Basque Cheesecake</span><div class="d-desc" data-en="Caramelized top, macerated plums" data-es="Parte superior caramelizada, ciruelas maceradas">Caramelized top, macerated plums</div></div>
+          <div class="d-acts"><div class="d-price">$13<small data-en="DESSERT" data-es="POSTRE">DESSERT</small></div><button class="detbtn" type="button" data-open="cheesecake" data-en="Details" data-es="Detalles">Details</button><button class="plusbtn" type="button" data-add data-dish="cheesecake" aria-label="Add Burnt Basque Cheesecake to booking">+</button></div>
         </div>
       </div>
     </div>
@@ -481,13 +557,61 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
     <p class="t-note" data-en="Example prices. Nothing is charged — the kitchen just gets a head start." data-es="Precios de ejemplo. No se cobra nada — la cocina solo gana tiempo.">Example prices. Nothing is charged — the kitchen just gets a head start.</p>
   </aside>
 
+  <!-- DISH DETAIL SHEET -->
+  <div class="sheet-back" id="sheetBack"></div>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetName" hidden>
+    <figure>
+      <img id="sheetImg" src="" alt="">
+      <button class="s-close" id="sheetClose" type="button" aria-label="Close">×</button>
+    </figure>
+    <div class="s-in">
+      <h3 id="sheetName"></h3>
+      <p class="s-price" id="sheetPrice"></p>
+      <p class="s-desc" id="sheetDesc"></p>
+      <p class="s-lab" data-en="Portion" data-es="Porción">Portion</p>
+      <div class="pchips" id="sheetPortions"></div>
+      <p class="s-lab" data-en="Ingredients" data-es="Ingredientes">Ingredients</p>
+      <p class="s-facts" id="sheetIng"></p>
+      <p class="s-lab" data-en="Allergens" data-es="Alérgenos">Allergens</p>
+      <p class="s-facts" id="sheetAlg"></p>
+      <div class="s-row">
+        <span class="qty">
+          <button type="button" id="sheetMinus" aria-label="One less">−</button>
+          <output id="sheetQty">1</output>
+          <button type="button" id="sheetPlus" aria-label="One more">+</button>
+        </span>
+        <button class="btn btn-ember s-add" type="button" id="sheetAdd"></button>
+      </div>
+    </div>
+  </div>
+
   <!-- STORY · embers -->
   <section class="story" id="story">
     <img class="bg" src="https://images.pexels.com/photos/18299586/pexels-photo-18299586.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" loading="lazy">
     <div class="veil"></div>
+    <div class="sweep" id="storySweep" aria-hidden="true"></div>
+    <div class="ghost" aria-hidden="true">FIRE</div>
+    <div class="embers" id="storyEmbers" aria-hidden="true"></div>
     <div class="story-in wrap">
-      <h2 class="rv"><span data-en="It started" data-es="Todo empezó">It started</span><br><em data-en="with oak." data-es="con roble.">with oak.</em></h2>
-      <p class="rv" data-en="Before the first table was set in Brickell, there was a simple rule: great steak does not come from shortcuts. It comes from dry-aged beef, a fire that is never rushed, and respect for the ingredient in front of you." data-es="Antes de poner la primera mesa en Brickell, hubo una regla simple: un gran corte no sale de atajos. Sale de carne madurada, un fuego sin prisa y respeto por el ingrediente que tienes enfrente.">Before the first table was set in Brickell, there was a simple rule: great steak does not come from shortcuts. It comes from dry-aged beef, a fire that is never rushed, and respect for the ingredient in front of you.</p>
+      <h2 class="rv"><span data-en="It started" data-es="Todo empezó">It started</span><br><em data-en="with fire." data-es="con fuego.">with fire.</em></h2>
+      <p class="lede rv" data-en="Before the first table was set in Brickell, there was a simple rule: great steak does not come from shortcuts. It comes from dry-aged beef, a fire that is never rushed, and respect for the ingredient in front of you." data-es="Antes de poner la primera mesa en Brickell, hubo una regla simple: un gran corte no sale de atajos. Sale de carne madurada, un fuego sin prisa y respeto por el ingrediente que tienes enfrente.">Before the first table was set in Brickell, there was a simple rule: great steak does not come from shortcuts. It comes from dry-aged beef, a fire that is never rushed, and respect for the ingredient in front of you.</p>
+      <div class="craft">
+        <div class="rv">
+          <p class="n">01</p>
+          <h4 data-en="The Fire" data-es="El fuego">The Fire</h4>
+          <p data-en="Oak only. It burns down to embers before a single cut touches the grill — smoke is a seasoning here, never an accident." data-es="Solo roble. Se consume hasta las brasas antes de que un solo corte toque la parrilla: aquí el humo es un condimento, nunca un accidente.">Oak only. It burns down to embers before a single cut touches the grill — smoke is a seasoning here, never an accident.</p>
+        </div>
+        <div class="rv">
+          <p class="n">02</p>
+          <h4 data-en="The Cut" data-es="El corte">The Cut</h4>
+          <p data-en="Dry-aged in-house and cut thick, every day. A thin steak cannot hold a crust and a blush at the same time — ours are built to do both." data-es="Madurado en casa y cortado grueso, todos los días. Un corte fino no puede tener costra y centro rosado a la vez: los nuestros están hechos para lograr ambos.">Dry-aged in-house and cut thick, every day. A thin steak cannot hold a crust and a blush at the same time — ours are built to do both.</p>
+        </div>
+        <div class="rv">
+          <p class="n">03</p>
+          <h4 data-en="The Craft" data-es="El oficio">The Craft</h4>
+          <p data-en="No timers, no shortcuts. The grill cook reads the fire by color and sound, the way it has been done since long before thermometers." data-es="Sin temporizadores, sin atajos. El parrillero lee el fuego por el color y el sonido, como se ha hecho desde mucho antes de los termómetros.">No timers, no shortcuts. The grill cook reads the fire by color and sound, the way it has been done since long before thermometers.</p>
+        </div>
+      </div>
       <figure class="story-card rv">
         <img src="https://images.pexels.com/photos/7741852/pexels-photo-7741852.jpeg?auto=compress&cs=tinysrgb&w=800" alt="The board: grilled ribeye with rosemary and house sauces" loading="lazy">
       </figure>
@@ -495,7 +619,8 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
   </section>
 
   <!-- ROOMS -->
-  <section class="rooms wrap" id="rooms">
+  <section class="rooms" id="rooms">
+    <div class="wrap">
     <p class="eyebrow rv" data-en="Two rooms, two moods" data-es="Dos salones, dos ambientes">Two rooms, two moods</p>
     <h2 class="rv"><span data-en="Pick your" data-es="Elige tu">Pick your</span> <em data-en="light." data-es="luz.">light.</em></h2>
     <div class="room-grid">
@@ -503,18 +628,21 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
         <img src="https://images.pexels.com/photos/18823963/pexels-photo-18823963.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Garden terrace with wicker chairs and green hedges" loading="lazy">
         <div class="r-veil"></div>
         <div class="r-in">
+          <p class="r-lab">N°01 — <span data-en="The Garden Room" data-es="El Salón Jardín">The Garden Room</span></p>
           <h3><span data-en="Sit in" data-es="Siéntate en">Sit in</span> <em data-en="the garden" data-es="el jardín">the garden</em></h3>
-          <p data-en="Open air, green walls and hanging plants. Room for up to thirty guests." data-es="Aire libre, paredes verdes y plantas colgantes. Espacio para hasta treinta invitados.">Open air, green walls and hanging plants. Room for up to thirty guests.</p>
+          <p data-en="Open air, green walls and hanging plants. Intimate and naturally lit — room for up to thirty guests." data-es="Aire libre, paredes verdes y plantas colgantes. Íntimo y con luz natural: espacio para hasta treinta invitados.">Open air, green walls and hanging plants. Intimate and naturally lit — room for up to thirty guests.</p>
         </div>
       </article>
       <article class="room rv">
         <img src="https://images.pexels.com/photos/16046683/pexels-photo-16046683.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Dim dining room with hanging lamps and leather seating" loading="lazy">
         <div class="r-veil"></div>
         <div class="r-in">
-          <h3><span data-en="Or the" data-es="O en">Or the</span> <em data-en="fire room" data-es="el salón del fuego">fire room</em></h3>
-          <p data-en="Low light, leather, and the grill in view. Twelve tables, all of them close to the action." data-es="Luz baja, cuero y la parrilla a la vista. Doce mesas, todas cerca de la acción.">Low light, leather, and the grill in view. Twelve tables, all of them close to the action.</p>
+          <p class="r-lab">N°02 — <span data-en="The Fire Room" data-es="El Salón del Fuego">The Fire Room</span></p>
+          <h3><span data-en="Or by" data-es="O junto">Or by</span> <em data-en="the fire" data-es="al fuego">the fire</em></h3>
+          <p data-en="Low light, leather, premium wood and the grill in view. Twelve tables, all of them close to the action." data-es="Luz baja, cuero, madera noble y la parrilla a la vista. Doce mesas, todas cerca de la acción.">Low light, leather, premium wood and the grill in view. Twelve tables, all of them close to the action.</p>
         </div>
       </article>
+    </div>
     </div>
   </section>
 
@@ -522,41 +650,39 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
   <section class="book" id="book">
     <div class="wrap book-grid">
       <div class="rv">
-        <p class="eyebrow" style="color:var(--gold)" data-en="Turn the clock" data-es="Gira el reloj">Turn the clock</p>
+        <p class="eyebrow" data-en="Reservations" data-es="Reservas">Reservations</p>
         <h2 data-en="Save us a table" data-es="Guárdanos una mesa">Save us a table</h2>
-        <p class="lede" data-en="Drag the hand, or use the buttons. Pick a day, tell us how many, and we will have the candles ready." data-es="Arrastra la aguja o usa los botones. Elige el día, dinos cuántos son y tendremos las velas listas.">Drag the hand, or use the buttons. Pick a day, tell us how many, and we will have the candles ready.</p>
+        <p class="lede" data-en="Turn the clock by hand, or tap a time. Pick a day, tell us how many, and we will have the candles ready." data-es="Gira el reloj con la mano o toca una hora. Elige el día, dinos cuántos son y tendremos las velas listas.">Turn the clock by hand, or tap a time. Pick a day, tell us how many, and we will have the candles ready.</p>
         <div class="dialbox">
           <svg class="dial" id="dial" viewBox="0 0 200 200" role="img" aria-label="Clock time picker">
-            <circle cx="100" cy="100" r="96" fill="#2b1a10"/>
-            <circle cx="100" cy="100" r="96" fill="none" stroke="#e8a33d" stroke-opacity=".35" stroke-width="2"/>
-            <g font-family="Archivo,sans-serif" font-weight="800" font-size="19" fill="#f7f1e3" text-anchor="middle">
-              <text x="100" y="34">12</text><text x="166" y="107">3</text><text x="100" y="180">6</text><text x="34" y="107">9</text>
+            <circle cx="100" cy="100" r="97" fill="#14110d"/>
+            <circle cx="100" cy="100" r="97" fill="none" stroke="#c9c4bb" stroke-opacity=".28" stroke-width="1.5"/>
+            <circle cx="100" cy="100" r="86" fill="none" stroke="#c9c4bb" stroke-opacity=".4" stroke-width="7" stroke-dasharray="2.5 42.53"/>
+            <g font-family="'Playfair Display',serif" font-weight="600" font-size="19" fill="#f2ead8" text-anchor="middle">
+              <text x="100" y="36">12</text><text x="166" y="107">3</text><text x="100" y="180">6</text><text x="34" y="107">9</text>
             </g>
             <g id="dialHand">
-              <line x1="100" y1="100" x2="100" y2="42" stroke="#e8a33d" stroke-width="6" stroke-linecap="round"/>
-              <circle cx="100" cy="42" r="9" fill="#e8a33d"/>
+              <line x1="100" y1="100" x2="100" y2="42" stroke="#D97736" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="100" cy="42" r="8.5" fill="#D97736"/>
             </g>
-            <circle cx="100" cy="100" r="10" fill="#f7f1e3"/>
+            <circle cx="100" cy="100" r="9" fill="#c9c4bb"/>
+            <circle cx="100" cy="100" r="4" fill="#14110d"/>
           </svg>
           <div>
-            <div class="timebig" id="timeLabel">7:00 PM</div>
-            <p style="opacity:.65;font-size:13.5px;margin-top:4px" data-en="Kitchen till 11 PM · Grill till midnight" data-es="Cocina hasta las 11 PM · Parrilla hasta medianoche">Kitchen till 11 PM · Grill till midnight</p>
+            <div class="timebig"><span id="timeLabel">7:00 PM</span><small data-en="Kitchen till 11 PM · Grill till midnight" data-es="Cocina hasta las 11 PM · Parrilla hasta medianoche">Kitchen till 11 PM · Grill till midnight</small></div>
             <div class="stepper">
               <button type="button" id="tMinus" aria-label="Earlier time">−</button>
               <button type="button" id="tPlus" aria-label="Later time">+</button>
             </div>
           </div>
         </div>
+        <div class="slots" id="slotRow" role="group" aria-label="Available times"></div>
       </div>
       <form class="bookform rv" id="bookForm" novalidate>
+        <p class="bsum" id="bookSummary" aria-live="polite"></p>
         <div>
           <label data-en="Day" data-es="Día">Day</label>
-          <div class="chips" id="dayChips">
-            <button type="button" class="chip" data-day="Today" aria-pressed="true" data-en="Today" data-es="Hoy">Today</button>
-            <button type="button" class="chip" data-day="Tomorrow" aria-pressed="false" data-en="Tomorrow" data-es="Mañana">Tomorrow</button>
-            <button type="button" class="chip" data-day="This Friday" aria-pressed="false" data-en="This Friday" data-es="Este viernes">This Friday</button>
-            <button type="button" class="chip" data-day="This Saturday" aria-pressed="false" data-en="This Saturday" data-es="Este sábado">This Saturday</button>
-          </div>
+          <div class="chips" id="dayChips"></div>
         </div>
         <div class="frow">
           <div>
@@ -566,9 +692,9 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
           <div>
             <label for="fRoom" data-en="Where" data-es="Dónde">Where</label>
             <select id="fRoom">
-              <option data-en="Garden" data-es="Jardín">Garden</option>
-              <option data-en="Fire room" data-es="Salón del fuego">Fire room</option>
-              <option data-en="No preference" data-es="Sin preferencia">No preference</option>
+              <option value="Garden" data-en="The Garden Room" data-es="El Salón Jardín">The Garden Room</option>
+              <option value="Fire room" data-en="The Fire Room" data-es="El Salón del Fuego">The Fire Room</option>
+              <option value="No preference" data-en="No preference" data-es="Sin preferencia">No preference</option>
             </select>
           </div>
         </div>
@@ -577,10 +703,10 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
           <div><label for="fPhone" data-en="Your phone" data-es="Tu teléfono">Your phone</label><input id="fPhone" type="tel" autocomplete="tel" required></div>
         </div>
         <div>
-          <label for="fNotes" data-en="Anything we should know?" data-es="¿Algo que debamos saber?">Anything we should know?</label>
+          <label for="fNotes" data-en="Special requests" data-es="Peticiones especiales">Special requests</label>
           <textarea id="fNotes"></textarea>
         </div>
-        <button class="btn btn-gold" type="submit" style="justify-content:center" data-en="Book this table" data-es="Reservar esta mesa">Book this table</button>
+        <button class="btn btn-ember" type="submit" style="justify-content:center" data-en="Book this table" data-es="Reservar esta mesa">Book this table</button>
         <p class="form-ok" id="formOk" role="status"></p>
       </form>
     </div>
@@ -593,8 +719,8 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
     <div class="close-in wrap">
       <h2 class="rv"><span data-en="The grill stays on" data-es="La parrilla sigue">The grill stays on</span><br><em data-en="until midnight." data-es="hasta medianoche.">until midnight.</em></h2>
       <div class="close-cta rv">
-        <a class="btn btn-gold" href="#book" data-en="Book a table" data-es="Reservar mesa">Book a table</a>
-        <a class="btn btn-ghost" style="color:#f7f1e3" href="https://wa.me/13055550100" target="_blank" rel="noopener" data-en="Message us on WhatsApp" data-es="Escríbenos por WhatsApp">Message us on WhatsApp</a>
+        <a class="btn btn-ember" href="#book" data-en="Book a table" data-es="Reservar mesa">Book a table</a>
+        <a class="btn btn-ghost" href="https://wa.me/13055550100" target="_blank" rel="noopener" data-en="Message us on WhatsApp" data-es="Escríbenos por WhatsApp">Message us on WhatsApp</a>
       </div>
       <div class="visit">
         <div>
@@ -631,24 +757,95 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
 (function(){
   "use strict";
   document.documentElement.classList.add('anim');
+  var lang='en';
+  var reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function money(n){return '$'+n.toFixed(0)}
+  function fmtTime(mins){
+    var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM',h12=h%12; if(h12===0)h12=12;
+    return h12+':'+(m<10?'0':'')+m+' '+ap;
+  }
+  function L(obj){ return obj[lang]; }
 
-  /* ---------- day to night scroll light ---------- */
+  /* ================= MENU DATA — EDIT THE MENU HERE =================
+     One entry per dish. price = base portion price (example prices).
+     portions: label + delta added to the base price. ing/alg in EN + ES. */
+  var MENU={
+    ribeye:{price:62,img:'29095927',portions:[{label:{en:'300 gm',es:'300 gm'},delta:0},{label:{en:'400 gm',es:'400 gm'},delta:14}],
+      name:{en:'Bone-in Ribeye',es:'Ribeye con hueso'},
+      long:{en:'Dry-aged in-house for 45 days, finished over oak embers and rested on the bone. The deepest flavor on the menu.',es:'Madurado en casa por 45 días, terminado sobre brasas de roble y reposado con el hueso. El sabor más profundo del menú.'},
+      ing:{en:'Dry-aged beef, flaked sea salt, cracked black pepper, oak smoke',es:'Carne madurada, sal marina en escamas, pimienta negra molida, humo de roble'},
+      alg:{en:'None declared',es:'Sin alérgenos declarados'}},
+    tomahawk:{price:118,img:'36750232',portions:[{label:{en:'900 gm · for two',es:'900 gm · para dos'},delta:0},{label:{en:'1.2 kg · for three',es:'1.2 kg · para tres'},delta:36}],
+      name:{en:'Tomahawk for Two',es:'Tomahawk para dos'},
+      long:{en:'A long-bone ribeye carved at the table. Built for the middle of the table and a slow evening.',es:'Un ribeye de hueso largo cortado en la mesa. Pensado para el centro de la mesa y una noche sin prisa.'},
+      ing:{en:'Dry-aged beef, flaked sea salt, rosemary, oak smoke',es:'Carne madurada, sal marina en escamas, romero, humo de roble'},
+      alg:{en:'None declared',es:'Sin alérgenos declarados'}},
+    filet:{price:54,img:'4661888',portions:[{label:{en:'250 gm',es:'250 gm'},delta:0},{label:{en:'300 gm',es:'300 gm'},delta:10}],
+      name:{en:'Filet Mignon',es:'Filet mignon'},
+      long:{en:'The center cut, seared hard and basted in bone-marrow butter. The softest bite in the house.',es:'El corte central, sellado fuerte y bañado en mantequilla de tuétano. El bocado más suave de la casa.'},
+      ing:{en:'Beef tenderloin, bone-marrow butter, thyme, flaked sea salt',es:'Lomo de res, mantequilla de tuétano, tomillo, sal marina en escamas'},
+      alg:{en:'Milk',es:'Leche'}},
+    strip:{price:48,img:'36682999',portions:[{label:{en:'300 gm',es:'300 gm'},delta:0},{label:{en:'400 gm',es:'400 gm'},delta:12}],
+      name:{en:'New York Strip',es:'New York strip'},
+      long:{en:'A firm, beefy cut under a cracked-pepper crust, with onions that spent their evening in the embers.',es:'Un corte firme y con carácter bajo una costra de pimienta, con cebollas que pasaron la noche en las brasas.'},
+      ing:{en:'Beef strip loin, cracked peppercorns, ember-roasted onion, flaked sea salt',es:'Bife de chorizo, pimienta molida gruesa, cebolla asada a la brasa, sal marina en escamas'},
+      alg:{en:'None declared',es:'Sin alérgenos declarados'}},
+    porterhouse:{price:84,img:'31224908',portions:[{label:{en:'800 gm',es:'800 gm'},delta:0},{label:{en:'1 kg',es:'1 kg'},delta:22}],
+      name:{en:'Porterhouse',es:'Porterhouse'},
+      long:{en:'The T-bone\u2019s bigger brother: strip on one side of the bone, tenderloin on the other. Order it when the table cannot agree.',es:'El hermano mayor del T-bone: bife a un lado del hueso, lomo al otro. Pídelo cuando la mesa no se pone de acuerdo.'},
+      ing:{en:'Dry-aged beef, flaked sea salt, cracked black pepper, dried chili',es:'Carne madurada, sal marina en escamas, pimienta negra molida, chile seco'},
+      alg:{en:'None declared',es:'Sin alérgenos declarados'}},
+    tbone:{price:68,img:'29095939',portions:[{label:{en:'700 gm',es:'700 gm'},delta:0},{label:{en:'900 gm',es:'900 gm'},delta:16}],
+      name:{en:'T-Bone',es:'T-Bone'},
+      long:{en:'Tenderloin and strip on one bone, with any two sides and any two sauces. The signature — it hits the fire the minute you sit down.',es:'Lomo y bife en un solo hueso, con dos acompañantes y dos salsas a elegir. El de la casa: entra al fuego en cuanto te sientas.'},
+      ing:{en:'Dry-aged beef, flaked sea salt, cracked black pepper, choice of sides and sauces',es:'Carne madurada, sal marina en escamas, pimienta negra molida, acompañantes y salsas a elegir'},
+      alg:{en:'Depends on sides and sauces — ask us',es:'Depende de los acompañantes y salsas — pregúntanos'}},
+    burrata:{price:19,img:'30882828',portions:[{label:{en:'To share',es:'Para compartir'},delta:0},{label:{en:'Double',es:'Doble'},delta:16}],
+      name:{en:'Burrata & Heirloom Tomato',es:'Burrata y tomate heirloom'},
+      long:{en:'Creamy burrata over heirloom tomatoes with basil oil, aged balsamic and grilled bread. The calm before the fire.',es:'Burrata cremosa sobre tomates heirloom con aceite de albahaca, balsámico añejo y pan a la parrilla. La calma antes del fuego.'},
+      ing:{en:'Burrata, heirloom tomato, basil oil, aged balsamic, grilled bread',es:'Burrata, tomate heirloom, aceite de albahaca, balsámico añejo, pan a la parrilla'},
+      alg:{en:'Milk, gluten (bread)',es:'Leche, gluten (pan)'}},
+    octopus:{price:24,img:'39452706',portions:[{label:{en:'Regular',es:'Regular'},delta:0},{label:{en:'Large',es:'Grande'},delta:8}],
+      name:{en:'Charred Octopus',es:'Pulpo a la brasa'},
+      long:{en:'Kissed by the coals until the edges crisp: smoked paprika, crispy potato and a whisper of lemon ash.',es:'Besado por las brasas hasta que los bordes crujen: pimentón ahumado, papa crocante y un toque de ceniza de limón.'},
+      ing:{en:'Octopus, smoked paprika, potato, lemon ash, olive oil',es:'Pulpo, pimentón ahumado, papa, ceniza de limón, aceite de oliva'},
+      alg:{en:'Mollusks',es:'Moluscos'}},
+    oldfashioned:{price:17,img:'29707925',portions:[{label:{en:'Classic',es:'Clásico'},delta:0},{label:{en:'Double',es:'Doble'},delta:15}],
+      name:{en:'Smoked Old Fashioned',es:'Old fashioned ahumado'},
+      long:{en:'Bourbon under a cap of oak smoke, lifted at your table. Demerara, orange oils, one big cube.',es:'Bourbon bajo una capa de humo de roble, destapado en tu mesa. Demerara, aceites de naranja, un cubo grande.'},
+      ing:{en:'Bourbon, demerara, bitters, orange oils, oak smoke',es:'Bourbon, demerara, amargos, aceites de naranja, humo de roble'},
+      alg:{en:'Alcohol',es:'Alcohol'}},
+    red:{price:16,img:'11898906',portions:[{label:{en:'Glass',es:'Copa'},delta:0},{label:{en:'Bottle',es:'Botella'},delta:58}],
+      name:{en:'Sommelier\u2019s Red',es:'Tinto del sommelier'},
+      long:{en:'Whatever the sommelier has open tonight, chosen to stand up to the fire. Ask what is pouring before you commit.',es:'Lo que el sommelier tenga abierto esta noche, elegido para acompañar el fuego. Pregunta qué se está sirviendo antes de decidir.'},
+      ing:{en:'Red wine — the pour changes nightly',es:'Vino tinto — la copa cambia cada noche'},
+      alg:{en:'Sulfites, alcohol',es:'Sulfitos, alcohol'}},
+    tart:{price:14,img:'30181075',portions:[{label:{en:'Slice',es:'Porción'},delta:0},{label:{en:'Whole tart',es:'Tarta entera'},delta:64}],
+      name:{en:'Dark Chocolate Tart',es:'Tarta de chocolate oscuro'},
+      long:{en:'Bitter dark chocolate, salted caramel and a cocoa-nib crunch. Small, dense, and exactly enough.',es:'Chocolate oscuro amargo, caramelo salado y crocante de cacao. Pequeña, densa y exactamente suficiente.'},
+      ing:{en:'Dark chocolate, salted caramel, cocoa nib, pastry crust',es:'Chocolate oscuro, caramelo salado, nibs de cacao, masa de tarta'},
+      alg:{en:'Gluten, egg, milk',es:'Gluten, huevo, leche'}},
+    cheesecake:{price:13,img:'17303221',portions:[{label:{en:'Slice',es:'Porción'},delta:0},{label:{en:'Whole cake',es:'Tarta entera'},delta:58}],
+      name:{en:'Burnt Basque Cheesecake',es:'Tarta de queso vasca quemada'},
+      long:{en:'Caramelized on top, almost custard in the middle, with plums that soaked up something good.',es:'Caramelizada por encima, casi natilla en el centro, con ciruelas que absorbieron algo bueno.'},
+      ing:{en:'Cream cheese, cream, eggs, sugar, macerated plums',es:'Queso crema, crema, huevos, azúcar, ciruelas maceradas'},
+      alg:{en:'Milk, egg, gluten',es:'Leche, huevo, gluten'}}
+  };
+  function dishImg(id,w){ return 'https://images.pexels.com/photos/'+MENU[id].img+'/pexels-photo-'+MENU[id].img+'.jpeg?auto=compress&cs=tinysrgb&w='+(w||800); }
+  function unitPrice(id,p){ return MENU[id].price + MENU[id].portions[p].delta; }
+
+  /* ---------- day to night scroll light + the show ---------- */
   var stops=[
-    {p:0.00,bg:[247,241,227],ink:[34,26,17]},
-    {p:0.30,bg:[243,226,188],ink:[43,29,13]},
-    {p:0.55,bg:[214,164,96], ink:[46,26,8]},
-    {p:0.78,bg:[110,66,32],  ink:[250,240,222]},
-    {p:1.00,bg:[23,16,11],   ink:[247,241,227]}
+    {p:0.00,bg:[43,32,22]}, {p:0.30,bg:[34,26,19]}, {p:0.55,bg:[24,19,14]},
+    {p:0.78,bg:[16,13,10]}, {p:1.00,bg:[8,8,8]}
   ];
   function lerp(a,b,t){return Math.round(a+(b-a)*t)}
   function mix(c1,c2,t){return [lerp(c1[0],c2[0],t),lerp(c1[1],c2[1],t),lerp(c1[2],c2[2],t)]}
   var clockLabel=document.getElementById('clockLabel');
-  var reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var heroImg=document.querySelector('.hero-photo img');
   var roomImgs=Array.prototype.slice.call(document.querySelectorAll('.room img'));
-  var storyImg=document.querySelector('.story img.bg');
-
-  /* ---------- the pinned show (MOTION-MAP S1-S7) ---------- */
+  var storySec=document.querySelector('.story'), storyImg=storySec?storySec.querySelector('img.bg'):null;
+  var storySweep=document.getElementById('storySweep');
   var showStage=document.getElementById('showStage');
   var showTrack=showStage?showStage.parentElement:null;
   var beatA=showStage?showStage.querySelector('.beat-a'):null;
@@ -665,12 +862,8 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
   function setBeat(key,on){
     if(beatState[key]===on) return; beatState[key]=on;
     if(key==='a'&&beatA) beatA.classList.toggle('on',on);
-    if(key==='b'&&beatB) beatB.classList.toggle('on',on);
+    if(key==='b'){ if(beatB) beatB.classList.toggle('on',on); if(showStage) showStage.classList.toggle('ph-b',on); }
     if(key==='c'&&showStage) showStage.classList.toggle('ph-c',on);
-  }
-  function fmtTime(mins){
-    var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM',h12=h%12; if(h12===0)h12=12;
-    return h12+':'+(m<10?'0':'')+m+' '+ap;
   }
   var ticking=false;
   function paint(){
@@ -680,11 +873,9 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
     var a=stops[0],b=stops[stops.length-1];
     for(var i=0;i<stops.length-1;i++){ if(p>=stops[i].p&&p<=stops[i+1].p){a=stops[i];b=stops[i+1];break;} }
     var t=(p-a.p)/Math.max(.0001,(b.p-a.p));
-    var bg=mix(a.bg,b.bg,t),ink=mix(a.ink,b.ink,t);
+    var bg=mix(a.bg,b.bg,t);
     document.body.style.backgroundColor='rgb('+bg.join(',')+')';
-    document.body.style.color='rgb('+ink.join(',')+')';
-    document.querySelector('header.site').style.setProperty('--sky','rgb('+bg.join(',')+')');
-    if(clockLabel){ clockLabel.textContent=fmtTime(Math.round(720+ p*660)); }
+    if(clockLabel){ clockLabel.textContent=fmtTime(Math.round(720+p*660)); }
     var hpOverride=null;
     if(showOn){
       var tr=showTrack.getBoundingClientRect();
@@ -692,23 +883,19 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
       var sp=total>0?clamp01(-tr.top/total):0;
       hpOverride=clamp01(sp/0.55);
       var baseT=window.innerWidth>900?'translateY(-50%) ':'';
-      /* S2 push-in: the board grows toward you, then slides off as the plate arrives */
       var pushA=clamp01(sp/0.34);
       var bOut=easeOut(clamp01((sp-0.30)/0.12));
-      boardEl.style.transform=baseT+'translateX('+(-36*bOut).toFixed(2)+'%) scale('+(1+0.16*pushA-0.05*bOut).toFixed(3)+')';
+      boardEl.style.transform=baseT+'translateX('+(-25*bOut).toFixed(2)+'%) scale('+(1+0.16*pushA-0.05*bOut).toFixed(3)+')';
       boardEl.style.opacity=String(1-clamp01((sp-0.35)/0.07));
-      /* S3/S4 set-down: plate glides in rotated, settles, drifts, then sinks under the candles */
       var pIn=easeOut(clamp01((sp-0.30)/0.15));
       var pOut=clamp01((sp-0.66)/0.12);
       var drift=clamp01((sp-0.45)/0.25);
       plateEl.style.transform=baseT+'translateX('+(38*(1-pIn)).toFixed(2)+'%) translateY('+(16*pOut).toFixed(2)+'%) rotate('+(-5*(1-pIn)+1.2*drift).toFixed(2)+'deg) scale('+(0.94+0.06*pIn).toFixed(3)+')';
       plateEl.style.opacity=String(Math.min(1,pIn*1.5)*(1-pOut));
-      /* S6/S7: the candle scene rises over the plate */
       var cIn=easeOut(clamp01((sp-0.64)/0.16));
       candlesEl.style.opacity=String(cIn);
       candlesEl.style.visibility=cIn>0?'visible':'hidden';
       candlesEl.style.transform='translateY('+((1-cIn)*5).toFixed(2)+'%) scale('+(1.10-0.10*cIn).toFixed(3)+')';
-      /* S5: the light sweep — a warm wash that travels across the show */
       var swP=clamp01((sp-0.12)/0.76);
       lightEl.style.opacity=(0.8*Math.sin(swP*Math.PI)).toFixed(3);
       lightEl.style.transform='translateX('+(-26+52*swP).toFixed(1)+'%)';
@@ -716,42 +903,65 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
     }
     if(!reduceMotion){
       var vh=window.innerHeight;
-      /* the hero PHOTO itself travels noon -> gold -> candlelight over the first screens */
       if(heroImg){
         var hp=hpOverride!==null?hpOverride:Math.min(1,Math.max(0,window.scrollY/(vh*1.5)));
         heroImg.style.filter='brightness('+(1.06-0.52*hp).toFixed(3)+') sepia('+(0.06+0.44*hp).toFixed(3)+') saturate('+(1.02+0.18*hp-0.30*hp*hp).toFixed(3)+') contrast('+(1+0.06*hp).toFixed(3)+')';
       }
-      /* rooms drift against the page */
       for(var ri=0;ri<roomImgs.length;ri++){
         var rr=roomImgs[ri].parentElement.getBoundingClientRect();
         if(rr.bottom<-80||rr.top>vh+80) continue;
         var rc=(rr.top+rr.height/2-vh/2)/vh;
         roomImgs[ri].style.transform='scale(1.09) translateY('+(rc*-20).toFixed(1)+'px)';
       }
-      /* the ember field breathes: slow scrub-zoom while the story is on screen */
-      if(storyImg){
-        var sr=storyImg.parentElement.getBoundingClientRect();
+      if(storyImg&&storySec){
+        var sr=storySec.getBoundingClientRect();
         if(sr.bottom>-80&&sr.top<vh+80){
           var sc2=(sr.top+sr.height/2-vh/2)/vh;
           storyImg.style.transform='scale('+(1.13-0.05*Math.max(0,1-Math.abs(sc2))).toFixed(3)+') translateY('+(sc2*-14).toFixed(1)+'px)';
+          if(storySweep){
+            var swp=clamp01(1-(sr.top+sr.height*0.5)/ (vh+sr.height));
+            storySweep.style.opacity=(0.9*Math.sin(clamp01((sr.top*-1+vh)/ (vh+sr.height))*Math.PI)).toFixed(3);
+            storySweep.style.transform='translateX('+(-24+48*swp).toFixed(1)+'%)';
+          }
         }
       }
     }
   }
   window.addEventListener('scroll',function(){ if(!ticking){ticking=true;requestAnimationFrame(paint);} },{passive:true});
   window.addEventListener('resize',paint);
-  paint();
+
+  /* ---------- story embers (floating particles) ---------- */
+  var embersBox=document.getElementById('storyEmbers');
+  if(embersBox&&!reduceMotion){
+    for(var ei=0;ei<16;ei++){
+      var s=document.createElement('i');
+      var sz=(3+Math.random()*3.5).toFixed(1);
+      s.style.left=(2+Math.random()*94).toFixed(1)+'%';
+      s.style.width=sz+'px'; s.style.height=sz+'px';
+      s.style.animationDuration=(7+Math.random()*8).toFixed(1)+'s';
+      s.style.animationDelay=(Math.random()*12).toFixed(1)+'s';
+      embersBox.appendChild(s);
+    }
+  }
 
   /* ---------- reveals ---------- */
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){e.target.classList.add('in'); io.unobserve(e.target);} });},{threshold:.12});
     document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+    var storyIO=new IntersectionObserver(function(es){es.forEach(function(e){ storySec.classList.toggle('on',e.isIntersecting); });},{threshold:.05});
+    if(storySec) storyIO.observe(storySec);
+    var kbSec=document.querySelector('.close-sec');
+    if(kbSec){ var kbio=new IntersectionObserver(function(es){es.forEach(function(e){ kbSec.classList.toggle('kb-on',e.isIntersecting); });},{threshold:.05}); kbio.observe(kbSec); }
+    var trayEl=document.getElementById('tray'), miniSet={};
+    if(trayEl){ var mkio=new IntersectionObserver(function(es){es.forEach(function(e){ miniSet[e.target.className]=e.isIntersecting; trayEl.classList.toggle('mini',!!(miniSet['book']||miniSet['close-sec'])); });},{threshold:.1});
+      var b1=document.querySelector('.book'), b2=document.querySelector('.close-sec'); if(b1)mkio.observe(b1); if(b2)mkio.observe(b2); }
   } else {
     document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});
+    if(storySec) storySec.classList.add('on');
   }
   setTimeout(function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});},2500);
 
-  /* ---------- menu items: staggered reveals, replayed on every tab switch ---------- */
+  /* ---------- menu panels: set-down cascade, replayed on tab switch ---------- */
   document.querySelectorAll('[data-panel]').forEach(function(p){
     p.querySelectorAll('.dish').forEach(function(d,i){ d.style.transitionDelay=Math.min(i*70,560)+'ms'; });
   });
@@ -761,65 +971,6 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
     void p.offsetWidth;
     requestAnimationFrame(function(){ requestAnimationFrame(function(){ ds.forEach(function(d){d.classList.add('in');}); }); });
   }
-
-  /* ---------- spotlight dish: photo answers the button ---------- */
-  var spotPhoto=document.querySelector('.spot-photo'), spotBtn=document.querySelector('.beat-b .addbtn');
-  if(spotPhoto&&spotBtn){
-    var litOn=function(){spotPhoto.classList.add('lit');}, litOff=function(){spotPhoto.classList.remove('lit');};
-    spotBtn.addEventListener('mouseenter',litOn); spotBtn.addEventListener('mouseleave',litOff);
-    spotBtn.addEventListener('focus',litOn); spotBtn.addEventListener('blur',litOff);
-    spotBtn.addEventListener('click',function(){ litOn(); setTimeout(litOff,1100); });
-  }
-
-  /* ---------- closing embers: ken burns only while on screen ---------- */
-  var kbSec=document.querySelector('.close-sec');
-  if(kbSec&&'IntersectionObserver' in window){
-    var kbio=new IntersectionObserver(function(es){es.forEach(function(e){ kbSec.classList.toggle('kb-on',e.isIntersecting); });},{threshold:.05});
-    kbio.observe(kbSec);
-  } else if(kbSec){ kbSec.classList.add('kb-on'); }
-
-  /* ---------- pre-order tray ---------- */
-  var order={}; // name -> {price, qty}
-  var tray=document.getElementById('tray'), trayList=document.getElementById('trayList'), trayTotal=document.getElementById('trayTotal');
-  var notes=document.getElementById('fNotes');
-  function money(n){return '$'+n.toFixed(0)}
-  var shownTotal=0, totalAnim=null;
-  function tickTotal(target){
-    if(totalAnim) cancelAnimationFrame(totalAnim);
-    if(reduceMotion){ shownTotal=target; trayTotal.textContent=money(target); return; }
-    var from=shownTotal, start=null;
-    (function stepFn(ts){
-      if(!start) start=ts;
-      var t=Math.min(1,(ts-start)/450), v=from+(target-from)*(1-Math.pow(1-t,3));
-      trayTotal.textContent=money(Math.round(v));
-      if(t<1){ totalAnim=requestAnimationFrame(stepFn); } else { shownTotal=target; trayTotal.textContent=money(target); }
-    })(performance.now());
-  }
-  function renderTray(){
-    var names=Object.keys(order), total=0, count=0, html='';
-    names.forEach(function(n){ total+=order[n].price*order[n].qty; count+=order[n].qty;
-      html+='<li><span>'+n+' × '+order[n].qty+'</span><span>'+money(order[n].price*order[n].qty)+' <button type="button" data-remove="'+n+'" aria-label="Remove '+n+'">×</button></span></li>'; });
-    trayList.innerHTML=html;
-    tickTotal(total);
-    tray.classList.toggle('show',count>0);
-    document.querySelectorAll('[data-add]').forEach(function(b){
-      var on=!!order[b.getAttribute('data-name')];
-      b.classList.toggle('in',on); if(b.classList.contains('addbtn')){ b.classList.toggle('added',on); }
-    });
-    if(notes){ notes.value = count? ('Pre-order: '+names.map(function(n){return n+' × '+order[n].qty}).join(', ')+' — '+money(total)+' (example prices)') : ''; }
-  }
-  document.addEventListener('click',function(e){
-    var add=e.target.closest('[data-add]');
-    if(add){ var n=add.getAttribute('data-name'), pr=parseFloat(add.getAttribute('data-price'));
-      if(order[n]){ order[n].qty++; } else { order[n]={price:pr,qty:1}; } renderTray();
-      tray.classList.remove('pop'); void tray.offsetWidth; tray.classList.add('pop');
-      var dishEl=add.closest('.dish'); if(dishEl){ var dim=dishEl.querySelector('img'); if(dim){ dim.classList.remove('pop'); void dim.offsetWidth; dim.classList.add('pop'); } }
-      return; }
-    var rem=e.target.closest('[data-remove]');
-    if(rem){ var rn=rem.getAttribute('data-remove'); if(order[rn]){ order[rn].qty--; if(order[rn].qty<=0) delete order[rn]; } renderTray(); }
-  });
-
-  /* ---------- menu tabs ---------- */
   document.querySelectorAll('.tab').forEach(function(tab){
     tab.addEventListener('click',function(){
       document.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-selected','false');});
@@ -829,7 +980,16 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
     });
   });
 
-  /* ---------- menu spotlight disc (MOTION-MAP S8) ---------- */
+  /* ---------- spotlight: the signature photo answers its button ---------- */
+  var spotPhoto=document.querySelector('.spot-photo'), spotBtn=document.querySelector('.beat-b .addbtn');
+  if(spotPhoto&&spotBtn){
+    var litOn=function(){spotPhoto.classList.add('lit');}, litOff=function(){spotPhoto.classList.remove('lit');};
+    spotBtn.addEventListener('mouseenter',litOn); spotBtn.addEventListener('mouseleave',litOff);
+    spotBtn.addEventListener('focus',litOn); spotBtn.addEventListener('blur',litOff);
+    spotBtn.addEventListener('click',function(){ litOn(); setTimeout(litOff,1100); });
+  }
+
+  /* ---------- menu disc: circular photo follows the rows ---------- */
   document.querySelectorAll('.dish').forEach(function(d){
     d.addEventListener('mouseenter',function(){
       document.querySelectorAll('.dish.lit').forEach(function(x){x.classList.remove('lit');});
@@ -858,13 +1018,140 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
     document.querySelectorAll('.tab').forEach(function(t){ t.addEventListener('click',discOff); });
   }
 
-  /* ---------- clock dial booking ---------- */
+  /* ================= ORDER SYSTEM =================
+     order: key "dishId|portionIdx" -> {id, p, qty}. Single source of truth;
+     every counter on the page renders from this object. */
+  var order={};
+  var tray=document.getElementById('tray'), trayList=document.getElementById('trayList'), trayTotal=document.getElementById('trayTotal');
+  var notes=document.getElementById('fNotes');
+  function orderTotal(){ var t=0; Object.keys(order).forEach(function(k){ t+=unitPrice(order[k].id,order[k].p)*order[k].qty; }); return t; }
+  function orderCount(){ var c=0; Object.keys(order).forEach(function(k){ c+=order[k].qty; }); return c; }
+  function orderLineText(){
+    var names=Object.keys(order);
+    if(!names.length) return '';
+    var items=names.map(function(k){ var o=order[k]; return L(MENU[o.id].name)+' ('+L(MENU[o.id].portions[o.p].label)+') × '+o.qty; }).join(', ');
+    return (lang==='es'?'Pre-orden: ':'Pre-order: ')+items+' — '+money(orderTotal())+(lang==='es'?' (precios de ejemplo)':' (example prices)');
+  }
+  var shownTotal=0, totalAnim=null;
+  function tickTotal(target){
+    if(totalAnim) cancelAnimationFrame(totalAnim);
+    if(reduceMotion){ shownTotal=target; trayTotal.textContent=money(target); return; }
+    var from=shownTotal, start=null;
+    (function stepFn(ts){
+      if(!start) start=ts;
+      var t=Math.min(1,(ts-start)/450), v=from+(target-from)*(1-Math.pow(1-t,3));
+      trayTotal.textContent=money(Math.round(v));
+      if(t<1){ totalAnim=requestAnimationFrame(stepFn); } else { shownTotal=target; trayTotal.textContent=money(target); }
+    })(performance.now());
+  }
+  var lastPreLine='';
+  function syncNotes(){
+    var line=orderLineText();
+    var cur=notes.value;
+    var rest=cur;
+    if(lastPreLine&&cur.indexOf(lastPreLine)===0){ rest=cur.slice(lastPreLine.length).replace(/^\n+/,''); }
+    else if(lastPreLine){ rest=''; }
+    notes.value=line?(line+(rest?'\n'+rest:'')):rest;
+    lastPreLine=line;
+  }
+  function renderTray(pop){
+    var keys=Object.keys(order), html='';
+    keys.forEach(function(k){ var o=order[k];
+      html+='<li><span class="t-name">'+L(MENU[o.id].name)+'<small>'+L(MENU[o.id].portions[o.p].label)+' · '+money(unitPrice(o.id,o.p))+'</small></span>'
+        +'<span class="t-right"><span class="t-step"><button type="button" data-dec="'+k+'" aria-label="One less">−</button><output>'+o.qty+'</output><button type="button" data-inc="'+k+'" aria-label="One more">+</button></span>'
+        +'<span class="t-line">'+money(unitPrice(o.id,o.p)*o.qty)+'</span><button type="button" class="t-x" data-x="'+k+'" aria-label="Remove">×</button></span></li>'; });
+    trayList.innerHTML=html;
+    tickTotal(orderTotal());
+    tray.classList.toggle('show',keys.length>0);
+    document.querySelectorAll('[data-add]').forEach(function(b){
+      var id=b.getAttribute('data-dish');
+      var on=keys.some(function(k){ return order[k].id===id; });
+      b.classList.toggle('in',on); if(b.classList.contains('addbtn')) b.classList.toggle('added',on);
+    });
+    syncNotes();
+    renderSummary();
+    if(pop){ tray.classList.remove('pop'); void tray.offsetWidth; tray.classList.add('pop'); }
+  }
+  function addToOrder(id,p,qty){
+    var k=id+'|'+p;
+    if(order[k]) order[k].qty+=qty; else order[k]={id:id,p:p,qty:qty};
+    renderTray(true);
+  }
+
+  /* ---------- dish detail sheet ---------- */
+  var sheet=document.getElementById('sheet'), sheetBack=document.getElementById('sheetBack');
+  var sh={id:null,p:0,qty:1}, lastFocus=null;
+  var elName=document.getElementById('sheetName'), elPrice=document.getElementById('sheetPrice'),
+      elDesc=document.getElementById('sheetDesc'), elIng=document.getElementById('sheetIng'),
+      elAlg=document.getElementById('sheetAlg'), elPor=document.getElementById('sheetPortions'),
+      elQty=document.getElementById('sheetQty'), elAdd=document.getElementById('sheetAdd'),
+      elImg=document.getElementById('sheetImg');
+  function renderSheet(){
+    if(!sh.id) return;
+    var d=MENU[sh.id];
+    elImg.setAttribute('src',dishImg(sh.id,900));
+    elImg.setAttribute('alt',L(d.name));
+    elName.textContent=L(d.name);
+    elPrice.textContent=money(unitPrice(sh.id,sh.p))+' · '+L(d.portions[sh.p].label);
+    elDesc.textContent=L(d.long);
+    elIng.textContent=L(d.ing);
+    elAlg.textContent=L(d.alg);
+    elPor.innerHTML=d.portions.map(function(po,i){
+      var lab=L(po.label)+(po.delta?' · +'+money(po.delta):'');
+      return '<button type="button" class="pchip" data-por="'+i+'" aria-pressed="'+(i===sh.p)+'">'+lab+'</button>';
+    }).join('');
+    elQty.textContent=sh.qty;
+    elAdd.textContent=(lang==='es'?'Agregar a la pre-orden · ':'Add to pre-order · ')+money(unitPrice(sh.id,sh.p)*sh.qty);
+  }
+  function openSheet(id){
+    if(!MENU[id]) return;
+    sh={id:id,p:0,qty:1}; lastFocus=document.activeElement;
+    renderSheet();
+    sheet.hidden=false;
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){ sheet.classList.add('open'); sheetBack.classList.add('open'); }); });
+    document.getElementById('sheetClose').focus();
+  }
+  function closeSheet(){
+    sheet.classList.remove('open'); sheetBack.classList.remove('open');
+    setTimeout(function(){ sheet.hidden=true; },480);
+    if(lastFocus&&lastFocus.focus) lastFocus.focus();
+  }
+  document.getElementById('sheetClose').addEventListener('click',closeSheet);
+  sheetBack.addEventListener('click',closeSheet);
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!sheet.hidden) closeSheet(); });
+  elPor.addEventListener('click',function(e){ var b=e.target.closest('[data-por]'); if(!b) return; sh.p=parseInt(b.getAttribute('data-por'),10); renderSheet(); });
+  document.getElementById('sheetMinus').addEventListener('click',function(){ sh.qty=Math.max(1,sh.qty-1); renderSheet(); });
+  document.getElementById('sheetPlus').addEventListener('click',function(){ sh.qty=Math.min(20,sh.qty+1); renderSheet(); });
+  elAdd.addEventListener('click',function(){ addToOrder(sh.id,sh.p,sh.qty); closeSheet(); });
+
+  /* ---------- global clicks: quick-add, tray steppers, open sheet ---------- */
+  document.addEventListener('click',function(e){
+    var add=e.target.closest('[data-add]');
+    if(add){ addToOrder(add.getAttribute('data-dish'),0,1);
+      var row=add.closest('.dish'); if(row){ var im=row.querySelector('img'); if(im){ im.classList.remove('pop'); void im.offsetWidth; im.classList.add('pop'); } }
+      return; }
+    var inc=e.target.closest('[data-inc]'); if(inc){ var k1=inc.getAttribute('data-inc'); if(order[k1]){ order[k1].qty++; renderTray(false);} return; }
+    var dec=e.target.closest('[data-dec]'); if(dec){ var k2=dec.getAttribute('data-dec'); if(order[k2]){ order[k2].qty--; if(order[k2].qty<=0) delete order[k2]; renderTray(false);} return; }
+    var x=e.target.closest('[data-x]'); if(x){ var k3=x.getAttribute('data-x'); if(order[k3]) delete order[k3]; renderTray(false); return; }
+    var op=e.target.closest('[data-open]');
+    if(op){ openSheet(op.getAttribute('data-open')); }
+  });
+
+  /* ================= RESERVATIONS ================= */
   var mins=19*60, MIN=17*60, MAX=23*60+30;
   var timeLabel=document.getElementById('timeLabel'), hand=document.getElementById('dialHand'), dial=document.getElementById('dial');
+  var SLOTS=[1050,1080,1110,1140,1170,1200,1230,1260,1290,1320];
+  var slotRow=document.getElementById('slotRow');
+  function buildSlots(){
+    slotRow.innerHTML=SLOTS.map(function(s){ return '<button type="button" class="slot" data-slot="'+s+'" aria-pressed="'+(s===mins)+'">'+fmtTime(s)+'</button>'; }).join('');
+  }
+  slotRow.addEventListener('click',function(e){ var b=e.target.closest('[data-slot]'); if(!b) return; mins=parseInt(b.getAttribute('data-slot'),10); renderTime(); });
   function renderTime(){
     timeLabel.textContent=fmtTime(mins);
     var frac=(mins-MIN)/(MAX-MIN), ang=-120+frac*240;
     hand.setAttribute('transform','rotate('+ang+' 100 100)');
+    slotRow.querySelectorAll('.slot').forEach(function(s){ s.setAttribute('aria-pressed', String(parseInt(s.getAttribute('data-slot'),10)===mins)); });
+    renderSummary();
   }
   function step(d){ mins=Math.min(MAX,Math.max(MIN,mins+d)); renderTime(); }
   document.getElementById('tPlus').addEventListener('click',function(){step(30);});
@@ -879,31 +1166,52 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
   dial.addEventListener('pointerdown',function(e){dragging=true;dial.setPointerCapture(e.pointerId);dialTo(e.clientX,e.clientY);});
   dial.addEventListener('pointermove',function(e){ if(dragging) dialTo(e.clientX,e.clientY); });
   dial.addEventListener('pointerup',function(){dragging=false;});
-  renderTime();
 
-  /* ---------- day chips ---------- */
-  var day='Today';
-  document.querySelectorAll('#dayChips .chip').forEach(function(c){
-    c.addEventListener('click',function(){
-      document.querySelectorAll('#dayChips .chip').forEach(function(x){x.setAttribute('aria-pressed','false');});
-      c.setAttribute('aria-pressed','true'); day=c.getAttribute('data-day');
-    });
+  /* day chips: real upcoming dates, generated */
+  var dayChipsBox=document.getElementById('dayChips');
+  var selDate=new Date(); selDate.setHours(0,0,0,0);
+  function buildDayChips(){
+    var html='', base=new Date(); base.setHours(0,0,0,0);
+    for(var i=0;i<6;i++){
+      var d=new Date(base); d.setDate(base.getDate()+i);
+      var isSel=d.getTime()===selDate.getTime();
+      var lab=(i===0?(lang==='es'?'Hoy':'Today'):d.toLocaleDateString(lang==='es'?'es-US':'en-US',{weekday:'short'}))+' '+d.getDate();
+      html+='<button type="button" class="chip" data-dayidx="'+i+'" aria-pressed="'+isSel+'">'+lab+'</button>';
+    }
+    dayChipsBox.innerHTML=html;
+  }
+  dayChipsBox.addEventListener('click',function(e){
+    var b=e.target.closest('[data-dayidx]'); if(!b) return;
+    var d=new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate()+parseInt(b.getAttribute('data-dayidx'),10));
+    selDate=d; buildDayChips(); renderSummary();
   });
+  function dateLong(){ return selDate.toLocaleDateString(lang==='es'?'es-US':'en-US',{weekday:'long',month:'long',day:'numeric'}); }
+  function dateShort(){ return selDate.toLocaleDateString(lang==='es'?'es-US':'en-US',{weekday:'short',month:'short',day:'numeric'}); }
+
+  var fGuests=document.getElementById('fGuests'), fRoom=document.getElementById('fRoom');
+  var bookSummary=document.getElementById('bookSummary');
+  function roomText(){ return fRoom.options[fRoom.selectedIndex].textContent; }
+  function renderSummary(){
+    if(!bookSummary) return;
+    var parts=[dateLong(), fmtTime(mins), fGuests.value+(lang==='es'?' invitados':' guests'), roomText()];
+    if(orderCount()>0) parts.push((lang==='es'?'Pre-orden ':'Pre-order ')+money(orderTotal()));
+    bookSummary.textContent=parts.join(' · ');
+  }
+  fGuests.addEventListener('change',renderSummary);
+  fRoom.addEventListener('change',renderSummary);
 
   /* ---------- form ---------- */
-  var lang='en';
   document.getElementById('bookForm').addEventListener('submit',function(e){
     e.preventDefault();
     var name=document.getElementById('fName').value.trim(), phone=document.getElementById('fPhone').value.trim();
     var ok=document.getElementById('formOk');
     if(!name||!phone){ ok.textContent = lang==='es' ? 'Falta tu nombre o tu teléfono.' : 'We still need your name and phone.'; ok.classList.add('show'); return; }
-    var guests=document.getElementById('fGuests').value, room=document.getElementById('fRoom').value;
-    var pre=Object.keys(order).length? ' '+(lang==='es'?'Pre-orden lista para la cocina.':'Your pre-order is on its way to the kitchen.'):'';
+    var pre=orderCount()? ' '+(lang==='es'?'Tu pre-orden va directo a la cocina: ':'Your pre-order goes straight to the kitchen: ')+orderLineText().replace(/^(Pre-orden|Pre-order): /,'') : '';
     ok.textContent = lang==='es'
-      ? 'Listo, '+name+'. Mesa para '+guests+' ('+room+'), '+day.toLowerCase()+' a las '+fmtTime(mins)+'. Te llamamos al '+phone+' para confirmar.'+pre
-      : 'Done, '+name+'. Table for '+guests+' in the '+room.toLowerCase()+', '+day.toLowerCase()+' at '+fmtTime(mins)+'. We will call '+phone+' to confirm.'+pre;
+      ? 'Listo, '+name+'. Mesa para '+fGuests.value+' en '+roomText()+', el '+dateShort()+' a las '+fmtTime(mins)+'. Te llamamos al '+phone+' para confirmar.'+pre
+      : 'Done, '+name+'. Table for '+fGuests.value+' in '+roomText()+', '+dateShort()+' at '+fmtTime(mins)+'. We will call '+phone+' to confirm.'+pre;
     ok.classList.add('show');
-    ok.scrollIntoView({behavior:'smooth',block:'center'});
+    ok.scrollIntoView({behavior:reduceMotion?'auto':'smooth',block:'center'});
   });
 
   /* ---------- language toggle ---------- */
@@ -914,7 +1222,18 @@ html.showon .show-stage.ph-c .spark{animation-play-state:running}
     langBtn.textContent = lang==='en' ? 'ES' : 'EN';
     langBtn.setAttribute('aria-label', lang==='en' ? 'Cambiar a español' : 'Switch to English');
     document.querySelectorAll('[data-en]').forEach(function(el){ el.textContent = el.getAttribute('data-'+lang); });
+    buildDayChips();
+    renderTray(false);
+    if(!sheet.hidden) renderSheet();
+    renderSummary();
   });
+
+  /* ---------- init ---------- */
+  buildSlots();
+  buildDayChips();
+  renderTime();
+  renderTray(false);
+  paint();
 })();
 </script>
 </body>
