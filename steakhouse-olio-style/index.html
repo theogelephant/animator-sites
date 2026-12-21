@@ -56,8 +56,8 @@ nav.main a:hover{opacity:1}
 .btn-ghost{border-color:currentColor;background:transparent}
 .btn:focus-visible,.langbtn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold-deep);outline-offset:2px}
 
-/* ---------- hero ---------- */
-.hero{padding:56px 0 0}
+/* ---------- the show (static fallback = stacked sections) ---------- */
+.beat-a{padding:56px 0 0}
 .eyebrow{font:600 12px var(--body);letter-spacing:.22em;text-transform:uppercase;opacity:.65;display:flex;align-items:center;gap:10px}
 .eyebrow::before{content:"";width:26px;height:1px;background:currentColor}
 h1,h2{font-family:var(--head);font-weight:900;line-height:.98;letter-spacing:-.015em}
@@ -70,13 +70,12 @@ h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:500;letter-sp
 .hero-photo figcaption{position:absolute;left:16px;bottom:16px;background:rgba(23,16,11,.72);color:#f7f1e3;backdrop-filter:blur(6px);padding:9px 14px;border-radius:12px;font-size:13.5px}
 .hero-photo figcaption b{color:var(--gold)}
 
-/* ---------- spotlight ---------- */
-.spot{padding:96px 0 10px}
-.spot-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
-.spot h2{font-size:clamp(40px,6vw,76px);margin:14px 0 10px}
-.spot .meta{font:600 17px var(--body);margin-bottom:12px}
-.spot .meta b{color:var(--gold-deep)}
-.spot p{opacity:.78;max-width:44ch;margin-bottom:24px;font-size:16.5px;line-height:1.55}
+/* ---------- spotlight beat ---------- */
+.beat-b{padding:96px 0 10px}
+.beat-b h2{font-size:clamp(40px,6vw,76px);margin:14px 0 10px}
+.beat-b .meta{font:600 17px var(--body);margin-bottom:12px}
+.beat-b .meta b{color:var(--gold-deep)}
+.beat-b p{opacity:.78;max-width:44ch;margin-bottom:24px;font-size:16.5px;line-height:1.55}
 .spot-photo{border-radius:22px;overflow:hidden}
 .spot-photo img{width:100%;height:clamp(320px,44vw,520px);object-fit:cover}
 .addbtn{display:inline-flex;align-items:center;gap:10px;background:#17100b;color:#f7f1e3;border:none;border-radius:99px;padding:13px 22px;font:600 15px var(--body);cursor:pointer}
@@ -204,16 +203,100 @@ html.anim .close-sec.kb-on img.bg{animation-play-state:running}
 @keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-1.5%,1.5%)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 
+/* ---------- motion rebuild (Dec 21, 2026 · MOTION-MAP.md) ---------- */
+/* clock dot breathes */
+.clockchip .dot{animation:dotPulse 2.6s ease-in-out infinite}
+@keyframes dotPulse{0%,100%{opacity:1}50%{opacity:.4}}
+.btn:hover{transform:translateY(-1px)}
+.plusbtn{transition:background .15s,transform .15s}
+.plusbtn:hover{transform:scale(1.1)}
+
+/* dishes are SET DOWN, not faded: drop + a breath of rotation + overshoot settle */
+html.anim .dish.rv{transform:translateY(30px) rotate(-1.3deg);transition:opacity .55s ease,transform .6s cubic-bezier(.22,1.18,.36,1)}
+html.anim .dish.rv.in{transform:none}
+.dish{position:relative}
+.dish::after{content:"";position:absolute;left:4px;right:4px;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--gold),rgba(232,163,61,0));transform:scaleX(0);transform-origin:left;transition:transform .45s ease}
+.dish.lit::after{transform:scaleX(1)}
+.dish img.pop{animation:thumbPop .38s ease}
+@keyframes thumbPop{35%{transform:scale(1.22)}}
+
+/* menu spotlight disc: the reel's floating dish photo (desktop, hover-capable only) */
+.menu-disc{display:none}
+@media (min-width:901px){
+  .menu-wrap{position:relative}
+  .menu-disc{display:block;position:absolute;right:1%;top:0;width:196px;height:196px;border-radius:50%;overflow:hidden;opacity:0;transform:scale(.5);transition:transform .55s cubic-bezier(.22,1.2,.36,1),opacity .35s ease;pointer-events:none;z-index:6;box-shadow:0 26px 60px rgba(0,0,0,.55);border:3px solid rgba(232,163,61,.55)}
+  .menu-disc.show{opacity:1}
+  .menu-disc img{width:100%;height:100%;object-fit:cover}
+}
+
+/* story: the board returns as a tilted card over the embers */
+.story-card{position:absolute;z-index:2;right:max(20px,calc((100vw - 1240px)/2));top:50%;width:min(330px,30vw);border-radius:14px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.55);transform:translateY(-50%) rotate(-3deg)}
+.story-card img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+html.anim .story-card.rv{transform:translateY(calc(-50% + 54px)) rotate(-9deg);transition:opacity .8s ease,transform 1s cubic-bezier(.22,1.15,.36,1)}
+html.anim .story-card.rv.in{transform:translateY(-50%) rotate(-3deg)}
+@media (max-width:1000px){
+  .story-card{position:relative;right:auto;top:auto;width:min(430px,100%);margin-top:30px;transform:rotate(-2deg)}
+  html.anim .story-card.rv{transform:translateY(34px) rotate(-5deg)}
+  html.anim .story-card.rv.in{transform:rotate(-2deg)}
+}
+
+/* rooms slide in from opposite sides and settle */
+html.anim .room.rv{transform:translateX(-38px)}
+html.anim .room-grid .room:nth-child(2).rv{transform:translateX(38px)}
+html.anim .room.rv.in{transform:none}
+
+/* overlap handoffs: later scenes slide OVER earlier ones, no hard cuts */
+.rooms{margin-top:-26px;border-radius:28px 28px 0 0;background:var(--sky);position:relative;z-index:3;box-shadow:0 -18px 44px rgba(10,5,2,.16)}
+.book{border-radius:28px 28px 0 0;margin-top:-26px;position:relative;z-index:4;box-shadow:0 -18px 44px rgba(10,5,2,.22)}
+
+/* ---------- the pinned show (engaged by JS: html.showon) ---------- */
+.spark{display:none}
+.show-stage>.actor-candles{width:100vw;margin-left:calc(50% - 50vw)}
+html.showon .show-track{height:345vh}
+html.showon .show-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;width:100%;margin:0}
+html.showon .beat-a,html.showon .beat-b{position:absolute;z-index:5;left:max(20px,calc((100vw - 1240px)/2));top:50%;transform:translateY(-50%);width:min(490px,44vw);padding:0;pointer-events:none}
+html.showon .beat>*{opacity:0;transform:translateX(-28px);transition:opacity .55s ease,transform .6s cubic-bezier(.22,1,.36,1)}
+html.showon .beat.on{pointer-events:auto}
+html.showon .beat.on>*{opacity:1;transform:none}
+html.showon .beat.on>*:nth-child(2){transition-delay:.09s}
+html.showon .beat.on>*:nth-child(3){transition-delay:.18s}
+html.showon .beat.on>*:nth-child(4){transition-delay:.27s}
+html.showon .beat.on>*:nth-child(5){transition-delay:.36s}
+html.showon .show-stage.ph-c .beat-c>*{opacity:1;transform:none}
+html.showon .show-stage.ph-c .beat-c>*:nth-child(2){transition-delay:.12s}
+/* the sauce-bowl beat: in the T-Bone scene the small pieces POP in after the plate lands */
+html.showon .beat-b.on .meta{animation:popIn .5s cubic-bezier(.22,1.4,.36,1) .3s both}
+html.showon .beat-b.on .addbtn{animation:popIn .5s cubic-bezier(.22,1.4,.36,1) .55s both}
+@keyframes popIn{from{opacity:0;transform:scale(.82) translateY(10px)}to{opacity:1;transform:none}}
+html.showon .actor{position:absolute;z-index:2;pointer-events:none;margin:0;will-change:transform,opacity}
+html.showon .actor-board{right:max(20px,calc((100vw - 1240px)/2));top:50%;width:min(610px,52vw)}
+html.showon .actor-board img{height:min(56vh,520px);height:min(56svh,520px)}
+html.showon .actor-plate{right:max(20px,calc((100vw - 1240px)/2));top:50%;width:min(570px,49vw);opacity:0}
+html.showon .actor-plate img{height:min(56vh,520px);height:min(56svh,520px)}
+html.showon .actor-candles{inset:0;top:0;left:0;width:100%;height:100%;border-radius:0;z-index:3;opacity:0;visibility:hidden}
+html.showon .actor-candles img{height:100%}
+html.showon .show-light{position:absolute;inset:-12% -22%;z-index:4;pointer-events:none;opacity:0;background:radial-gradient(58% 88% at 32% 46%,rgba(255,178,66,.5),rgba(255,138,40,.16) 46%,rgba(255,138,40,0) 70%)}
+html.showon .spark{display:block;position:absolute;width:6px;height:6px;border-radius:50%;background:#ffb84d;opacity:0;z-index:4;animation:sparkRise 6s linear infinite;animation-play-state:paused}
+html.showon .spark.s1{left:36%;bottom:16%}
+html.showon .spark.s2{left:58%;bottom:10%;animation-duration:8.5s;animation-delay:2.4s}
+html.showon .show-stage.ph-c .spark{animation-play-state:running}
+@keyframes sparkRise{0%{transform:translateY(0);opacity:0}10%{opacity:.9}100%{transform:translateY(-44vh);opacity:0}}
+@media (max-width:900px){
+  html.showon .beat-a,html.showon .beat-b{left:20px;right:20px;width:auto;top:auto;bottom:13vh;bottom:13svh;transform:none}
+  html.showon .actor-board,html.showon .actor-plate{left:20px;right:20px;width:auto;top:8vh;top:8svh}
+  html.showon .actor-board img,html.showon .actor-plate img{height:38vh;height:38svh}
+}
+
 /* ---------- responsive ---------- */
 @media (max-width:900px){
   nav.main{display:none}
-  .spot-grid,.book-grid{grid-template-columns:1fr;gap:30px}
+  .book-grid{grid-template-columns:1fr;gap:30px}
   .room-grid{grid-template-columns:1fr}
   .room{min-height:340px}
   .visit{grid-template-columns:1fr}
   .stickybar{display:flex}
   .tray{bottom:86px}
-  .hero{padding-top:38px}
+  .beat-a{padding-top:38px}
   .dialbox{gap:18px}
   .dial{width:158px;height:158px}
   footer.site{padding-bottom:104px}
@@ -249,52 +332,53 @@ html.anim .close-sec.kb-on img.bg{animation-play-state:running}
 
 <main id="top">
 
-  <!-- HERO · noon -->
-  <section class="hero wrap">
-    <p class="eyebrow rv" data-en="Brickell · Miami · Oak-fired" data-es="Brickell · Miami · Al fuego de roble">Brickell · Miami · Oak-fired</p>
-    <h1 class="rv"><span data-en="Cut thick." data-es="Corte grueso.">Cut thick.</span><br>
+  <!-- THE SHOW · noon to candles on one pinned stage (MOTION-MAP S1-S7) -->
+  <section class="show" id="show">
+   <div class="show-track">
+    <div class="show-stage wrap" id="showStage">
+     <div class="beat beat-a">
+    <p class="eyebrow" data-en="Brickell · Miami · Oak-fired" data-es="Brickell · Miami · Al fuego de roble">Brickell · Miami · Oak-fired</p>
+    <h1><span data-en="Cut thick." data-es="Corte grueso.">Cut thick.</span><br>
     <span data-en="Seared over oak." data-es="Sellado al roble.">Seared over oak.</span><br>
     <em data-en="You call the rest." data-es="Tú decides el resto.">You call the rest.</em></h1>
-    <p class="hero-sub rv" data-en="Dry-aged steaks, sides with a point of view, and sauces made in-house. See the dishes, tap to pre-order, and sit down to a table that is already working for you." data-es="Cortes madurados, acompañantes con carácter y salsas hechas en casa. Mira los platos, toca para pre-ordenar y siéntate a una mesa que ya trabaja para ti.">Dry-aged steaks, sides with a point of view, and sauces made in-house. See the dishes, tap to pre-order, and sit down to a table that is already working for you.</p>
-    <div class="hero-cta rv">
+    <p class="hero-sub" data-en="Dry-aged steaks, sides with a point of view, and sauces made in-house. See the dishes, tap to pre-order, and sit down to a table that is already working for you." data-es="Cortes madurados, acompañantes con carácter y salsas hechas en casa. Mira los platos, toca para pre-ordenar y siéntate a una mesa que ya trabaja para ti.">Dry-aged steaks, sides with a point of view, and sauces made in-house. See the dishes, tap to pre-order, and sit down to a table that is already working for you.</p>
+    <div class="hero-cta">
       <a class="btn btn-dark" href="#book" data-en="Book a table" data-es="Reservar mesa">Book a table</a>
       <a class="btn btn-ghost" href="#menu" data-en="See the menu" data-es="Ver el menú">See the menu</a>
     </div>
-    <figure class="hero-photo rv">
+     </div>
+     <figure class="actor actor-board hero-photo">
       <img src="https://images.pexels.com/photos/7741852/pexels-photo-7741852.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Grilled ribeye steak on a wooden board with rosemary and sauces" fetchpriority="high">
       <figcaption><b data-en="Today at the pass:" data-es="Hoy en la cocina:">Today at the pass:</b> <span data-en="45-day dry-aged ribeye, finished over oak embers." data-es="Ribeye madurado 45 días, terminado sobre brasas de roble.">45-day dry-aged ribeye, finished over oak embers.</span></figcaption>
-    </figure>
-  </section>
-
-  <!-- SPOTLIGHT DISH · afternoon gold -->
-  <section class="spot wrap">
-    <div class="spot-grid">
-      <div class="rv">
+     </figure>
+     <div class="beat beat-b">
         <p class="eyebrow" data-en="The one to share" data-es="El de compartir">The one to share</p>
         <h2>The<br>T-Bone</h2>
         <p class="meta">700 gm · <b>$68</b></p>
         <p data-en="Tenderloin and strip on one bone. Any two sides, any two sauces. Add it to your booking and it hits the fire the minute you sit down." data-es="Lomo y bife en un solo hueso. Dos acompañantes y dos salsas a tu elección. Agrégalo a tu reserva y entra al fuego en cuanto te sientas.">Tenderloin and strip on one bone. Any two sides, any two sauces. Add it to your booking and it hits the fire the minute you sit down.</p>
         <button class="addbtn" type="button" data-add data-name="T-Bone" data-price="68"><span class="plus">+</span><span data-en="Add to my booking" data-es="Agregar a mi reserva">Add to my booking</span></button>
-      </div>
-      <div class="spot-photo rv">
+     </div>
+     <figure class="actor actor-plate spot-photo">
         <img src="https://images.pexels.com/photos/36691297/pexels-photo-36691297.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="T-bone steak served with asparagus and roasted potatoes" loading="lazy">
-      </div>
-    </div>
-  </section>
-
-  <!-- TRANSITION · the candles -->
-  <section class="band">
+     </figure>
+     <div class="actor actor-candles band">
     <img src="https://images.pexels.com/photos/18823960/pexels-photo-18823960.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Candlelit terrace tables at dusk" loading="lazy">
     <div class="veil"></div>
-    <div class="band-in wrap">
-      <h2 class="rv"><span data-en="Then the candles" data-es="Luego salen">Then the candles</span><br><em data-en="come out." data-es="las velas.">come out.</em></h2>
-      <p class="rv" data-en="Birthdays, long tables, dinner for two. Tell us when you book and the table is set before you arrive." data-es="Cumpleaños, mesas largas, cena para dos. Dinos al reservar y la mesa está lista antes de que llegues.">Birthdays, long tables, dinner for two. Tell us when you book and the table is set before you arrive.</p>
+    <i class="spark s1" aria-hidden="true"></i><i class="spark s2" aria-hidden="true"></i>
+    <div class="band-in wrap"><div class="beat beat-c">
+      <h2><span data-en="Then the candles" data-es="Luego salen">Then the candles</span><br><em data-en="come out." data-es="las velas.">come out.</em></h2>
+      <p data-en="Birthdays, long tables, dinner for two. Tell us when you book and the table is set before you arrive." data-es="Cumpleaños, mesas largas, cena para dos. Dinos al reservar y la mesa está lista antes de que llegues.">Birthdays, long tables, dinner for two. Tell us when you book and the table is set before you arrive.</p>
+    </div></div>
+     </div>
+     <div class="show-light" aria-hidden="true"></div>
     </div>
+   </div>
   </section>
 
   <!-- MENU · night -->
   <section class="menu-sec" id="menu">
-    <div class="wrap">
+    <div class="wrap menu-wrap">
+      <div class="menu-disc" id="menuDisc" aria-hidden="true"><img id="menuDiscImg" alt=""></div>
       <p class="eyebrow rv" style="color:var(--gold)" data-en="Pre-order before you sit" data-es="Pre-ordena antes de sentarte">Pre-order before you sit</p>
       <h2 class="rv" data-en="The menu" data-es="El menú">The menu</h2>
       <p class="lede rv" data-en="Tap a dish to add it to your booking." data-es="Toca un plato para agregarlo a tu reserva.">Tap a dish to add it to your booking.</p>
@@ -404,6 +488,9 @@ html.anim .close-sec.kb-on img.bg{animation-play-state:running}
     <div class="story-in wrap">
       <h2 class="rv"><span data-en="It started" data-es="Todo empezó">It started</span><br><em data-en="with oak." data-es="con roble.">with oak.</em></h2>
       <p class="rv" data-en="Before the first table was set in Brickell, there was a simple rule: great steak does not come from shortcuts. It comes from dry-aged beef, a fire that is never rushed, and respect for the ingredient in front of you." data-es="Antes de poner la primera mesa en Brickell, hubo una regla simple: un gran corte no sale de atajos. Sale de carne madurada, un fuego sin prisa y respeto por el ingrediente que tienes enfrente.">Before the first table was set in Brickell, there was a simple rule: great steak does not come from shortcuts. It comes from dry-aged beef, a fire that is never rushed, and respect for the ingredient in front of you.</p>
+      <figure class="story-card rv">
+        <img src="https://images.pexels.com/photos/7741852/pexels-photo-7741852.jpeg?auto=compress&cs=tinysrgb&w=800" alt="The board: grilled ribeye with rosemary and house sauces" loading="lazy">
+      </figure>
     </div>
   </section>
 
@@ -559,6 +646,28 @@ html.anim .close-sec.kb-on img.bg{animation-play-state:running}
   var reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var heroImg=document.querySelector('.hero-photo img');
   var roomImgs=Array.prototype.slice.call(document.querySelectorAll('.room img'));
+  var storyImg=document.querySelector('.story img.bg');
+
+  /* ---------- the pinned show (MOTION-MAP S1-S7) ---------- */
+  var showStage=document.getElementById('showStage');
+  var showTrack=showStage?showStage.parentElement:null;
+  var beatA=showStage?showStage.querySelector('.beat-a'):null;
+  var beatB=showStage?showStage.querySelector('.beat-b'):null;
+  var boardEl=showStage?showStage.querySelector('.actor-board'):null;
+  var plateEl=showStage?showStage.querySelector('.actor-plate'):null;
+  var candlesEl=showStage?showStage.querySelector('.actor-candles'):null;
+  var lightEl=showStage?showStage.querySelector('.show-light'):null;
+  var showOn=!reduceMotion&&!!showStage&&'requestAnimationFrame' in window;
+  if(showOn){ document.documentElement.classList.add('showon'); }
+  function easeOut(t){return 1-Math.pow(1-t,3)}
+  function clamp01(v){return Math.min(1,Math.max(0,v))}
+  var beatState={a:null,b:null,c:null};
+  function setBeat(key,on){
+    if(beatState[key]===on) return; beatState[key]=on;
+    if(key==='a'&&beatA) beatA.classList.toggle('on',on);
+    if(key==='b'&&beatB) beatB.classList.toggle('on',on);
+    if(key==='c'&&showStage) showStage.classList.toggle('ph-c',on);
+  }
   function fmtTime(mins){
     var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM',h12=h%12; if(h12===0)h12=12;
     return h12+':'+(m<10?'0':'')+m+' '+ap;
@@ -576,11 +685,40 @@ html.anim .close-sec.kb-on img.bg{animation-play-state:running}
     document.body.style.color='rgb('+ink.join(',')+')';
     document.querySelector('header.site').style.setProperty('--sky','rgb('+bg.join(',')+')');
     if(clockLabel){ clockLabel.textContent=fmtTime(Math.round(720+ p*660)); }
+    var hpOverride=null;
+    if(showOn){
+      var tr=showTrack.getBoundingClientRect();
+      var total=showTrack.offsetHeight-window.innerHeight;
+      var sp=total>0?clamp01(-tr.top/total):0;
+      hpOverride=clamp01(sp/0.55);
+      var baseT=window.innerWidth>900?'translateY(-50%) ':'';
+      /* S2 push-in: the board grows toward you, then slides off as the plate arrives */
+      var pushA=clamp01(sp/0.34);
+      var bOut=easeOut(clamp01((sp-0.30)/0.12));
+      boardEl.style.transform=baseT+'translateX('+(-36*bOut).toFixed(2)+'%) scale('+(1+0.16*pushA-0.05*bOut).toFixed(3)+')';
+      boardEl.style.opacity=String(1-clamp01((sp-0.35)/0.07));
+      /* S3/S4 set-down: plate glides in rotated, settles, drifts, then sinks under the candles */
+      var pIn=easeOut(clamp01((sp-0.30)/0.15));
+      var pOut=clamp01((sp-0.66)/0.12);
+      var drift=clamp01((sp-0.45)/0.25);
+      plateEl.style.transform=baseT+'translateX('+(38*(1-pIn)).toFixed(2)+'%) translateY('+(16*pOut).toFixed(2)+'%) rotate('+(-5*(1-pIn)+1.2*drift).toFixed(2)+'deg) scale('+(0.94+0.06*pIn).toFixed(3)+')';
+      plateEl.style.opacity=String(Math.min(1,pIn*1.5)*(1-pOut));
+      /* S6/S7: the candle scene rises over the plate */
+      var cIn=easeOut(clamp01((sp-0.64)/0.16));
+      candlesEl.style.opacity=String(cIn);
+      candlesEl.style.visibility=cIn>0?'visible':'hidden';
+      candlesEl.style.transform='translateY('+((1-cIn)*5).toFixed(2)+'%) scale('+(1.10-0.10*cIn).toFixed(3)+')';
+      /* S5: the light sweep — a warm wash that travels across the show */
+      var swP=clamp01((sp-0.12)/0.76);
+      lightEl.style.opacity=(0.8*Math.sin(swP*Math.PI)).toFixed(3);
+      lightEl.style.transform='translateX('+(-26+52*swP).toFixed(1)+'%)';
+      setBeat('a',sp<0.335); setBeat('b',sp>=0.36&&sp<0.685); setBeat('c',sp>=0.71);
+    }
     if(!reduceMotion){
       var vh=window.innerHeight;
       /* the hero PHOTO itself travels noon -> gold -> candlelight over the first screens */
       if(heroImg){
-        var hp=Math.min(1,Math.max(0,window.scrollY/(vh*1.5)));
+        var hp=hpOverride!==null?hpOverride:Math.min(1,Math.max(0,window.scrollY/(vh*1.5)));
         heroImg.style.filter='brightness('+(1.06-0.52*hp).toFixed(3)+') sepia('+(0.06+0.44*hp).toFixed(3)+') saturate('+(1.02+0.18*hp-0.30*hp*hp).toFixed(3)+') contrast('+(1+0.06*hp).toFixed(3)+')';
       }
       /* rooms drift against the page */
@@ -589,6 +727,14 @@ html.anim .close-sec.kb-on img.bg{animation-play-state:running}
         if(rr.bottom<-80||rr.top>vh+80) continue;
         var rc=(rr.top+rr.height/2-vh/2)/vh;
         roomImgs[ri].style.transform='scale(1.09) translateY('+(rc*-20).toFixed(1)+'px)';
+      }
+      /* the ember field breathes: slow scrub-zoom while the story is on screen */
+      if(storyImg){
+        var sr=storyImg.parentElement.getBoundingClientRect();
+        if(sr.bottom>-80&&sr.top<vh+80){
+          var sc2=(sr.top+sr.height/2-vh/2)/vh;
+          storyImg.style.transform='scale('+(1.13-0.05*Math.max(0,1-Math.abs(sc2))).toFixed(3)+') translateY('+(sc2*-14).toFixed(1)+'px)';
+        }
       }
     }
   }
@@ -607,7 +753,7 @@ html.anim .close-sec.kb-on img.bg{animation-play-state:running}
 
   /* ---------- menu items: staggered reveals, replayed on every tab switch ---------- */
   document.querySelectorAll('[data-panel]').forEach(function(p){
-    p.querySelectorAll('.dish').forEach(function(d,i){ d.style.transitionDelay=Math.min(i*55,440)+'ms'; });
+    p.querySelectorAll('.dish').forEach(function(d,i){ d.style.transitionDelay=Math.min(i*70,560)+'ms'; });
   });
   function revealPanel(p){
     var ds=p.querySelectorAll('.dish');
@@ -617,7 +763,7 @@ html.anim .close-sec.kb-on img.bg{animation-play-state:running}
   }
 
   /* ---------- spotlight dish: photo answers the button ---------- */
-  var spotPhoto=document.querySelector('.spot-photo'), spotBtn=document.querySelector('.spot .addbtn');
+  var spotPhoto=document.querySelector('.spot-photo'), spotBtn=document.querySelector('.beat-b .addbtn');
   if(spotPhoto&&spotBtn){
     var litOn=function(){spotPhoto.classList.add('lit');}, litOff=function(){spotPhoto.classList.remove('lit');};
     spotBtn.addEventListener('mouseenter',litOn); spotBtn.addEventListener('mouseleave',litOff);
@@ -666,7 +812,9 @@ html.anim .close-sec.kb-on img.bg{animation-play-state:running}
     var add=e.target.closest('[data-add]');
     if(add){ var n=add.getAttribute('data-name'), pr=parseFloat(add.getAttribute('data-price'));
       if(order[n]){ order[n].qty++; } else { order[n]={price:pr,qty:1}; } renderTray();
-      tray.classList.remove('pop'); void tray.offsetWidth; tray.classList.add('pop'); return; }
+      tray.classList.remove('pop'); void tray.offsetWidth; tray.classList.add('pop');
+      var dishEl=add.closest('.dish'); if(dishEl){ var dim=dishEl.querySelector('img'); if(dim){ dim.classList.remove('pop'); void dim.offsetWidth; dim.classList.add('pop'); } }
+      return; }
     var rem=e.target.closest('[data-remove]');
     if(rem){ var rn=rem.getAttribute('data-remove'); if(order[rn]){ order[rn].qty--; if(order[rn].qty<=0) delete order[rn]; } renderTray(); }
   });
@@ -680,6 +828,35 @@ html.anim .close-sec.kb-on img.bg{animation-play-state:running}
       document.querySelectorAll('[data-panel]').forEach(function(p){ var on=p.getAttribute('data-panel')===key; p.hidden=!on; if(on) revealPanel(p); });
     });
   });
+
+  /* ---------- menu spotlight disc (MOTION-MAP S8) ---------- */
+  document.querySelectorAll('.dish').forEach(function(d){
+    d.addEventListener('mouseenter',function(){
+      document.querySelectorAll('.dish.lit').forEach(function(x){x.classList.remove('lit');});
+      d.classList.add('lit');
+    });
+  });
+  var disc=document.getElementById('menuDisc'), discImg=document.getElementById('menuDiscImg');
+  var menuWrap=document.querySelector('.menu-wrap');
+  if(disc&&discImg&&menuWrap&&!reduceMotion&&window.matchMedia('(min-width:901px)').matches){
+    var discY=0;
+    var discTo=function(dish){
+      var img=dish.querySelector('img'); if(!img) return;
+      var src=img.getAttribute('src').replace('w=200','w=400');
+      if(discImg.getAttribute('src')!==src) discImg.setAttribute('src',src);
+      var wr=menuWrap.getBoundingClientRect(), dr=dish.getBoundingClientRect();
+      discY=(dr.top+dr.height/2)-wr.top-98;
+      disc.style.transform='translateY('+discY.toFixed(0)+'px) scale(1)';
+      disc.classList.add('show');
+    };
+    var discOff=function(){ disc.classList.remove('show'); disc.style.transform='translateY('+discY.toFixed(0)+'px) scale(.5)'; };
+    document.querySelectorAll('.dish').forEach(function(d){
+      d.addEventListener('mouseenter',function(){discTo(d);});
+      d.addEventListener('focusin',function(){discTo(d);});
+    });
+    document.querySelectorAll('.menu-list').forEach(function(l){ l.addEventListener('mouseleave',discOff); });
+    document.querySelectorAll('.tab').forEach(function(t){ t.addEventListener('click',discOff); });
+  }
 
   /* ---------- clock dial booking ---------- */
   var mins=19*60, MIN=17*60, MAX=23*60+30;
