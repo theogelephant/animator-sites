@@ -186,6 +186,22 @@ footer.site a{color:var(--gold);text-decoration:none}
 /* ---------- reveals ---------- */
 html.anim .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 html.anim .rv.in{opacity:1;transform:none}
+
+/* ---------- motion pass (Dec 21, 2026) ---------- */
+.spot-photo{transition:box-shadow .5s ease}
+.spot-photo img{transition:transform .8s ease}
+.spot-photo.lit{box-shadow:0 26px 70px rgba(185,122,30,.38)}
+.spot-photo.lit img{transform:scale(1.05)}
+.dish img{transition:transform .45s ease}
+.dish:hover img,.dish:active img{transform:scale(1.12)}
+html.anim .room img{transform:scale(1.09)}
+html.anim .tray li{animation:liIn .35s ease both}
+@keyframes liIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.tray.pop{animation:trayPop .35s ease}
+@keyframes trayPop{0%{transform:scale(1)}35%{transform:scale(1.03)}100%{transform:scale(1)}}
+html.anim .close-sec img.bg{animation:kb 26s ease-in-out infinite alternate;animation-play-state:paused}
+html.anim .close-sec.kb-on img.bg{animation-play-state:running}
+@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-1.5%,1.5%)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 
 /* ---------- responsive ---------- */
@@ -291,37 +307,37 @@ html.anim .rv.in{opacity:1;transform:none}
       </div>
 
       <div class="menu-list" data-panel="steaks">
-        <div class="dish">
+        <div class="dish rv">
           <img src="https://images.pexels.com/photos/29095927/pexels-photo-29095927.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Bone-in ribeye on a dark board with flaked salt" loading="lazy">
           <div class="d-main"><div class="d-name">Bone-in Ribeye</div><div class="d-desc" data-en="45-day dry-aged, oak finish" data-es="Madurado 45 días, terminado al roble">45-day dry-aged, oak finish</div></div>
           <div class="d-price">$62<small>300 gm</small></div>
           <button class="plusbtn" type="button" data-add data-name="Bone-in Ribeye" data-price="62" aria-label="Add Bone-in Ribeye to booking">+</button>
         </div>
-        <div class="dish">
+        <div class="dish rv">
           <img src="https://images.pexels.com/photos/36750232/pexels-photo-36750232.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Tomahawk steak on a wooden board" loading="lazy">
           <div class="d-main"><div class="d-name">Tomahawk for Two</div><div class="d-desc" data-en="On the bone, carved at the table" data-es="Con hueso, cortado en la mesa">On the bone, carved at the table</div></div>
           <div class="d-price">$118<small>900 gm</small></div>
           <button class="plusbtn" type="button" data-add data-name="Tomahawk for Two" data-price="118" aria-label="Add Tomahawk for Two to booking">+</button>
         </div>
-        <div class="dish">
+        <div class="dish rv">
           <img src="https://images.pexels.com/photos/4661888/pexels-photo-4661888.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Sliced filet mignon stacked on a board" loading="lazy">
           <div class="d-main"><div class="d-name">Filet Mignon</div><div class="d-desc" data-en="Center cut, bone-marrow butter" data-es="Corte central, mantequilla de tuétano">Center cut, bone-marrow butter</div></div>
           <div class="d-price">$54<small>250 gm</small></div>
           <button class="plusbtn" type="button" data-add data-name="Filet Mignon" data-price="54" aria-label="Add Filet Mignon to booking">+</button>
         </div>
-        <div class="dish">
+        <div class="dish rv">
           <img src="https://images.pexels.com/photos/36682999/pexels-photo-36682999.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Close-up of a grilled New York strip with peppercorns" loading="lazy">
           <div class="d-main"><div class="d-name">New York Strip</div><div class="d-desc" data-en="Cracked pepper crust, ember onions" data-es="Costra de pimienta, cebollas a la brasa">Cracked pepper crust, ember onions</div></div>
           <div class="d-price">$48<small>300 gm</small></div>
           <button class="plusbtn" type="button" data-add data-name="New York Strip" data-price="48" aria-label="Add New York Strip to booking">+</button>
         </div>
-        <div class="dish">
+        <div class="dish rv">
           <img src="https://images.pexels.com/photos/31224908/pexels-photo-31224908.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Porterhouse steak on a board with chili peppers" loading="lazy">
           <div class="d-main"><div class="d-name">Porterhouse</div><div class="d-desc" data-en="The T-bone's bigger brother" data-es="El hermano mayor del T-bone">The T-bone's bigger brother</div></div>
           <div class="d-price">$84<small>800 gm</small></div>
           <button class="plusbtn" type="button" data-add data-name="Porterhouse" data-price="84" aria-label="Add Porterhouse to booking">+</button>
         </div>
-        <div class="dish">
+        <div class="dish rv">
           <img src="https://images.pexels.com/photos/29095939/pexels-photo-29095939.jpeg?auto=compress&cs=tinysrgb&w=200" alt="T-bone steak with a glass of red wine" loading="lazy">
           <div class="d-main"><div class="d-name">T-Bone</div><div class="d-desc" data-en="Any two sides, any two sauces" data-es="Dos acompañantes y dos salsas a elegir">Any two sides, any two sauces</div></div>
           <div class="d-price">$68<small>700 gm</small></div>
@@ -330,13 +346,13 @@ html.anim .rv.in{opacity:1;transform:none}
       </div>
 
       <div class="menu-list" data-panel="starters" hidden>
-        <div class="dish">
+        <div class="dish rv">
           <img src="https://images.pexels.com/photos/30882828/pexels-photo-30882828.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Burrata with heirloom tomatoes and basil" loading="lazy">
           <div class="d-main"><div class="d-name">Burrata &amp; Heirloom Tomato</div><div class="d-desc" data-en="Basil oil, aged balsamic, grilled bread" data-es="Aceite de albahaca, balsámico añejo, pan a la parrilla">Basil oil, aged balsamic, grilled bread</div></div>
           <div class="d-price">$19<small data-en="to share" data-es="para compartir">to share</small></div>
           <button class="plusbtn" type="button" data-add data-name="Burrata & Heirloom Tomato" data-price="19" aria-label="Add Burrata and Heirloom Tomato to booking">+</button>
         </div>
-        <div class="dish">
+        <div class="dish rv">
           <img src="https://images.pexels.com/photos/39452706/pexels-photo-39452706.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Grilled octopus with herbs on an elegant plate" loading="lazy">
           <div class="d-main"><div class="d-name">Charred Octopus</div><div class="d-desc" data-en="Smoked paprika, crispy potato, lemon ash" data-es="Pimentón ahumado, papa crocante, ceniza de limón">Smoked paprika, crispy potato, lemon ash</div></div>
           <div class="d-price">$24<small data-en="starter" data-es="entrada">starter</small></div>
@@ -345,25 +361,25 @@ html.anim .rv.in{opacity:1;transform:none}
       </div>
 
       <div class="menu-list" data-panel="drinks" hidden>
-        <div class="dish">
+        <div class="dish rv">
           <img src="https://images.pexels.com/photos/29707925/pexels-photo-29707925.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Smoked old fashioned cocktail on a bar counter" loading="lazy">
           <div class="d-main"><div class="d-name">Smoked Old Fashioned</div><div class="d-desc" data-en="Oak smoke, demerara, orange oils" data-es="Humo de roble, demerara, aceites de naranja">Oak smoke, demerara, orange oils</div></div>
           <div class="d-price">$17<small data-en="bar" data-es="barra">bar</small></div>
           <button class="plusbtn" type="button" data-add data-name="Smoked Old Fashioned" data-price="17" aria-label="Add Smoked Old Fashioned to booking">+</button>
         </div>
-        <div class="dish">
+        <div class="dish rv">
           <img src="https://images.pexels.com/photos/11898906/pexels-photo-11898906.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Bottle of red wine beside a steak in the dining room" loading="lazy">
           <div class="d-main"><div class="d-name">Sommelier's Red</div><div class="d-desc" data-en="By the glass — ask what is open tonight" data-es="Por copa — pregunta qué está abierto hoy">By the glass — ask what is open tonight</div></div>
           <div class="d-price">$16<small data-en="glass" data-es="copa">glass</small></div>
           <button class="plusbtn" type="button" data-add data-name="Sommelier's Red" data-price="16" aria-label="Add Sommelier's Red to booking">+</button>
         </div>
-        <div class="dish">
+        <div class="dish rv">
           <img src="https://images.pexels.com/photos/30181075/pexels-photo-30181075.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Dark chocolate tart with caramel being sliced" loading="lazy">
           <div class="d-main"><div class="d-name">Dark Chocolate Tart</div><div class="d-desc" data-en="Salted caramel, cocoa-nib crunch" data-es="Caramelo salado, crocante de cacao">Salted caramel, cocoa-nib crunch</div></div>
           <div class="d-price">$14<small data-en="dessert" data-es="postre">dessert</small></div>
           <button class="plusbtn" type="button" data-add data-name="Dark Chocolate Tart" data-price="14" aria-label="Add Dark Chocolate Tart to booking">+</button>
         </div>
-        <div class="dish">
+        <div class="dish rv">
           <img src="https://images.pexels.com/photos/17303221/pexels-photo-17303221.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Chocolate dessert served in the dining room" loading="lazy">
           <div class="d-main"><div class="d-name">Burnt Basque Cheesecake</div><div class="d-desc" data-en="Caramelized top, macerated plums" data-es="Parte superior caramelizada, ciruelas maceradas">Caramelized top, macerated plums</div></div>
           <div class="d-price">$13<small data-en="dessert" data-es="postre">dessert</small></div>
@@ -540,6 +556,9 @@ html.anim .rv.in{opacity:1;transform:none}
   function lerp(a,b,t){return Math.round(a+(b-a)*t)}
   function mix(c1,c2,t){return [lerp(c1[0],c2[0],t),lerp(c1[1],c2[1],t),lerp(c1[2],c2[2],t)]}
   var clockLabel=document.getElementById('clockLabel');
+  var reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var heroImg=document.querySelector('.hero-photo img');
+  var roomImgs=Array.prototype.slice.call(document.querySelectorAll('.room img'));
   function fmtTime(mins){
     var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM',h12=h%12; if(h12===0)h12=12;
     return h12+':'+(m<10?'0':'')+m+' '+ap;
@@ -557,6 +576,21 @@ html.anim .rv.in{opacity:1;transform:none}
     document.body.style.color='rgb('+ink.join(',')+')';
     document.querySelector('header.site').style.setProperty('--sky','rgb('+bg.join(',')+')');
     if(clockLabel){ clockLabel.textContent=fmtTime(Math.round(720+ p*660)); }
+    if(!reduceMotion){
+      var vh=window.innerHeight;
+      /* the hero PHOTO itself travels noon -> gold -> candlelight over the first screens */
+      if(heroImg){
+        var hp=Math.min(1,Math.max(0,window.scrollY/(vh*1.5)));
+        heroImg.style.filter='brightness('+(1.06-0.52*hp).toFixed(3)+') sepia('+(0.06+0.44*hp).toFixed(3)+') saturate('+(1.02+0.18*hp-0.30*hp*hp).toFixed(3)+') contrast('+(1+0.06*hp).toFixed(3)+')';
+      }
+      /* rooms drift against the page */
+      for(var ri=0;ri<roomImgs.length;ri++){
+        var rr=roomImgs[ri].parentElement.getBoundingClientRect();
+        if(rr.bottom<-80||rr.top>vh+80) continue;
+        var rc=(rr.top+rr.height/2-vh/2)/vh;
+        roomImgs[ri].style.transform='scale(1.09) translateY('+(rc*-20).toFixed(1)+'px)';
+      }
+    }
   }
   window.addEventListener('scroll',function(){ if(!ticking){ticking=true;requestAnimationFrame(paint);} },{passive:true});
   window.addEventListener('resize',paint);
@@ -571,17 +605,56 @@ html.anim .rv.in{opacity:1;transform:none}
   }
   setTimeout(function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});},2500);
 
+  /* ---------- menu items: staggered reveals, replayed on every tab switch ---------- */
+  document.querySelectorAll('[data-panel]').forEach(function(p){
+    p.querySelectorAll('.dish').forEach(function(d,i){ d.style.transitionDelay=Math.min(i*55,440)+'ms'; });
+  });
+  function revealPanel(p){
+    var ds=p.querySelectorAll('.dish');
+    ds.forEach(function(d){d.classList.remove('in');});
+    void p.offsetWidth;
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){ ds.forEach(function(d){d.classList.add('in');}); }); });
+  }
+
+  /* ---------- spotlight dish: photo answers the button ---------- */
+  var spotPhoto=document.querySelector('.spot-photo'), spotBtn=document.querySelector('.spot .addbtn');
+  if(spotPhoto&&spotBtn){
+    var litOn=function(){spotPhoto.classList.add('lit');}, litOff=function(){spotPhoto.classList.remove('lit');};
+    spotBtn.addEventListener('mouseenter',litOn); spotBtn.addEventListener('mouseleave',litOff);
+    spotBtn.addEventListener('focus',litOn); spotBtn.addEventListener('blur',litOff);
+    spotBtn.addEventListener('click',function(){ litOn(); setTimeout(litOff,1100); });
+  }
+
+  /* ---------- closing embers: ken burns only while on screen ---------- */
+  var kbSec=document.querySelector('.close-sec');
+  if(kbSec&&'IntersectionObserver' in window){
+    var kbio=new IntersectionObserver(function(es){es.forEach(function(e){ kbSec.classList.toggle('kb-on',e.isIntersecting); });},{threshold:.05});
+    kbio.observe(kbSec);
+  } else if(kbSec){ kbSec.classList.add('kb-on'); }
+
   /* ---------- pre-order tray ---------- */
   var order={}; // name -> {price, qty}
   var tray=document.getElementById('tray'), trayList=document.getElementById('trayList'), trayTotal=document.getElementById('trayTotal');
   var notes=document.getElementById('fNotes');
   function money(n){return '$'+n.toFixed(0)}
+  var shownTotal=0, totalAnim=null;
+  function tickTotal(target){
+    if(totalAnim) cancelAnimationFrame(totalAnim);
+    if(reduceMotion){ shownTotal=target; trayTotal.textContent=money(target); return; }
+    var from=shownTotal, start=null;
+    (function stepFn(ts){
+      if(!start) start=ts;
+      var t=Math.min(1,(ts-start)/450), v=from+(target-from)*(1-Math.pow(1-t,3));
+      trayTotal.textContent=money(Math.round(v));
+      if(t<1){ totalAnim=requestAnimationFrame(stepFn); } else { shownTotal=target; trayTotal.textContent=money(target); }
+    })(performance.now());
+  }
   function renderTray(){
     var names=Object.keys(order), total=0, count=0, html='';
     names.forEach(function(n){ total+=order[n].price*order[n].qty; count+=order[n].qty;
       html+='<li><span>'+n+' × '+order[n].qty+'</span><span>'+money(order[n].price*order[n].qty)+' <button type="button" data-remove="'+n+'" aria-label="Remove '+n+'">×</button></span></li>'; });
     trayList.innerHTML=html;
-    trayTotal.textContent=money(total);
+    tickTotal(total);
     tray.classList.toggle('show',count>0);
     document.querySelectorAll('[data-add]').forEach(function(b){
       var on=!!order[b.getAttribute('data-name')];
@@ -592,7 +665,8 @@ html.anim .rv.in{opacity:1;transform:none}
   document.addEventListener('click',function(e){
     var add=e.target.closest('[data-add]');
     if(add){ var n=add.getAttribute('data-name'), pr=parseFloat(add.getAttribute('data-price'));
-      if(order[n]){ order[n].qty++; } else { order[n]={price:pr,qty:1}; } renderTray(); return; }
+      if(order[n]){ order[n].qty++; } else { order[n]={price:pr,qty:1}; } renderTray();
+      tray.classList.remove('pop'); void tray.offsetWidth; tray.classList.add('pop'); return; }
     var rem=e.target.closest('[data-remove]');
     if(rem){ var rn=rem.getAttribute('data-remove'); if(order[rn]){ order[rn].qty--; if(order[rn].qty<=0) delete order[rn]; } renderTray(); }
   });
@@ -603,7 +677,7 @@ html.anim .rv.in{opacity:1;transform:none}
       document.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-selected','false');});
       tab.setAttribute('aria-selected','true');
       var key=tab.getAttribute('data-tab');
-      document.querySelectorAll('[data-panel]').forEach(function(p){ p.hidden = p.getAttribute('data-panel')!==key; });
+      document.querySelectorAll('[data-panel]').forEach(function(p){ var on=p.getAttribute('data-panel')===key; p.hidden=!on; if(on) revealPanel(p); });
     });
   });
 
