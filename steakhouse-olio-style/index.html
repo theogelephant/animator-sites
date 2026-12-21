@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Ember &amp; Oak — Miami Steakhouse | Brickell</title>
+<meta name="description" content="Ember & Oak is a Miami steakhouse in Brickell. Dry-aged cuts over oak fire, a menu you can pre-order from, and a grill that stays on until midnight.">
+<meta name="theme-color" content="#17100b">
+<link rel="canonical" href="https://theogelephant.github.io/animator-sites/steakhouse-olio-style/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ember & Oak — Miami Steakhouse">
+<meta property="og:description" content="Cut thick. Seared over oak. You call the rest. Book a table in Brickell.">
+<meta property="og:url" content="https://theogelephant.github.io/animator-sites/steakhouse-olio-style/">
+<meta property="og:image" content="https://images.pexels.com/photos/7741852/pexels-photo-7741852.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317100b'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23e8a33d' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Playfair+Display:ital,wght@1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Ember & Oak","servesCuisine":"Steakhouse","telephone":"+1-305-555-0100","address":{"@type":"PostalAddress","streetAddress":"1420 Brickell Ave","addressLocality":"Miami","addressRegion":"FL","postalCode":"33131","addressCountry":"US"},"openingHours":"Tu-Su 12:00-24:00","priceRange":"$$"}
+</script>
+<style>
+:root{
+  --sky:#f7f1e3; --sky-ink:#221a11; --gold:#e8a33d; --gold-deep:#b97a1e;
+  --night:#17100b; --night-2:#241610; --cream:#f7f1e3; --cream-dim:#cfc4ae;
+  --line:rgba(34,26,17,.16); --line-light:rgba(247,241,227,.16);
+  --head:'Archivo',sans-serif; --serif:'Playfair Display',serif; --body:'Inter',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{font-family:var(--body);background:var(--sky);color:var(--sky-ink);transition:background-color .25s linear,color .25s linear;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.sample-banner{background:#17100b;color:#f7f1e3;text-align:center;font-size:12.5px;letter-spacing:.04em;padding:8px 12px;position:relative;z-index:60}
+.sample-banner b{color:var(--gold);font-weight:600}
+
+/* ---------- header ---------- */
+header.site{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--sky) 88%,transparent);backdrop-filter:blur(10px);transition:background-color .25s linear;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-family:var(--head);font-weight:900;font-size:24px;letter-spacing:.01em;text-decoration:none;line-height:1}
+.logo span{color:var(--gold-deep)}
+.clockchip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:5px 11px;margin-left:12px;vertical-align:middle;white-space:nowrap}
+.clockchip .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(232,163,61,.25)}
+nav.main{display:flex;gap:26px;font-size:14.5px;font-weight:500}
+nav.main a{text-decoration:none;opacity:.85}
+nav.main a:hover{opacity:1}
+.hd-right{display:flex;align-items:center;gap:10px}
+.langbtn{font:600 12.5px var(--body);border:1px solid var(--line);background:transparent;color:inherit;border-radius:99px;padding:7px 12px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px var(--body);text-decoration:none;border-radius:99px;padding:13px 24px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,background .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-dark{background:#17100b;color:#f7f1e3}
+.btn-gold{background:var(--gold);color:#241505}
+.btn-ghost{border-color:currentColor;background:transparent}
+.btn:focus-visible,.langbtn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold-deep);outline-offset:2px}
+
+/* ---------- hero ---------- */
+.hero{padding:56px 0 0}
+.eyebrow{font:600 12px var(--body);letter-spacing:.22em;text-transform:uppercase;opacity:.65;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:26px;height:1px;background:currentColor}
+h1,h2{font-family:var(--head);font-weight:900;line-height:.98;letter-spacing:-.015em}
+h1{font-size:clamp(46px,8.5vw,104px);margin:18px 0 8px}
+h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:500;letter-spacing:0}
+.hero-sub{font-size:clamp(16px,2vw,19px);max-width:52ch;opacity:.78;margin:14px 0 26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hero-photo{margin-top:44px;border-radius:22px;overflow:hidden;position:relative}
+.hero-photo img{width:100%;height:clamp(300px,52vw,560px);object-fit:cover}
+.hero-photo figcaption{position:absolute;left:16px;bottom:16px;background:rgba(23,16,11,.72);color:#f7f1e3;backdrop-filter:blur(6px);padding:9px 14px;border-radius:12px;font-size:13.5px}
+.hero-photo figcaption b{color:var(--gold)}
+
+/* ---------- spotlight ---------- */
+.spot{padding:96px 0 10px}
+.spot-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.spot h2{font-size:clamp(40px,6vw,76px);margin:14px 0 10px}
+.spot .meta{font:600 17px var(--body);margin-bottom:12px}
+.spot .meta b{color:var(--gold-deep)}
+.spot p{opacity:.78;max-width:44ch;margin-bottom:24px;font-size:16.5px;line-height:1.55}
+.spot-photo{border-radius:22px;overflow:hidden}
+.spot-photo img{width:100%;height:clamp(320px,44vw,520px);object-fit:cover}
+.addbtn{display:inline-flex;align-items:center;gap:10px;background:#17100b;color:#f7f1e3;border:none;border-radius:99px;padding:13px 22px;font:600 15px var(--body);cursor:pointer}
+.addbtn .plus{width:24px;height:24px;border-radius:50%;background:var(--gold);color:#241505;display:grid;place-items:center;font-size:17px;line-height:1}
+.addbtn.added{background:#3d6420}
+
+/* ---------- transition band ---------- */
+.band{margin-top:96px;position:relative;border-radius:0;overflow:hidden}
+.band img{width:100%;height:clamp(340px,56vh,520px);object-fit:cover}
+.band .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,9,5,.66),rgba(15,9,5,.12) 60%)}
+.band .band-in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;color:#f7f1e3}
+.band h2{font-size:clamp(38px,5.6vw,68px);max-width:12ch}
+.band p{margin-top:12px;opacity:.85;max-width:40ch;font-size:16.5px}
+
+/* ---------- menu ---------- */
+.menu-sec{background:var(--night);color:var(--cream);margin-top:0;padding:88px 0 110px;border-radius:28px 28px 0 0}
+.menu-sec h2{font-size:clamp(40px,6vw,72px);margin:12px 0 6px}
+.menu-sec .lede{opacity:.75;font-size:16.5px}
+.example-note{font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;opacity:.55;margin-top:10px}
+.tabs{display:flex;gap:8px;margin:34px 0 8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;font:600 14.5px var(--body);color:var(--cream);background:transparent;border:1px solid var(--line-light);border-radius:99px;padding:10px 18px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:#241505}
+.dish{display:flex;align-items:center;gap:16px;padding:16px 4px;border-bottom:1px solid var(--line-light)}
+.dish img{width:58px;height:58px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.dish .d-main{flex:1;min-width:0}
+.dish .d-name{font:700 17.5px var(--head);letter-spacing:.01em}
+.dish .d-desc{font-size:13.5px;opacity:.62;margin-top:2px}
+.dish .d-price{font:700 16.5px var(--body);white-space:nowrap}
+.dish .d-price small{display:block;text-align:right;font-weight:500;font-size:12px;opacity:.55}
+.plusbtn{width:42px;height:42px;flex:0 0 auto;border-radius:50%;border:1px solid var(--line-light);background:transparent;color:var(--gold);font-size:22px;cursor:pointer;display:grid;place-items:center;transition:background .15s,transform .1s}
+.plusbtn:active{transform:scale(.92)}
+.plusbtn.in{background:var(--gold);color:#241505;border-color:var(--gold)}
+
+/* ---------- order tray ---------- */
+.tray{position:fixed;right:18px;bottom:96px;z-index:55;width:min(348px,calc(100vw - 36px));background:#fffdf7;color:#241a10;border-radius:18px;box-shadow:0 22px 50px rgba(10,5,2,.4);padding:16px 18px;transform:translateY(16px);opacity:0;pointer-events:none;transition:.25s ease}
+.tray.show{transform:none;opacity:1;pointer-events:auto}
+.tray h3{font:800 16px var(--head);display:flex;justify-content:space-between;align-items:baseline}
+.tray h3 span{font:700 18px var(--body);color:var(--gold-deep)}
+.tray ul{list-style:none;margin:10px 0;max-height:168px;overflow:auto}
+.tray li{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;padding:5px 0;border-bottom:1px dashed rgba(36,26,16,.14)}
+.tray li button{background:none;border:none;color:#b03a1e;font-size:16px;cursor:pointer;padding:2px 6px}
+.tray .t-note{font-size:12px;opacity:.6;margin-top:8px}
+.tray .t-book{display:block;text-align:center;margin-top:10px;background:#17100b;color:#f7f1e3;text-decoration:none;font-weight:600;border-radius:99px;padding:11px}
+
+/* ---------- story ---------- */
+.story{position:relative;color:#f7f1e3;overflow:hidden}
+.story img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,8,4,.82),rgba(15,8,4,.35) 62%,rgba(15,8,4,.1))}
+.story .story-in{position:relative;padding:110px 0}
+.story h2{font-size:clamp(38px,5.6vw,66px);max-width:11ch}
+.story p{margin-top:16px;max-width:46ch;line-height:1.6;opacity:.88;font-size:16.5px}
+
+/* ---------- rooms ---------- */
+.rooms{padding:96px 0}
+.rooms h2{font-size:clamp(38px,5.6vw,66px);margin:12px 0 30px}
+.room-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.room{border-radius:22px;overflow:hidden;position:relative;min-height:420px;display:flex;align-items:flex-end;color:#f7f1e3}
+.room img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.room .r-veil{position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,8,4,.78),rgba(15,8,4,0) 55%)}
+.room .r-in{position:relative;padding:28px}
+.room h3{font:800 clamp(26px,3.4vw,38px) var(--head);line-height:1.02}
+.room h3 em{font-family:var(--serif);font-style:italic;font-weight:500}
+.room p{opacity:.85;margin-top:8px;font-size:15.5px;max-width:36ch}
+
+/* ---------- booking ---------- */
+.book{background:var(--night);color:var(--cream);padding:96px 0 120px}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.book h2{font-size:clamp(40px,6vw,72px);margin:12px 0 10px}
+.book .lede{opacity:.75;max-width:42ch;line-height:1.55}
+.dialbox{margin-top:34px;display:flex;align-items:center;gap:26px}
+.dial{width:190px;height:190px;flex:0 0 auto;cursor:grab;touch-action:none}
+.dial:active{cursor:grabbing}
+.timebig{font:800 34px var(--head)}
+.stepper{display:flex;gap:8px;margin-top:10px}
+.stepper button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line-light);background:transparent;color:var(--gold);font-size:20px;cursor:pointer}
+form.bookform{display:grid;gap:14px}
+form.bookform label{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.75;display:block;margin-bottom:6px}
+form.bookform input,form.bookform select,form.bookform textarea{width:100%;background:#fffdf7;color:#241a10;border:none;border-radius:12px;padding:13px 14px;font:400 15.5px var(--body)}
+form.bookform textarea{min-height:74px;resize:vertical}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:600 13.5px var(--body);border:1px solid var(--line-light);background:transparent;color:var(--cream);border-radius:99px;padding:8px 14px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--gold);color:#241505;border-color:var(--gold)}
+.form-ok{display:none;background:#2c4d1c;color:#eaf5dd;border-radius:12px;padding:14px 16px;font-size:15px}
+.form-ok.show{display:block}
+
+/* ---------- close / footer ---------- */
+.close-sec{position:relative;color:#f7f1e3;overflow:hidden}
+.close-sec img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.close-sec .veil{position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,8,4,.9),rgba(15,8,4,.55))}
+.close-in{position:relative;padding:100px 0 46px}
+.close-in h2{font-size:clamp(42px,7vw,84px);max-width:12ch}
+.close-cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 40px}
+.visit{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;border-top:1px solid var(--line-light);padding-top:28px;font-size:15px;line-height:1.6}
+.visit h4{font:700 12.5px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.visit a{text-decoration:none;border-bottom:1px solid rgba(232,163,61,.5)}
+footer.site{position:relative;color:var(--cream-dim);font-size:13.5px;padding:26px 0 110px}
+footer.site .f-in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line-light);padding-top:20px}
+footer.site a{color:var(--gold);text-decoration:none}
+
+/* ---------- sticky mobile bar ---------- */
+.stickybar{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:56;background:rgba(23,16,11,.94);backdrop-filter:blur(8px);border-radius:99px;display:none;align-items:center;justify-content:space-between;padding:7px;box-shadow:0 14px 34px rgba(10,5,2,.35)}
+.stickybar a{color:#f7f1e3;text-decoration:none;font:600 14.5px var(--body);padding:10px 16px;border-radius:99px}
+.stickybar a.mid{background:var(--gold);color:#241505}
+
+/* ---------- reveals ---------- */
+html.anim .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+html.anim .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  nav.main{display:none}
+  .spot-grid,.book-grid{grid-template-columns:1fr;gap:30px}
+  .room-grid{grid-template-columns:1fr}
+  .room{min-height:340px}
+  .visit{grid-template-columns:1fr}
+  .stickybar{display:flex}
+  .tray{bottom:86px}
+  .hero{padding-top:38px}
+  .dialbox{gap:18px}
+  .dial{width:158px;height:158px}
+  footer.site{padding-bottom:104px}
+}
+@media (min-width:901px){
+  .dish{padding:18px 4px}
+  .menu-list{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}
+}
+</style>
+</head>
+<body>
+
+<div class="sample-banner"><span data-en="Sample design by" data-es="Diseño de muestra por">Sample design by</span> <b>Seba Sites</b> — <span data-en="a preview, not the live site" data-es="una vista previa, no el sitio real">a preview, not the live site</span></div>
+
+<header class="site">
+  <div class="wrap hd">
+    <div>
+      <a class="logo" href="#top">EMBER <span>&amp;</span> OAK</a>
+      <span class="clockchip" aria-hidden="true"><span class="dot"></span><span id="clockLabel">12:00 PM</span></span>
+    </div>
+    <nav class="main" aria-label="Main">
+      <a href="#menu" data-en="Menu" data-es="Menú">Menu</a>
+      <a href="#story" data-en="Story" data-es="Historia">Story</a>
+      <a href="#rooms" data-en="Rooms" data-es="Salones">Rooms</a>
+      <a href="#book" data-en="Find us" data-es="Visítanos">Find us</a>
+    </nav>
+    <div class="hd-right">
+      <button class="langbtn" id="langBtn" type="button" aria-label="Cambiar a español">ES</button>
+      <a class="btn btn-dark" href="#book" data-en="Book a table" data-es="Reservar mesa">Book a table</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO · noon -->
+  <section class="hero wrap">
+    <p class="eyebrow rv" data-en="Brickell · Miami · Oak-fired" data-es="Brickell · Miami · Al fuego de roble">Brickell · Miami · Oak-fired</p>
+    <h1 class="rv"><span data-en="Cut thick." data-es="Corte grueso.">Cut thick.</span><br>
+    <span data-en="Seared over oak." data-es="Sellado al roble.">Seared over oak.</span><br>
+    <em data-en="You call the rest." data-es="Tú decides el resto.">You call the rest.</em></h1>
+    <p class="hero-sub rv" data-en="Dry-aged steaks, sides with a point of view, and sauces made in-house. See the dishes, tap to pre-order, and sit down to a table that is already working for you." data-es="Cortes madurados, acompañantes con carácter y salsas hechas en casa. Mira los platos, toca para pre-ordenar y siéntate a una mesa que ya trabaja para ti.">Dry-aged steaks, sides with a point of view, and sauces made in-house. See the dishes, tap to pre-order, and sit down to a table that is already working for you.</p>
+    <div class="hero-cta rv">
+      <a class="btn btn-dark" href="#book" data-en="Book a table" data-es="Reservar mesa">Book a table</a>
+      <a class="btn btn-ghost" href="#menu" data-en="See the menu" data-es="Ver el menú">See the menu</a>
+    </div>
+    <figure class="hero-photo rv">
+      <img src="https://images.pexels.com/photos/7741852/pexels-photo-7741852.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Grilled ribeye steak on a wooden board with rosemary and sauces" fetchpriority="high">
+      <figcaption><b data-en="Today at the pass:" data-es="Hoy en la cocina:">Today at the pass:</b> <span data-en="45-day dry-aged ribeye, finished over oak embers." data-es="Ribeye madurado 45 días, terminado sobre brasas de roble.">45-day dry-aged ribeye, finished over oak embers.</span></figcaption>
+    </figure>
+  </section>
+
+  <!-- SPOTLIGHT DISH · afternoon gold -->
+  <section class="spot wrap">
+    <div class="spot-grid">
+      <div class="rv">
+        <p class="eyebrow" data-en="The one to share" data-es="El de compartir">The one to share</p>
+        <h2>The<br>T-Bone</h2>
+        <p class="meta">700 gm · <b>$68</b></p>
+        <p data-en="Tenderloin and strip on one bone. Any two sides, any two sauces. Add it to your booking and it hits the fire the minute you sit down." data-es="Lomo y bife en un solo hueso. Dos acompañantes y dos salsas a tu elección. Agrégalo a tu reserva y entra al fuego en cuanto te sientas.">Tenderloin and strip on one bone. Any two sides, any two sauces. Add it to your booking and it hits the fire the minute you sit down.</p>
+        <button class="addbtn" type="button" data-add data-name="T-Bone" data-price="68"><span class="plus">+</span><span data-en="Add to my booking" data-es="Agregar a mi reserva">Add to my booking</span></button>
+      </div>
+      <div class="spot-photo rv">
+        <img src="https://images.pexels.com/photos/36691297/pexels-photo-36691297.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="T-bone steak served with asparagus and roasted potatoes" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSITION · the candles -->
+  <section class="band">
+    <img src="https://images.pexels.com/photos/18823960/pexels-photo-18823960.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Candlelit terrace tables at dusk" loading="lazy">
+    <div class="veil"></div>
+    <div class="band-in wrap">
+      <h2 class="rv"><span data-en="Then the candles" data-es="Luego salen">Then the candles</span><br><em data-en="come out." data-es="las velas.">come out.</em></h2>
+      <p class="rv" data-en="Birthdays, long tables, dinner for two. Tell us when you book and the table is set before you arrive." data-es="Cumpleaños, mesas largas, cena para dos. Dinos al reservar y la mesa está lista antes de que llegues.">Birthdays, long tables, dinner for two. Tell us when you book and the table is set before you arrive.</p>
+    </div>
+  </section>
+
+  <!-- MENU · night -->
+  <section class="menu-sec" id="menu">
+    <div class="wrap">
+      <p class="eyebrow rv" style="color:var(--gold)" data-en="Pre-order before you sit" data-es="Pre-ordena antes de sentarte">Pre-order before you sit</p>
+      <h2 class="rv" data-en="The menu" data-es="El menú">The menu</h2>
+      <p class="lede rv" data-en="Tap a dish to add it to your booking." data-es="Toca un plato para agregarlo a tu reserva.">Tap a dish to add it to your booking.</p>
+      <p class="example-note rv" data-en="Example prices — sample menu" data-es="Precios de ejemplo — menú de muestra">Example prices — sample menu</p>
+
+      <div class="tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab" role="tab" aria-selected="true" data-tab="steaks" data-en="Steaks and platters" data-es="Cortes y bandejas">Steaks and platters</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="starters" data-en="Starters" data-es="Entradas">Starters</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="drinks" data-en="Drinks and dessert" data-es="Bebidas y postre">Drinks and dessert</button>
+      </div>
+
+      <div class="menu-list" data-panel="steaks">
+        <div class="dish">
+          <img src="https://images.pexels.com/photos/29095927/pexels-photo-29095927.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Bone-in ribeye on a dark board with flaked salt" loading="lazy">
+          <div class="d-main"><div class="d-name">Bone-in Ribeye</div><div class="d-desc" data-en="45-day dry-aged, oak finish" data-es="Madurado 45 días, terminado al roble">45-day dry-aged, oak finish</div></div>
+          <div class="d-price">$62<small>300 gm</small></div>
+          <button class="plusbtn" type="button" data-add data-name="Bone-in Ribeye" data-price="62" aria-label="Add Bone-in Ribeye to booking">+</button>
+        </div>
+        <div class="dish">
+          <img src="https://images.pexels.com/photos/36750232/pexels-photo-36750232.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Tomahawk steak on a wooden board" loading="lazy">
+          <div class="d-main"><div class="d-name">Tomahawk for Two</div><div class="d-desc" data-en="On the bone, carved at the table" data-es="Con hueso, cortado en la mesa">On the bone, carved at the table</div></div>
+          <div class="d-price">$118<small>900 gm</small></div>
+          <button class="plusbtn" type="button" data-add data-name="Tomahawk for Two" data-price="118" aria-label="Add Tomahawk for Two to booking">+</button>
+        </div>
+        <div class="dish">
+          <img src="https://images.pexels.com/photos/4661888/pexels-photo-4661888.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Sliced filet mignon stacked on a board" loading="lazy">
+          <div class="d-main"><div class="d-name">Filet Mignon</div><div class="d-desc" data-en="Center cut, bone-marrow butter" data-es="Corte central, mantequilla de tuétano">Center cut, bone-marrow butter</div></div>
+          <div class="d-price">$54<small>250 gm</small></div>
+          <button class="plusbtn" type="button" data-add data-name="Filet Mignon" data-price="54" aria-label="Add Filet Mignon to booking">+</button>
+        </div>
+        <div class="dish">
+          <img src="https://images.pexels.com/photos/36682999/pexels-photo-36682999.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Close-up of a grilled New York strip with peppercorns" loading="lazy">
+          <div class="d-main"><div class="d-name">New York Strip</div><div class="d-desc" data-en="Cracked pepper crust, ember onions" data-es="Costra de pimienta, cebollas a la brasa">Cracked pepper crust, ember onions</div></div>
+          <div class="d-price">$48<small>300 gm</small></div>
+          <button class="plusbtn" type="button" data-add data-name="New York Strip" data-price="48" aria-label="Add New York Strip to booking">+</button>
+        </div>
+        <div class="dish">
+          <img src="https://images.pexels.com/photos/31224908/pexels-photo-31224908.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Porterhouse steak on a board with chili peppers" loading="lazy">
+          <div class="d-main"><div class="d-name">Porterhouse</div><div class="d-desc" data-en="The T-bone's bigger brother" data-es="El hermano mayor del T-bone">The T-bone's bigger brother</div></div>
+          <div class="d-price">$84<small>800 gm</small></div>
+          <button class="plusbtn" type="button" data-add data-name="Porterhouse" data-price="84" aria-label="Add Porterhouse to booking">+</button>
+        </div>
+        <div class="dish">
+          <img src="https://images.pexels.com/photos/29095939/pexels-photo-29095939.jpeg?auto=compress&cs=tinysrgb&w=200" alt="T-bone steak with a glass of red wine" loading="lazy">
+          <div class="d-main"><div class="d-name">T-Bone</div><div class="d-desc" data-en="Any two sides, any two sauces" data-es="Dos acompañantes y dos salsas a elegir">Any two sides, any two sauces</div></div>
+          <div class="d-price">$68<small>700 gm</small></div>
+          <button class="plusbtn" type="button" data-add data-name="T-Bone" data-price="68" aria-label="Add T-Bone to booking">+</button>
+        </div>
+      </div>
+
+      <div class="menu-list" data-panel="starters" hidden>
+        <div class="dish">
+          <img src="https://images.pexels.com/photos/30882828/pexels-photo-30882828.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Burrata with heirloom tomatoes and basil" loading="lazy">
+          <div class="d-main"><div class="d-name">Burrata &amp; Heirloom Tomato</div><div class="d-desc" data-en="Basil oil, aged balsamic, grilled bread" data-es="Aceite de albahaca, balsámico añejo, pan a la parrilla">Basil oil, aged balsamic, grilled bread</div></div>
+          <div class="d-price">$19<small data-en="to share" data-es="para compartir">to share</small></div>
+          <button class="plusbtn" type="button" data-add data-name="Burrata & Heirloom Tomato" data-price="19" aria-label="Add Burrata and Heirloom Tomato to booking">+</button>
+        </div>
+        <div class="dish">
+          <img src="https://images.pexels.com/photos/39452706/pexels-photo-39452706.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Grilled octopus with herbs on an elegant plate" loading="lazy">
+          <div class="d-main"><div class="d-name">Charred Octopus</div><div class="d-desc" data-en="Smoked paprika, crispy potato, lemon ash" data-es="Pimentón ahumado, papa crocante, ceniza de limón">Smoked paprika, crispy potato, lemon ash</div></div>
+          <div class="d-price">$24<small data-en="starter" data-es="entrada">starter</small></div>
+          <button class="plusbtn" type="button" data-add data-name="Charred Octopus" data-price="24" aria-label="Add Charred Octopus to booking">+</button>
+        </div>
+      </div>
+
+      <div class="menu-list" data-panel="drinks" hidden>
+        <div class="dish">
+          <img src="https://images.pexels.com/photos/29707925/pexels-photo-29707925.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Smoked old fashioned cocktail on a bar counter" loading="lazy">
+          <div class="d-main"><div class="d-name">Smoked Old Fashioned</div><div class="d-desc" data-en="Oak smoke, demerara, orange oils" data-es="Humo de roble, demerara, aceites de naranja">Oak smoke, demerara, orange oils</div></div>
+          <div class="d-price">$17<small data-en="bar" data-es="barra">bar</small></div>
+          <button class="plusbtn" type="button" data-add data-name="Smoked Old Fashioned" data-price="17" aria-label="Add Smoked Old Fashioned to booking">+</button>
+        </div>
+        <div class="dish">
+          <img src="https://images.pexels.com/photos/11898906/pexels-photo-11898906.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Bottle of red wine beside a steak in the dining room" loading="lazy">
+          <div class="d-main"><div class="d-name">Sommelier's Red</div><div class="d-desc" data-en="By the glass — ask what is open tonight" data-es="Por copa — pregunta qué está abierto hoy">By the glass — ask what is open tonight</div></div>
+          <div class="d-price">$16<small data-en="glass" data-es="copa">glass</small></div>
+          <button class="plusbtn" type="button" data-add data-name="Sommelier's Red" data-price="16" aria-label="Add Sommelier's Red to booking">+</button>
+        </div>
+        <div class="dish">
+          <img src="https://images.pexels.com/photos/30181075/pexels-photo-30181075.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Dark chocolate tart with caramel being sliced" loading="lazy">
+          <div class="d-main"><div class="d-name">Dark Chocolate Tart</div><div class="d-desc" data-en="Salted caramel, cocoa-nib crunch" data-es="Caramelo salado, crocante de cacao">Salted caramel, cocoa-nib crunch</div></div>
+          <div class="d-price">$14<small data-en="dessert" data-es="postre">dessert</small></div>
+          <button class="plusbtn" type="button" data-add data-name="Dark Chocolate Tart" data-price="14" aria-label="Add Dark Chocolate Tart to booking">+</button>
+        </div>
+        <div class="dish">
+          <img src="https://images.pexels.com/photos/17303221/pexels-photo-17303221.jpeg?auto=compress&cs=tinysrgb&w=200" alt="Chocolate dessert served in the dining room" loading="lazy">
+          <div class="d-main"><div class="d-name">Burnt Basque Cheesecake</div><div class="d-desc" data-en="Caramelized top, macerated plums" data-es="Parte superior caramelizada, ciruelas maceradas">Caramelized top, macerated plums</div></div>
+          <div class="d-price">$13<small data-en="dessert" data-es="postre">dessert</small></div>
+          <button class="plusbtn" type="button" data-add data-name="Burnt Basque Cheesecake" data-price="13" aria-label="Add Burnt Basque Cheesecake to booking">+</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER TRAY -->
+  <aside class="tray" id="tray" aria-live="polite">
+    <h3><span data-en="Your pre-order" data-es="Tu pre-orden">Your pre-order</span><span id="trayTotal">$0</span></h3>
+    <ul id="trayList"></ul>
+    <a class="t-book" href="#book" data-en="Add it to my table booking" data-es="Agregarlo a mi reserva">Add it to my table booking</a>
+    <p class="t-note" data-en="Example prices. Nothing is charged — the kitchen just gets a head start." data-es="Precios de ejemplo. No se cobra nada — la cocina solo gana tiempo.">Example prices. Nothing is charged — the kitchen just gets a head start.</p>
+  </aside>
+
+  <!-- STORY · embers -->
+  <section class="story" id="story">
+    <img class="bg" src="https://images.pexels.com/photos/18299586/pexels-photo-18299586.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" loading="lazy">
+    <div class="veil"></div>
+    <div class="story-in wrap">
+      <h2 class="rv"><span data-en="It started" data-es="Todo empezó">It started</span><br><em data-en="with oak." data-es="con roble.">with oak.</em></h2>
+      <p class="rv" data-en="Before the first table was set in Brickell, there was a simple rule: great steak does not come from shortcuts. It comes from dry-aged beef, a fire that is never rushed, and respect for the ingredient in front of you." data-es="Antes de poner la primera mesa en Brickell, hubo una regla simple: un gran corte no sale de atajos. Sale de carne madurada, un fuego sin prisa y respeto por el ingrediente que tienes enfrente.">Before the first table was set in Brickell, there was a simple rule: great steak does not come from shortcuts. It comes from dry-aged beef, a fire that is never rushed, and respect for the ingredient in front of you.</p>
+    </div>
+  </section>
+
+  <!-- ROOMS -->
+  <section class="rooms wrap" id="rooms">
+    <p class="eyebrow rv" data-en="Two rooms, two moods" data-es="Dos salones, dos ambientes">Two rooms, two moods</p>
+    <h2 class="rv"><span data-en="Pick your" data-es="Elige tu">Pick your</span> <em data-en="light." data-es="luz.">light.</em></h2>
+    <div class="room-grid">
+      <article class="room rv">
+        <img src="https://images.pexels.com/photos/18823963/pexels-photo-18823963.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Garden terrace with wicker chairs and green hedges" loading="lazy">
+        <div class="r-veil"></div>
+        <div class="r-in">
+          <h3><span data-en="Sit in" data-es="Siéntate en">Sit in</span> <em data-en="the garden" data-es="el jardín">the garden</em></h3>
+          <p data-en="Open air, green walls and hanging plants. Room for up to thirty guests." data-es="Aire libre, paredes verdes y plantas colgantes. Espacio para hasta treinta invitados.">Open air, green walls and hanging plants. Room for up to thirty guests.</p>
+        </div>
+      </article>
+      <article class="room rv">
+        <img src="https://images.pexels.com/photos/16046683/pexels-photo-16046683.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Dim dining room with hanging lamps and leather seating" loading="lazy">
+        <div class="r-veil"></div>
+        <div class="r-in">
+          <h3><span data-en="Or the" data-es="O en">Or the</span> <em data-en="fire room" data-es="el salón del fuego">fire room</em></h3>
+          <p data-en="Low light, leather, and the grill in view. Twelve tables, all of them close to the action." data-es="Luz baja, cuero y la parrilla a la vista. Doce mesas, todas cerca de la acción.">Low light, leather, and the grill in view. Twelve tables, all of them close to the action.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- BOOKING · night -->
+  <section class="book" id="book">
+    <div class="wrap book-grid">
+      <div class="rv">
+        <p class="eyebrow" style="color:var(--gold)" data-en="Turn the clock" data-es="Gira el reloj">Turn the clock</p>
+        <h2 data-en="Save us a table" data-es="Guárdanos una mesa">Save us a table</h2>
+        <p class="lede" data-en="Drag the hand, or use the buttons. Pick a day, tell us how many, and we will have the candles ready." data-es="Arrastra la aguja o usa los botones. Elige el día, dinos cuántos son y tendremos las velas listas.">Drag the hand, or use the buttons. Pick a day, tell us how many, and we will have the candles ready.</p>
+        <div class="dialbox">
+          <svg class="dial" id="dial" viewBox="0 0 200 200" role="img" aria-label="Clock time picker">
+            <circle cx="100" cy="100" r="96" fill="#2b1a10"/>
+            <circle cx="100" cy="100" r="96" fill="none" stroke="#e8a33d" stroke-opacity=".35" stroke-width="2"/>
+            <g font-family="Archivo,sans-serif" font-weight="800" font-size="19" fill="#f7f1e3" text-anchor="middle">
+              <text x="100" y="34">12</text><text x="166" y="107">3</text><text x="100" y="180">6</text><text x="34" y="107">9</text>
+            </g>
+            <g id="dialHand">
+              <line x1="100" y1="100" x2="100" y2="42" stroke="#e8a33d" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="100" cy="42" r="9" fill="#e8a33d"/>
+            </g>
+            <circle cx="100" cy="100" r="10" fill="#f7f1e3"/>
+          </svg>
+          <div>
+            <div class="timebig" id="timeLabel">7:00 PM</div>
+            <p style="opacity:.65;font-size:13.5px;margin-top:4px" data-en="Kitchen till 11 PM · Grill till midnight" data-es="Cocina hasta las 11 PM · Parrilla hasta medianoche">Kitchen till 11 PM · Grill till midnight</p>
+            <div class="stepper">
+              <button type="button" id="tMinus" aria-label="Earlier time">−</button>
+              <button type="button" id="tPlus" aria-label="Later time">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="bookform rv" id="bookForm" novalidate>
+        <div>
+          <label data-en="Day" data-es="Día">Day</label>
+          <div class="chips" id="dayChips">
+            <button type="button" class="chip" data-day="Today" aria-pressed="true" data-en="Today" data-es="Hoy">Today</button>
+            <button type="button" class="chip" data-day="Tomorrow" aria-pressed="false" data-en="Tomorrow" data-es="Mañana">Tomorrow</button>
+            <button type="button" class="chip" data-day="This Friday" aria-pressed="false" data-en="This Friday" data-es="Este viernes">This Friday</button>
+            <button type="button" class="chip" data-day="This Saturday" aria-pressed="false" data-en="This Saturday" data-es="Este sábado">This Saturday</button>
+          </div>
+        </div>
+        <div class="frow">
+          <div>
+            <label for="fGuests" data-en="Guests" data-es="Invitados">Guests</label>
+            <select id="fGuests"><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8+</option></select>
+          </div>
+          <div>
+            <label for="fRoom" data-en="Where" data-es="Dónde">Where</label>
+            <select id="fRoom">
+              <option data-en="Garden" data-es="Jardín">Garden</option>
+              <option data-en="Fire room" data-es="Salón del fuego">Fire room</option>
+              <option data-en="No preference" data-es="Sin preferencia">No preference</option>
+            </select>
+          </div>
+        </div>
+        <div class="frow">
+          <div><label for="fName" data-en="Your name" data-es="Tu nombre">Your name</label><input id="fName" type="text" autocomplete="name" required></div>
+          <div><label for="fPhone" data-en="Your phone" data-es="Tu teléfono">Your phone</label><input id="fPhone" type="tel" autocomplete="tel" required></div>
+        </div>
+        <div>
+          <label for="fNotes" data-en="Anything we should know?" data-es="¿Algo que debamos saber?">Anything we should know?</label>
+          <textarea id="fNotes"></textarea>
+        </div>
+        <button class="btn btn-gold" type="submit" style="justify-content:center" data-en="Book this table" data-es="Reservar esta mesa">Book this table</button>
+        <p class="form-ok" id="formOk" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- CLOSE -->
+  <section class="close-sec">
+    <img class="bg" src="https://images.pexels.com/photos/18299586/pexels-photo-18299586.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" loading="lazy">
+    <div class="veil"></div>
+    <div class="close-in wrap">
+      <h2 class="rv"><span data-en="The grill stays on" data-es="La parrilla sigue">The grill stays on</span><br><em data-en="until midnight." data-es="hasta medianoche.">until midnight.</em></h2>
+      <div class="close-cta rv">
+        <a class="btn btn-gold" href="#book" data-en="Book a table" data-es="Reservar mesa">Book a table</a>
+        <a class="btn btn-ghost" style="color:#f7f1e3" href="https://wa.me/13055550100" target="_blank" rel="noopener" data-en="Message us on WhatsApp" data-es="Escríbenos por WhatsApp">Message us on WhatsApp</a>
+      </div>
+      <div class="visit">
+        <div>
+          <h4 data-en="Come by" data-es="Visítanos">Come by</h4>
+          <p>1420 Brickell Ave<br>Miami, FL 33131<br><a href="https://maps.google.com/?q=1420+Brickell+Ave+Miami+FL" target="_blank" rel="noopener" data-en="See it on the map" data-es="Ver en el mapa">See it on the map</a></p>
+        </div>
+        <div>
+          <h4 data-en="Every day" data-es="Todos los días">Every day</h4>
+          <p><span data-en="Tue – Sun · 12 PM to 12 AM" data-es="Mar – Dom · 12 PM a 12 AM">Tue – Sun · 12 PM to 12 AM</span><br><a href="tel:+13055550100">(305) 555-0100</a></p>
+        </div>
+        <div>
+          <h4 data-en="At home" data-es="En casa">At home</h4>
+          <p data-en="Delivery through the usual apps. The T-bone travels better than you would think." data-es="Delivery por las apps de siempre. El T-bone viaja mejor de lo que crees.">Delivery through the usual apps. The T-bone travels better than you would think.</p>
+        </div>
+      </div>
+      <footer class="site">
+        <div class="f-in">
+          <span>© 2026 Ember &amp; Oak — <span data-en="Sample design" data-es="Diseño de muestra">Sample design</span></span>
+          <span><span data-en="Website by" data-es="Página web por">Website by</span> <a href="https://sebasites.com" target="_blank" rel="noopener">Seba Sites</a></span>
+        </div>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<!-- STICKY MOBILE BAR -->
+<nav class="stickybar" aria-label="Quick actions">
+  <a href="#menu" data-en="Menu" data-es="Menú">Menu</a>
+  <a class="mid" href="#book" data-en="Book a table" data-es="Reservar">Book a table</a>
+  <a href="tel:+13055550100" data-en="Call" data-es="Llamar">Call</a>
+</nav>
+
+<script>
+(function(){
+  "use strict";
+  document.documentElement.classList.add('anim');
+
+  /* ---------- day to night scroll light ---------- */
+  var stops=[
+    {p:0.00,bg:[247,241,227],ink:[34,26,17]},
+    {p:0.30,bg:[243,226,188],ink:[43,29,13]},
+    {p:0.55,bg:[214,164,96], ink:[46,26,8]},
+    {p:0.78,bg:[110,66,32],  ink:[250,240,222]},
+    {p:1.00,bg:[23,16,11],   ink:[247,241,227]}
+  ];
+  function lerp(a,b,t){return Math.round(a+(b-a)*t)}
+  function mix(c1,c2,t){return [lerp(c1[0],c2[0],t),lerp(c1[1],c2[1],t),lerp(c1[2],c2[2],t)]}
+  var clockLabel=document.getElementById('clockLabel');
+  function fmtTime(mins){
+    var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM',h12=h%12; if(h12===0)h12=12;
+    return h12+':'+(m<10?'0':'')+m+' '+ap;
+  }
+  var ticking=false;
+  function paint(){
+    ticking=false;
+    var max=document.documentElement.scrollHeight-window.innerHeight;
+    var p=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;
+    var a=stops[0],b=stops[stops.length-1];
+    for(var i=0;i<stops.length-1;i++){ if(p>=stops[i].p&&p<=stops[i+1].p){a=stops[i];b=stops[i+1];break;} }
+    var t=(p-a.p)/Math.max(.0001,(b.p-a.p));
+    var bg=mix(a.bg,b.bg,t),ink=mix(a.ink,b.ink,t);
+    document.body.style.backgroundColor='rgb('+bg.join(',')+')';
+    document.body.style.color='rgb('+ink.join(',')+')';
+    document.querySelector('header.site').style.setProperty('--sky','rgb('+bg.join(',')+')');
+    if(clockLabel){ clockLabel.textContent=fmtTime(Math.round(720+ p*660)); }
+  }
+  window.addEventListener('scroll',function(){ if(!ticking){ticking=true;requestAnimationFrame(paint);} },{passive:true});
+  window.addEventListener('resize',paint);
+  paint();
+
+  /* ---------- reveals ---------- */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){e.target.classList.add('in'); io.unobserve(e.target);} });},{threshold:.12});
+    document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  } else {
+    document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});
+  }
+  setTimeout(function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});},2500);
+
+  /* ---------- pre-order tray ---------- */
+  var order={}; // name -> {price, qty}
+  var tray=document.getElementById('tray'), trayList=document.getElementById('trayList'), trayTotal=document.getElementById('trayTotal');
+  var notes=document.getElementById('fNotes');
+  function money(n){return '$'+n.toFixed(0)}
+  function renderTray(){
+    var names=Object.keys(order), total=0, count=0, html='';
+    names.forEach(function(n){ total+=order[n].price*order[n].qty; count+=order[n].qty;
+      html+='<li><span>'+n+' × '+order[n].qty+'</span><span>'+money(order[n].price*order[n].qty)+' <button type="button" data-remove="'+n+'" aria-label="Remove '+n+'">×</button></span></li>'; });
+    trayList.innerHTML=html;
+    trayTotal.textContent=money(total);
+    tray.classList.toggle('show',count>0);
+    document.querySelectorAll('[data-add]').forEach(function(b){
+      var on=!!order[b.getAttribute('data-name')];
+      b.classList.toggle('in',on); if(b.classList.contains('addbtn')){ b.classList.toggle('added',on); }
+    });
+    if(notes){ notes.value = count? ('Pre-order: '+names.map(function(n){return n+' × '+order[n].qty}).join(', ')+' — '+money(total)+' (example prices)') : ''; }
+  }
+  document.addEventListener('click',function(e){
+    var add=e.target.closest('[data-add]');
+    if(add){ var n=add.getAttribute('data-name'), pr=parseFloat(add.getAttribute('data-price'));
+      if(order[n]){ order[n].qty++; } else { order[n]={price:pr,qty:1}; } renderTray(); return; }
+    var rem=e.target.closest('[data-remove]');
+    if(rem){ var rn=rem.getAttribute('data-remove'); if(order[rn]){ order[rn].qty--; if(order[rn].qty<=0) delete order[rn]; } renderTray(); }
+  });
+
+  /* ---------- menu tabs ---------- */
+  document.querySelectorAll('.tab').forEach(function(tab){
+    tab.addEventListener('click',function(){
+      document.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-selected','false');});
+      tab.setAttribute('aria-selected','true');
+      var key=tab.getAttribute('data-tab');
+      document.querySelectorAll('[data-panel]').forEach(function(p){ p.hidden = p.getAttribute('data-panel')!==key; });
+    });
+  });
+
+  /* ---------- clock dial booking ---------- */
+  var mins=19*60, MIN=17*60, MAX=23*60+30;
+  var timeLabel=document.getElementById('timeLabel'), hand=document.getElementById('dialHand'), dial=document.getElementById('dial');
+  function renderTime(){
+    timeLabel.textContent=fmtTime(mins);
+    var frac=(mins-MIN)/(MAX-MIN), ang=-120+frac*240;
+    hand.setAttribute('transform','rotate('+ang+' 100 100)');
+  }
+  function step(d){ mins=Math.min(MAX,Math.max(MIN,mins+d)); renderTime(); }
+  document.getElementById('tPlus').addEventListener('click',function(){step(30);});
+  document.getElementById('tMinus').addEventListener('click',function(){step(-30);});
+  var dragging=false;
+  function dialTo(clientX,clientY){
+    var r=dial.getBoundingClientRect(), cx=r.left+r.width/2, cy=r.top+r.height/2;
+    var ang=Math.atan2(clientY-cy,clientX-cx)*180/Math.PI+90; if(ang>180)ang-=360;
+    ang=Math.max(-120,Math.min(120,ang));
+    var frac=(ang+120)/240; mins=Math.round((MIN+frac*(MAX-MIN))/30)*30; renderTime();
+  }
+  dial.addEventListener('pointerdown',function(e){dragging=true;dial.setPointerCapture(e.pointerId);dialTo(e.clientX,e.clientY);});
+  dial.addEventListener('pointermove',function(e){ if(dragging) dialTo(e.clientX,e.clientY); });
+  dial.addEventListener('pointerup',function(){dragging=false;});
+  renderTime();
+
+  /* ---------- day chips ---------- */
+  var day='Today';
+  document.querySelectorAll('#dayChips .chip').forEach(function(c){
+    c.addEventListener('click',function(){
+      document.querySelectorAll('#dayChips .chip').forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true'); day=c.getAttribute('data-day');
+    });
+  });
+
+  /* ---------- form ---------- */
+  var lang='en';
+  document.getElementById('bookForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('fName').value.trim(), phone=document.getElementById('fPhone').value.trim();
+    var ok=document.getElementById('formOk');
+    if(!name||!phone){ ok.textContent = lang==='es' ? 'Falta tu nombre o tu teléfono.' : 'We still need your name and phone.'; ok.classList.add('show'); return; }
+    var guests=document.getElementById('fGuests').value, room=document.getElementById('fRoom').value;
+    var pre=Object.keys(order).length? ' '+(lang==='es'?'Pre-orden lista para la cocina.':'Your pre-order is on its way to the kitchen.'):'';
+    ok.textContent = lang==='es'
+      ? 'Listo, '+name+'. Mesa para '+guests+' ('+room+'), '+day.toLowerCase()+' a las '+fmtTime(mins)+'. Te llamamos al '+phone+' para confirmar.'+pre
+      : 'Done, '+name+'. Table for '+guests+' in the '+room.toLowerCase()+', '+day.toLowerCase()+' at '+fmtTime(mins)+'. We will call '+phone+' to confirm.'+pre;
+    ok.classList.add('show');
+    ok.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+
+  /* ---------- language toggle ---------- */
+  var langBtn=document.getElementById('langBtn');
+  langBtn.addEventListener('click',function(){
+    lang = lang==='en' ? 'es' : 'en';
+    document.documentElement.lang=lang;
+    langBtn.textContent = lang==='en' ? 'ES' : 'EN';
+    langBtn.setAttribute('aria-label', lang==='en' ? 'Cambiar a español' : 'Switch to English');
+    document.querySelectorAll('[data-en]').forEach(function(el){ el.textContent = el.getAttribute('data-'+lang); });
+  });
+})();
+</script>
+</body>
+</html>

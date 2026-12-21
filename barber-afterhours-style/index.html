@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>North &amp; Blade Barber Club — Wynwood, Miami</title>
+<meta name="description" content="North & Blade is a barber club in Wynwood, Miami. Precision cuts, beard sculpting and straight-razor shaves. Book a chair.">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://theogelephant.github.io/animator-sites/barber-afterhours-style/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="North & Blade Barber Club — Miami">
+<meta property="og:description" content="Less hair. More intent. Book a chair in Wynwood.">
+<meta property="og:url" content="https://theogelephant.github.io/animator-sites/barber-afterhours-style/">
+<meta property="og:image" content="https://images.pexels.com/photos/7697481/pexels-photo-7697481.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111111'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' fill='%23ffffff' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Playfair+Display:ital,wght@1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BarberShop","name":"North & Blade Barber Club","telephone":"+1-305-555-0100","address":{"@type":"PostalAddress","streetAddress":"2140 NW 2nd Ave","addressLocality":"Miami","addressRegion":"FL","postalCode":"33127","addressCountry":"US"},"openingHours":"Tu-Sa 09:00-20:00","priceRange":"$$"}
+</script>
+<style>
+:root{
+  --paper:#fbfaf7; --ink:#131313; --ink-dim:rgba(19,19,19,.62);
+  --dark:#100d0b; --cream:#f4efe6; --cream-dim:rgba(244,239,230,.66);
+  --line:rgba(19,19,19,.16); --line-light:rgba(244,239,230,.2);
+  --head:'Archivo',sans-serif; --serif:'Playfair Display',serif; --body:'Inter',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1280px,100% - 44px);margin-inline:auto}
+.sample-banner{background:#131313;color:#f4efe6;text-align:center;font-size:12.5px;letter-spacing:.04em;padding:8px 12px}
+.sample-banner b{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(251,250,247,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0}
+.logo{text-decoration:none;line-height:1.02}
+.logo .l1{font:900 19px var(--head);letter-spacing:.06em;display:block}
+.logo .l2{font:600 9.5px var(--body);letter-spacing:.34em;opacity:.6}
+nav.main{display:flex;gap:30px;font-size:14px;font-weight:500}
+nav.main a{text-decoration:none;padding-bottom:3px;border-bottom:1px solid transparent}
+nav.main a:hover{border-color:var(--ink)}
+.hd-right{display:flex;align-items:center;gap:10px}
+.langbtn{font:600 12.5px var(--body);border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:99px;padding:8px 13px;cursor:pointer}
+.bookbtn{display:inline-flex;align-items:center;gap:8px;font:600 14px var(--body);text-decoration:none;border:1px solid var(--ink);border-radius:4px;padding:11px 18px;background:transparent;color:var(--ink);transition:background .2s,color .2s;white-space:nowrap}
+.bookbtn:hover{background:var(--ink);color:var(--paper)}
+.bookbtn.solid{background:var(--ink);color:var(--paper)}
+.bookbtn.solid:hover{background:#000}
+.bookbtn .arr{font-size:15px}
+button:focus-visible,a:focus-visible,.langbtn:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #131313;outline-offset:2px}
+.dark-sec button:focus-visible,.dark-sec a:focus-visible{outline-color:#f4efe6}
+
+/* type system */
+.eyebrow{font:600 11.5px var(--body);letter-spacing:.26em;text-transform:uppercase;opacity:.62;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:30px;height:1px;background:currentColor}
+h1,h2{font-family:var(--head);font-weight:900;line-height:.99;letter-spacing:-.015em}
+h1 em,h2 em{font-family:var(--serif);font-style:italic;font-weight:500;letter-spacing:0}
+
+/* hero (white) */
+.hero{padding:74px 0 0}
+.hero h1{font-size:clamp(52px,9.5vw,124px);margin:22px 0 20px}
+.hero .sub{font-size:16.5px;color:var(--ink-dim);max-width:44ch;line-height:1.55}
+.hero-photo{margin-top:52px;position:relative}
+.hero-photo img{width:100%;height:clamp(320px,58vw,620px);object-fit:cover}
+.hero-meta{display:flex;justify-content:space-between;gap:14px;padding:14px 2px 0;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.6}
+
+/* dark photo sections */
+.dark-sec{position:relative;color:var(--cream);overflow:hidden;margin-top:110px}
+.dark-sec img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dark-sec .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,9,7,.84),rgba(12,9,7,.38) 58%,rgba(12,9,7,.14))}
+.dark-sec .in{position:relative;padding:120px 0}
+.dark-sec h2{font-size:clamp(44px,7vw,92px);margin:18px 0 16px}
+.dark-sec .lead{color:var(--cream-dim);font-size:16.5px;max-width:42ch;line-height:1.55}
+.mini-list{margin-top:34px;display:grid;gap:0;max-width:520px}
+.mini-list div{padding:15px 0;border-top:1px solid var(--line-light)}
+.mini-list div:last-child{border-bottom:1px solid var(--line-light)}
+.mini-list b{font:800 17px var(--head);display:block}
+.mini-list span{color:var(--cream-dim);font-size:14px}
+.scroll-hint{margin-top:40px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.55}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+.svc-photo{border-radius:2px;overflow:hidden}
+.svc-photo img{width:100%;height:520px;object-fit:cover}
+.svc-group{margin-top:30px}
+.svc-group h3{font:800 13px var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--cream);opacity:.9;margin-bottom:6px}
+.svc-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 0;border-top:1px solid var(--line-light)}
+.svc-row:last-child{border-bottom:1px solid var(--line-light)}
+.svc-row .s-name{font:800 19px var(--head)}
+.svc-row .s-desc{color:var(--cream-dim);font-size:14px;margin-top:3px;max-width:38ch}
+.svc-row .s-right{text-align:right;flex:0 0 auto}
+.svc-row .s-price{font:800 18px var(--body)}
+.svc-row .s-book{display:inline-block;margin-top:5px;font:600 12.5px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--cream);text-decoration:none;border-bottom:1px solid rgba(244,239,230,.55);padding-bottom:2px}
+.example-note{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.5;margin-top:14px}
+
+/* closing (white) */
+.close{padding:120px 0 30px}
+.close-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.close h2{font-size:clamp(48px,8vw,104px);margin:20px 0 16px}
+.close .sub{color:var(--ink-dim);font-size:16.5px;max-width:40ch;line-height:1.55;margin-bottom:28px}
+.close-photo img{width:100%;height:clamp(380px,52vw,600px);object-fit:cover}
+.svc-rowline{display:flex;gap:10px;align-items:center;font:600 14.5px var(--body);margin-top:26px}
+.svc-rowline i{font-style:normal;opacity:.4}
+.arrive{font-family:var(--serif);font-style:italic;font-size:19px;margin-top:20px;opacity:.85}
+
+/* club / booking */
+.club{border-top:1px solid var(--line);margin-top:100px;padding:70px 0 90px}
+.club-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.club h2{font-size:clamp(34px,4.6vw,54px);margin:14px 0 12px}
+.club .fact{font-size:15.5px;line-height:1.65;color:var(--ink-dim)}
+.club .fact b{color:var(--ink)}
+.club .fact a{text-decoration:none;border-bottom:1px solid rgba(19,19,19,.4)}
+form.bookform{display:grid;gap:14px}
+form.bookform label{font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.65;display:block;margin-bottom:6px}
+form.bookform input,form.bookform select{width:100%;background:#fff;border:1px solid var(--line);border-radius:4px;padding:13px 14px;font:400 15.5px var(--body);color:var(--ink)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-ok{display:none;background:#131313;color:#f4efe6;border-radius:4px;padding:14px 16px;font-size:15px}
+.form-ok.show{display:block}
+footer.site{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13.5px;color:var(--ink-dim)}
+footer.site .f-in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer.site a{color:var(--ink)}
+
+/* sticky mobile bar */
+.stickybar{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:56;background:rgba(19,19,19,.95);border-radius:99px;display:none;align-items:center;justify-content:space-between;padding:7px;box-shadow:0 14px 34px rgba(0,0,0,.3)}
+.stickybar a{color:#f4efe6;text-decoration:none;font:600 14.5px var(--body);padding:10px 16px;border-radius:99px}
+.stickybar a.mid{background:#f4efe6;color:#131313}
+
+/* reveals */
+html.anim .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+html.anim .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+@media (max-width:900px){
+  nav.main{display:none}
+  .hero{padding-top:48px}
+  .dark-sec{margin-top:80px}
+  .dark-sec .in{padding:84px 0}
+  .svc-grid,.close-grid,.club-grid{grid-template-columns:1fr;gap:34px}
+  .svc-photo img{height:340px}
+  .stickybar{display:flex}
+  footer.site{padding-bottom:100px}
+  .close{padding-top:84px}
+}
+</style>
+</head>
+<body>
+
+<div class="sample-banner"><span data-en="Sample design by" data-es="Diseño de muestra por">Sample design by</span> <b>Seba Sites</b> — <span data-en="a preview, not the live site" data-es="una vista previa, no el sitio real">a preview, not the live site</span></div>
+
+<header class="site">
+  <div class="wrap hd">
+    <a class="logo" href="#top"><span class="l1">NORTH &amp; BLADE</span><span class="l2">BARBER CLUB</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#craft" data-en="The craft" data-es="El oficio">The craft</a>
+      <a href="#services" data-en="Services" data-es="Servicios">Services</a>
+      <a href="#club" data-en="The club" data-es="El club">The club</a>
+    </nav>
+    <div class="hd-right">
+      <button class="langbtn" id="langBtn" type="button" aria-label="Cambiar a español">ES</button>
+      <a class="bookbtn" href="#club"><span data-en="Book a chair" data-es="Reserva tu silla">Book a chair</span><span class="arr">↗</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO · white editorial -->
+  <section class="hero wrap">
+    <p class="eyebrow rv" data-en="Sharp looks · Slow craft" data-es="Buen look · Oficio sin prisa">Sharp looks · Slow craft</p>
+    <h1 class="rv"><span data-en="Less hair." data-es="Menos pelo.">Less hair.</span><br>
+    <span data-en="More" data-es="Más">More</span> <em data-en="intent." data-es="intención.">intent.</em></h1>
+    <p class="sub rv" data-en="A barber club in Wynwood for men who notice details. Forty minutes, hot towels, and a cut shaped around the head it grows on." data-es="Un club de barberos en Wynwood para hombres que notan los detalles. Cuarenta minutos, toallas calientes y un corte pensado para la cabeza que lo lleva.">A barber club in Wynwood for men who notice details. Forty minutes, hot towels, and a cut shaped around the head it grows on.</p>
+    <figure class="hero-photo rv">
+      <img src="https://images.pexels.com/photos/7697481/pexels-photo-7697481.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Barber giving a client a straight-razor shave" fetchpriority="high">
+      <div class="hero-meta"><span data-en="↓ Scroll — the craft" data-es="↓ Baja — el oficio">↓ Scroll — the craft</span><span>Wynwood · Miami</span></div>
+    </figure>
+  </section>
+
+  <!-- THE CRAFT · dark full photo -->
+  <section class="dark-sec" id="craft">
+    <img class="bg" src="https://images.pexels.com/photos/7518739/pexels-photo-7518739.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" loading="lazy">
+    <div class="veil"></div>
+    <div class="in wrap">
+      <p class="eyebrow rv" data-en="The craft" data-es="El oficio">The craft</p>
+      <h2 class="rv"><span data-en="Steady hands." data-es="Manos firmes.">Steady hands.</span><br><em data-en="Honest mirrors." data-es="Espejos honestos.">Honest mirrors.</em></h2>
+      <p class="lead rv" data-en="Good hands. Better hair. Every chair starts with a two-minute talk about how your hair actually grows — then we cut the version of it that works on a Tuesday, not just in this light." data-es="Buenas manos. Mejor pelo. Cada silla empieza con dos minutos hablando de cómo crece tu pelo de verdad — y cortamos la versión que funciona un martes cualquiera, no solo con esta luz.">Good hands. Better hair. Every chair starts with a two-minute talk about how your hair actually grows — then we cut the version of it that works on a Tuesday, not just in this light.</p>
+      <div class="mini-list rv">
+        <div><b data-en="Precision cut" data-es="Corte de precisión">Precision cut</b><span data-en="Shaped around you, never off a chart." data-es="Pensado para ti, nunca de una tabla.">Shaped around you, never off a chart.</span></div>
+        <div><b data-en="Hot towel finish" data-es="Toalla caliente al final">Hot towel finish</b><span data-en="Two towels. No shortcuts." data-es="Dos toallas. Sin atajos.">Two towels. No shortcuts.</span></div>
+      </div>
+      <p class="scroll-hint" data-en="↓ Scroll for the details" data-es="↓ Baja para los detalles">↓ Scroll for the details</p>
+    </div>
+  </section>
+
+  <!-- SERVICES · dark -->
+  <section class="dark-sec" id="services" style="margin-top:0">
+    <img class="bg" src="https://images.pexels.com/photos/3993296/pexels-photo-3993296.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" loading="lazy">
+    <div class="veil"></div>
+    <div class="in wrap">
+      <div class="svc-grid">
+        <div class="rv">
+          <p class="eyebrow" data-en="Considered grooming" data-es="Cuidado con intención">Considered grooming</p>
+          <h2><span data-en="The quiet" data-es="Los detalles">The quiet</span><br><em data-en="details." data-es="en silencio.">details.</em></h2>
+          <p class="lead" data-en="Cut. Shape. Finish. Nothing on this list is rushed, and nothing is upsold in the chair." data-es="Corta. Da forma. Termina. Nada de esta lista se hace con prisa, y nada se te vende en la silla.">Cut. Shape. Finish. Nothing on this list is rushed, and nothing is upsold in the chair.</p>
+
+          <div class="svc-group">
+            <h3 data-en="Hair" data-es="Pelo">Hair</h3>
+            <div class="svc-row">
+              <div><div class="s-name" data-en="The Cut" data-es="El Corte">The Cut</div><div class="s-desc" data-en="Consult, cut, wash, style. Forty minutes." data-es="Consulta, corte, lavado, peinado. Cuarenta minutos.">Consult, cut, wash, style. Forty minutes.</div></div>
+              <div class="s-right"><div class="s-price">$45</div><a class="s-book" href="#club" data-service="The Cut" data-en="Book" data-es="Reservar">Book</a></div>
+            </div>
+            <div class="svc-row">
+              <div><div class="s-name" data-en="Skin Fade" data-es="Degradado al ras">Skin Fade</div><div class="s-desc" data-en="Zero to skin, blended by hand, checked in two lights." data-es="De cero a piel, difuminado a mano, revisado en dos luces.">Zero to skin, blended by hand, checked in two lights.</div></div>
+              <div class="s-right"><div class="s-price">$40</div><a class="s-book" href="#club" data-service="Skin Fade" data-en="Book" data-es="Reservar">Book</a></div>
+            </div>
+            <div class="svc-row">
+              <div><div class="s-name" data-en="The Full Reset" data-es="El Reset Completo">The Full Reset</div><div class="s-desc" data-en="Cut, beard, hot towel, the works. Ninety minutes." data-es="Corte, barba, toalla caliente, todo. Noventa minutos.">Cut, beard, hot towel, the works. Ninety minutes.</div></div>
+              <div class="s-right"><div class="s-price">$85</div><a class="s-book" href="#club" data-service="The Full Reset" data-en="Book" data-es="Reservar">Book</a></div>
+            </div>
+          </div>
+
+          <div class="svc-group">
+            <h3 data-en="Beard" data-es="Barba">Beard</h3>
+            <div class="svc-row">
+              <div><div class="s-name" data-en="Beard Sculpt" data-es="Escultura de barba">Beard Sculpt</div><div class="s-desc" data-en="Shape, line-up, hot towel finish." data-es="Forma, perfilado, toalla caliente al final.">Shape, line-up, hot towel finish.</div></div>
+              <div class="s-right"><div class="s-price">$30</div><a class="s-book" href="#club" data-service="Beard Sculpt" data-en="Book" data-es="Reservar">Book</a></div>
+            </div>
+            <div class="svc-row">
+              <div><div class="s-name" data-en="Straight Razor Shave" data-es="Afeitado a navaja">Straight Razor Shave</div><div class="s-desc" data-en="Three towels, two passes, cold finish." data-es="Tres toallas, dos pasadas, cierre frío.">Three towels, two passes, cold finish.</div></div>
+              <div class="s-right"><div class="s-price">$35</div><a class="s-book" href="#club" data-service="Straight Razor Shave" data-en="Book" data-es="Reservar">Book</a></div>
+            </div>
+          </div>
+          <p class="example-note" data-en="Example prices — sample menu" data-es="Precios de ejemplo — menú de muestra">Example prices — sample menu</p>
+        </div>
+        <div class="svc-photo rv">
+          <img src="https://images.pexels.com/photos/19287846/pexels-photo-19287846.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="Close-up of a barber trimming a client's beard with a straight razor" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE FULL RESET · dark -->
+  <section class="dark-sec">
+    <img class="bg" src="https://images.pexels.com/photos/3992850/pexels-photo-3992850.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" loading="lazy">
+    <div class="veil"></div>
+    <div class="in wrap">
+      <p class="eyebrow rv" data-en="The full reset" data-es="El reset completo">The full reset</p>
+      <h2 class="rv"><span data-en="New season." data-es="Nueva temporada.">New season.</span><br><em data-en="New cut." data-es="Nuevo corte.">New cut.</em></h2>
+      <p class="lead rv" data-en="A little change. A different morning. Your next chapter starts in the chair — ninety minutes, and the mirror tells a new story." data-es="Un cambio pequeño. Una mañana distinta. Tu próximo capítulo empieza en la silla — noventa minutos, y el espejo cuenta otra historia.">A little change. A different morning. Your next chapter starts in the chair — ninety minutes, and the mirror tells a new story.</p>
+      <p style="margin-top:30px"><a class="bookbtn" style="border-color:var(--cream);color:var(--cream)" href="#club"><span data-en="Book the reset — $85" data-es="Reserva el reset — $85">Book the reset — $85</span><span class="arr">↗</span></a></p>
+    </div>
+  </section>
+
+  <!-- CLOSING · white -->
+  <section class="close wrap">
+    <div class="close-grid">
+      <div class="rv">
+        <p class="eyebrow" data-en="Welcome to North &amp; Blade" data-es="Bienvenido a North &amp; Blade">Welcome to North &amp; Blade</p>
+        <h2><span data-en="Same face." data-es="La misma cara.">Same face.</span><br><em data-en="Sharper frame." data-es="Mejor marco.">Sharper frame.</em></h2>
+        <p class="sub" data-en="A good look starts with a good barber. Ours have been cutting in Miami for a decade, and they still argue about necklines." data-es="Un buen look empieza con un buen barbero. Los nuestros llevan una década cortando en Miami, y todavía discuten por los perfiles del cuello.">A good look starts with a good barber. Ours have been cutting in Miami for a decade, and they still argue about necklines.</p>
+        <a class="bookbtn solid" href="#club"><span data-en="Book a chair" data-es="Reserva tu silla">Book a chair</span><span class="arr">↗</span></a>
+        <div class="svc-rowline"><span data-en="Cuts" data-es="Cortes">Cuts</span><i>/</i><span data-en="Beard" data-es="Barba">Beard</span><i>/</i><span data-en="Full reset" data-es="Reset completo">Full reset</span></div>
+        <p class="arrive" data-en="Arrive as you are. Leave as you pictured it." data-es="Llega como eres. Sal como lo imaginaste.">Arrive as you are. Leave as you pictured it.</p>
+      </div>
+      <div class="close-photo rv">
+        <img src="https://images.pexels.com/photos/7518715/pexels-photo-7518715.jpeg?auto=compress&cs=tinysrgb&w=1260" alt="A barber standing in the club beside his chair" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- THE CLUB · hours, contact, booking -->
+  <section class="club wrap" id="club">
+    <div class="club-grid">
+      <div class="rv">
+        <p class="eyebrow" data-en="The club" data-es="El club">The club</p>
+        <h2><span data-en="Your next chapter" data-es="Tu próximo capítulo">Your next chapter</span> <em data-en="starts here." data-es="empieza aquí.">starts here.</em></h2>
+        <p class="fact"><b data-en="Come by" data-es="Visítanos">Come by</b><br>2140 NW 2nd Ave, Wynwood<br>Miami, FL 33127</p>
+        <p class="fact" style="margin-top:16px"><b data-en="Hours" data-es="Horario">Hours</b><br><span data-en="Tue – Sat · 9 AM to 8 PM" data-es="Mar – Sáb · 9 AM a 8 PM">Tue – Sat · 9 AM to 8 PM</span><br><span data-en="Sun &amp; Mon · chairs rest" data-es="Dom y Lun · las sillas descansan">Sun &amp; Mon · chairs rest</span></p>
+        <p class="fact" style="margin-top:16px"><b data-en="Talk to us" data-es="Hablemos">Talk to us</b><br><a href="tel:+13055550100">(305) 555-0100</a><br><a href="https://wa.me/13055550100" target="_blank" rel="noopener">WhatsApp</a></p>
+      </div>
+      <form class="bookform rv" id="bookForm" novalidate>
+        <div>
+          <label for="fService" data-en="Service" data-es="Servicio">Service</label>
+          <select id="fService">
+            <option>The Cut — $45</option>
+            <option>Skin Fade — $40</option>
+            <option>The Full Reset — $85</option>
+            <option>Beard Sculpt — $30</option>
+            <option>Straight Razor Shave — $35</option>
+          </select>
+        </div>
+        <div class="frow">
+          <div><label for="fName" data-en="Your name" data-es="Tu nombre">Your name</label><input id="fName" type="text" autocomplete="name" required></div>
+          <div><label for="fPhone" data-en="Your phone" data-es="Tu teléfono">Your phone</label><input id="fPhone" type="tel" autocomplete="tel" required></div>
+        </div>
+        <div class="frow">
+          <div><label for="fDay" data-en="Day" data-es="Día">Day</label>
+            <select id="fDay"><option data-en="Today" data-es="Hoy">Today</option><option data-en="Tomorrow" data-es="Mañana">Tomorrow</option><option data-en="This Friday" data-es="Este viernes">This Friday</option><option data-en="This Saturday" data-es="Este sábado">This Saturday</option></select></div>
+          <div><label for="fTime" data-en="Time" data-es="Hora">Time</label>
+            <select id="fTime"><option>9:00 AM</option><option>10:30 AM</option><option selected>12:00 PM</option><option>2:00 PM</option><option>4:30 PM</option><option>6:00 PM</option><option>7:30 PM</option></select></div>
+        </div>
+        <button class="bookbtn solid" type="submit" style="justify-content:center"><span data-en="Book this chair" data-es="Reservar esta silla">Book this chair</span><span class="arr">↗</span></button>
+        <p class="form-ok" id="formOk" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="wrap f-in">
+      <span>© 2026 North &amp; Blade Barber Club — <span data-en="Sample design" data-es="Diseño de muestra">Sample design</span></span>
+      <span><span data-en="Website by" data-es="Página web por">Website by</span> <a href="https://sebasites.com" target="_blank" rel="noopener">Seba Sites</a></span>
+    </div>
+  </footer>
+</main>
+
+<nav class="stickybar" aria-label="Quick actions">
+  <a href="#services" data-en="Services" data-es="Servicios">Services</a>
+  <a class="mid" href="#club" data-en="Book a chair" data-es="Reservar">Book a chair</a>
+  <a href="tel:+13055550100" data-en="Call" data-es="Llamar">Call</a>
+</nav>
+
+<script>
+(function(){
+  "use strict";
+  document.documentElement.classList.add('anim');
+
+  /* reveals */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){e.target.classList.add('in'); io.unobserve(e.target);} });},{threshold:.12});
+    document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  } else {
+    document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});
+  }
+  setTimeout(function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in');});},2500);
+
+  /* service Book links preselect the service */
+  var sel=document.getElementById('fService');
+  document.querySelectorAll('.s-book').forEach(function(a){
+    a.addEventListener('click',function(){
+      var want=a.getAttribute('data-service');
+      for(var i=0;i<sel.options.length;i++){ if(sel.options[i].text.indexOf(want)===0){ sel.selectedIndex=i; break; } }
+    });
+  });
+
+  /* booking form */
+  var lang='en';
+  document.getElementById('bookForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('fName').value.trim(), phone=document.getElementById('fPhone').value.trim();
+    var ok=document.getElementById('formOk');
+    if(!name||!phone){ ok.textContent = lang==='es' ? 'Falta tu nombre o tu teléfono.' : 'We still need your name and phone.'; ok.classList.add('show'); return; }
+    var svc=sel.value, day=document.getElementById('fDay').value, time=document.getElementById('fTime').value;
+    ok.textContent = lang==='es'
+      ? 'Listo, '+name+'. '+svc+', '+day.toLowerCase()+' a las '+time+'. Te llamamos al '+phone+' para confirmar tu silla.'
+      : 'Done, '+name+'. '+svc+', '+day.toLowerCase()+' at '+time+'. We will call '+phone+' to confirm your chair.';
+    ok.classList.add('show');
+    ok.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+
+  /* language toggle */
+  var langBtn=document.getElementById('langBtn');
+  langBtn.addEventListener('click',function(){
+    lang = lang==='en' ? 'es' : 'en';
+    document.documentElement.lang=lang;
+    langBtn.textContent = lang==='en' ? 'ES' : 'EN';
+    langBtn.setAttribute('aria-label', lang==='en' ? 'Cambiar a español' : 'Switch to English');
+    document.querySelectorAll('[data-en]').forEach(function(el){ el.textContent = el.getAttribute('data-'+lang); });
+  });
+})();
+</script>
+</body>
+</html>
